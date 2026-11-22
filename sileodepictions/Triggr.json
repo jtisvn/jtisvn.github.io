@@ -137,7 +137,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "02/11/2026",
+"text": "22/11/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -155,7 +155,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "2.0",
+"text": "2.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -168,7 +168,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.5 MB",
+"text": "2.0 MB",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -181,7 +181,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "15.0 - 17.7.10",
+"text": "15.0 - 26.0.1",
 "fontWeight": "semibold",
 "fontSize": 17,
 "usePadding": false
@@ -331,7 +331,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "November 2, 2026",
+"text": "November 22, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -349,7 +349,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "2.0",
+"text": "2.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -362,7 +362,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.5 MB",
+"text": "2.0 MB",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -375,7 +375,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "iOS 15.0 - 17.7.10",
+"text": "iOS 15.0 - 26.0.1",
 "fontWeight": "semibold",
 "fontSize": 17,
 "usePadding": false
@@ -414,7 +414,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 2.0\n*Điểm mới so với bản 1.5:*\n- Only If và If / Otherwise: chạy tác vụ khi ở Wi-Fi nhà, đang sạc, khung giờ nhất định, bật đèn pin... Tùy chọn hành động cho từng trường hợp.\n- Thêm trigger: cử chỉ đa ngón, Action Button, vuốt cạnh màn hình, đồng hồ Màn hình khóa, home bar, nút tai nghe, CarPlay, hoàng hôn/bình minh.\n- Thêm action: quay video/ghi âm, chỉnh độ sáng đèn pin, mở trang Phone/Clock, Back, Unlock, haptic tap, và tác vụ Activator từ tweak khác (không cần Activator).\n- Phím tắt chạy ngầm như Back Tap, không cần bật app Shortcuts.\n- Nút bấm an toàn hơn: nhấn ngắn chỉ chờ khi gán trigger nhấn dài trên cùng nút. Nếu SpringBoard crash khi Triggr xử lý Action Button, Triggr sẽ trả quyền lại cho iOS.\n- Cài đặt đơn giản hơn: hiển thị thiết lập bằng văn bản dễ hiểu, mục Guide & What's New giải thích chi tiết kèm ý tưởng.\n- Hỗ trợ iOS 27 và bản RootHide.\n- Dành cho dev: libtriggr cho phép tweak khác thêm trigger và action riêng.",
+"markdown": "### Phiên bản 2.1\n- Chạy thử trigger không cần bấm nút: trong Your Setup, vuốt phải hoặc chạm giữ trigger và chọn Run Now để kiểm tra ngay.\n- Hỏi trước khi respring, restart hoặc tắt nguồn để tránh bấm nhầm; Safe Mode bỏ qua bước này để xử lý nhanh khi kẹt tweak (tắt tại Options → Ask Before Restarting).\n- Thêm nút Undo ở góc trên phải trong vài giây sau khi xóa trigger để khôi phục cả hành động và điều kiện Only If.\n- Ghi chú nút rõ ràng hơn trước khi chọn hành động; thêm Only If để giữ tác vụ mặc định theo điều kiện.\n- Đưa các hành động dùng gần đây lên đầu danh sách chọn.\n- Trang chính hiển thị số trigger đang bật, kèm icon và mô tả chức năng từng mục trong Your Setup.\n- Đưa What's New và Guide lên đầu trang; thêm màn hình chào mừng 4 bước ở lần mở đầu tiên và mục Help & Support ở cuối trang.",
 "useSpacing": true
 },
 {
@@ -436,7 +436,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Version 2.0\n*What's new since 1.5:*\n- Only If and If / Otherwise: run something only on your home Wi-Fi, while charging, between certain times, when the flashlight is on, and more. Inside a list of actions, pick what happens either way.\n- More triggers: multi-finger gestures in apps, the Action Button, slides along the screen edges, the Lock Screen clock, the home bar, the headset button, CarPlay, sunrise and sunset.\n- More actions: record a video or a voice memo, make the flashlight brighter or dimmer, open phone and clock pages, Back, Unlock, a haptic tap, and Activator actions from other tweaks (no Activator needed).\n- Shortcuts run in the background, the way Back Tap runs them, without opening the Shortcuts app.\n- Safer buttons: a short press only waits when a longer trigger on the same button is assigned. If SpringBoard ever crashes while Triggr handles the Action Button, Triggr hands the button back to iOS.\n- A simpler Settings page: Your Setup lists what you assigned in plain words, and Guide & What's New explains everything with ideas to try.\n- iOS 27 support, plus a RootHide version.\n- For developers: libtriggr lets other tweaks add their own triggers and actions.",
+"markdown": "### Version 2.1\n- Try a trigger without pressing it: in Your Setup, swipe right on a trigger or touch and hold it, and choose Run Now to run its actions immediately.\n- Asks before restarting: confirms before a trigger resprings, restarts, or turns off your iPhone; Safe Mode skips the prompt so it still works immediately when a tweak gets stuck (toggle in Options → Ask Before Restarting).\n- Undo: shows an Undo button at the top right for a few seconds after removing a trigger, restoring its actions and Only If conditions.\n- Clearer button notes: shows default button behavior and replacement notice before picking an action; use Only If to keep normal behavior part of the time.\n- Your last picks come first: recently used actions appear at the top when picking an action.\n- A clearer main page: displays active trigger count and shows an icon plus description for each trigger in Your Setup.\n- What's New and Guide are now at the top of the page, alongside a four-step first-launch welcome screen and Help & Support at the bottom.",
 "useSpacing": true
 },
 {

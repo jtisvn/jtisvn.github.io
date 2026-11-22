@@ -155,18 +155,18 @@ Icon: https://ellekit.space/logos/logo.png
 
 Package: com.shajon.fbplus
 Architecture: iphoneos-arm64e
-Version: 1.0.8
+Version: 1.0.9
 Section: Tweaks
 Maintainer: S. SHAJON
-Installed-Size: 1532
+Installed-Size: 1616
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.0.8-roothide.deb
-Size: 666660
-MD5sum: 70dcd153bf3f24b83137731ce49d1699
-SHA1: 0a2a4fbc986cca6a671c4cd11c26f7263340bae3
-SHA256: 04b81793cff2dbe073439e6b4ae799cec6f8865d84b80ebedd91d116c857fb80
-SHA512: 025d011dd28605309203f1823686ec426b047b3e171afc765b5355c1b58156e669c131276215f299c30270e878dab318fe7e6627953128b5de9d069244e522c4
+Filename: ./debs/Facebook-Plus-v1.0.9-roothide.deb
+Size: 693688
+MD5sum: 5b7d76ac913ed7013215b9c45e0d296e
+SHA1: 4466026541f4e0fc86e74fdd40378309c74c4c74
+SHA256: 59d6a9c0a550702533667eae5e2a138c83de4e6327976f2fe13617204e322a74
+SHA512: 258f5fbf8abb1f8e155e6671055b81fe3e1d12912578590154fd075b07621cf986cdbe723294917a91458628c4becb1a51853d77ce5239ad4a9376353caa7a8b
 Description: Browse stories privately, confirm before liking, and quieten the feed.
 Tag: role::hacker
 Name: Facebook Plus (Roothide)
@@ -177,17 +177,17 @@ Icon: https://jtisvn.github.io/sectionIcons/FacebookPlus.png
 
 Package: com.shajon.fbplus
 Architecture: iphoneos-arm64
-Version: 1.0.8
+Version: 1.0.9
 Section: Tweaks
 Maintainer: S. SHAJON
-Installed-Size: 1532
+Installed-Size: 1616
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.0.8-rootless.deb
-Size: 670044
-MD5sum: 5d0109204bc9fc59125bf0a2a484aed2
-SHA1: 393b2bfa4566375005623208c3e5ebd81abd15a2
-SHA256: b197a8780fb2340aa4084c6700f92f10183dd08c74d39dc749539449c085909d
-SHA512: 900c8eebe3615529faac05c8fe65df315effab78468d74e7657b7a8df41c991ca445307ed4fb6b8a4983c2cffe360e4b0da41496db4dcf69d2533b31dd772c80
+Filename: ./debs/Facebook-Plus-v1.0.9-rootless.deb
+Size: 697484
+MD5sum: a7f85e63d49b3e99a9a7fa2bcb4be7cd
+SHA1: 1bff96dc1cd1c4be9d634f260e56fc88b37977b0
+SHA256: 0ce755e022838ce76a9e4811cb27f1e2d95790b5b2477a592e2ba75833c7bcef
+SHA512: 0dddbece80616cad2adb1a02603c0bf40ddca69f4ee061245102be0696b0a64b87c0a0ef40991bdebf26f6f66a55ba0a6f39457afcb1b4ac14a8dadf34d24d8d
 Description: Browse stories privately, confirm before liking, and quieten the feed.
 Tag: role::hacker
 Name: Facebook Plus (Rootless)
@@ -4972,43 +4972,43 @@ Icon: https://jtisvn.github.io/sectionIcons/Triggr.png
 
 Package: com.johndie.triggr
 Architecture: iphoneos-arm64
-Version: 2.0.0~beta9
+Version: 2.1.0
 Section: Tweaks
-Maintainer: John d_ie
-Installed-Size: 1980
+Maintainer: Jond_ie
+Installed-Size: 2156
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, firmware (>= 15.0)
-Filename: ./debs/com.johndie.triggr_2.0.0~beta9_iphoneos-arm64.deb
-Size: 234772
-MD5sum: 77b6c5bd184454a5e4e9fdee338102ee
-SHA1: 301f9b3b1d27434f46b96a68c034fd21c194399d
-SHA256: a2595f4b987eea25b344be94aff4440a6400a69597de63d84d14a8db42c6f75d
-SHA512: 337f47bba8b102a6321c0b042cf0e583ad22c2449ae4d205dcdf8a0fc5c8d8ec18270095945d2263efe1411be11344d14e32ad4bff10530517fbb3ad18b5fe5d
-Description: Activator-lite dành cho Dopamine không cần root: gán các hành động cho các nút Home, khóa và âm lượng, Touch ID, công tắc tắt tiếng, chạm vào thanh trạng thái, vuốt biểu tượng, lắc điện thoại và các sự kiện như sạc pin, Wi-Fi, mức pin hoặc thời gian trong ngày. Hỗ trợ A12 trở lên.
+Filename: ./debs/com.johndie.triggr_2.1.0_iphoneos-arm64.deb
+Size: 291328
+MD5sum: c58a8ebda1935c2253bf4523a4b8605c
+SHA1: c83f796bd706bab2ee0efbe1d1dddc1863107f3b
+SHA256: b1805c1a07caa15da83791d848c85fdf9de0474df793370c2df35b096d0da33d
+SHA512: 6592e2b4fe573c65da6bd651172017c8610ce6863c2b8501f54b7ab71cfa46abcf1b0523f398119a290834fb8bd17639dfa65d7624298c2ac03f193861e0b8fa
+Description: Biến bất kỳ nút bấm, cử chỉ hay sự kiện nào thành bất cứ điều gì bạn muốn. Activator, được xây dựng lại cho iOS 15 đến 27 trên các thiết bị đã jailbreak Rootless và RootHide: các nút bấm, cạnh màn hình, thanh trạng thái, cử chỉ, cuộc gọi, nhạc, Wi-Fi và thời gian trong ngày, với các điều kiện và trình tự.
 Name: Triggr (Rootless)
-Author: John d_ie
-ileoDepiction: https://jtisvn.github.io/sileodepictions/Triggr.json
-Depiction: https://jtisvn.github.io/depictions/Triggr.html
+Author: Jond_ie
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Triggr.json
+Depiction: http://jtisvn.github.io/depiction/Triggr.html
 Icon: https://jtisvn.github.io/sectionIcons/Triggr.png
 
 Package: com.johndie.triggr
 Architecture: iphoneos-arm64e
-Version: 2.0.0~beta9
+Version: 2.1.0
 Section: Tweaks
-Maintainer: John d_ie
-Installed-Size: 1980
+Maintainer: Jond_ie
+Installed-Size: 2156
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, firmware (>= 15.0)
-Filename: ./debs/com.johndie.triggr_2.0.0~beta9_iphoneos-arm64e.deb
-Size: 227828
-MD5sum: 4a5d44d0cdd620ddbc83d2615d431038
-SHA1: 73e09097e29a1fe788ddd02123ec98be59817e3e
-SHA256: a0ed2451aad3f4980a4eaf2bf1e2a319535156f5f827a064b3009f835020140a
-SHA512: 12c569e9a1333056428d3bb91cdd5623803f4eef23757806424a30bd784c2e5154d4d23e4dc9aeb972df49e2c68a99268edc16510e54e06b193cae73c0c088d6
-Description: Activator-lite dành cho Dopamine không cần root: gán các hành động cho các nút Home, khóa và âm lượng, Touch ID, công tắc tắt tiếng, chạm vào thanh trạng thái, vuốt biểu tượng, lắc điện thoại và các sự kiện như sạc pin, Wi-Fi, mức pin hoặc thời gian trong ngày. Hỗ trợ A12 trở lên.
+Filename: ./debs/com.johndie.triggr_2.1.0_iphoneos-arm64e.deb
+Size: 281540
+MD5sum: ce27b87de0da3abe7c04e4774aa4e530
+SHA1: de3c6d6b7e2fc14ed31ec742aa16619625f9073b
+SHA256: f873d6f4609b39bf1ffc09a829cb39fb1c70818e243ae2e26b4ee0c9d09629e4
+SHA512: 5b66af024c91a217a0e39b8b465ad301d1a4350570978d705bad4499ea047cee3f5aa00dbba4de17a7c7df62ab3d34c10605e2261db16ed8ccbdc607a37a3bd5
+Description: Biến bất kỳ nút bấm, cử chỉ hay sự kiện nào thành bất cứ điều gì bạn muốn. Activator, được xây dựng lại cho iOS 15 đến 27 trên các thiết bị đã jailbreak Rootless và RootHide: các nút bấm, cạnh màn hình, thanh trạng thái, cử chỉ, cuộc gọi, nhạc, Wi-Fi và thời gian trong ngày, với các điều kiện và trình tự.
 Name: Triggr (Roothide)
-Author: John d_ie
-ileoDepiction: https://jtisvn.github.io/sileodepictions/Triggr.json
-Depiction: https://jtisvn.github.io/depictions/Triggr.html
+Author: Jond_ie
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Triggr.json
+Depiction: http://jtisvn.github.io/depiction/Triggr.html
 Icon: https://jtisvn.github.io/sectionIcons/Triggr.png
 
 Package: com.johnzaro.appstoreupdatestab
@@ -20270,107 +20270,6 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/AnxieTea.json
 Depiction: http://jtisvn.github.io/depiction/AnxieTea.html
 
 Package: com.jtisvn.appdata
-Architecture: iphoneos-arm
-Version: 2.6.9
-Section: Tweaks
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.jtisvn.appdata_2.6.9_iphoneos-arm.deb
-Size: 1716136
-MD5sum: ea9f3500669f67ca5d34f59cccedd41a
-SHA1: bc0c4a2bf978ee9384990cda2b00e790bb5e342d
-SHA256: 5cfda2ff86ca03fea1adfc3f6baa21e495f7fa58afd6b62ca3d0614cef05d323
-SHA512: be7e0e0d79f8afbcb22906a6cfec0cd44135debbebe0a05986df6fcd737a555781fe6bb81a1e66ccd6446a4f3117e8c7bf18d409cdbd3b0ff55bfb2fe29d404a
-Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
-Name: AppData
-Author: iosdump
-SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
-Depiction: https://jtisvn.github.io/depictions/AppData.html
-Icon: https://jtisvn.github.io/sectionIcons/AppData.png
-
-Package: com.jtisvn.appdata
-Architecture: iphoneos-arm64
-Version: 2.6.9
-Section: Tweaks
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.jtisvn.appdata_2.6.9_iphoneos-arm64.deb
-Size: 1711384
-MD5sum: 79edc766413cf33e48992af34172a660
-SHA1: 4d235224182b24612c030f6691ffe809404f9dfc
-SHA256: 44fd62bdbbfc3a9c063726e9103bd0b2f5b99524edb5d1b0d92952d8bcbc8443
-SHA512: bedff11d6a95c826763a9bb4d50387d36c791b688544f202657e694ed78905c884004fcee19553cd38c1609b00df901f9d4ffe3d0e4ef5a03de8de15338d4b53
-Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
-Name: AppData (Rootless)
-SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
-Depiction: https://jtisvn.github.io/depictions/AppData.html
-Icon: https://jtisvn.github.io/sectionIcons/AppData.png
-Author: iosdump
-
-Package: com.jtisvn.appdata
-Architecture: iphoneos-arm64e
-Version: 2.6.9
-Section: Tweaks
-Maintainer: iosdump
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.jtisvn.appdata_2.6.9_iphoneos-arm64e.deb
-Size: 1700200
-MD5sum: 324cd1b8b426daf6db4ab26157c2c45d
-SHA1: 2469fc378b452e285078ad5ef5b05b27128d97aa
-SHA256: 224a84c4a48ca0c031c5d3fc48ca63b6f33f72cb28747b4b392ba3bd42874940
-SHA512: 592097d5e591bd70947bafd8af93f968f751d103fbfcc4ee8f53c050671d97de53d814b1acbb0f10f9ab63d2b4cc9be0581ca2122b10ee7cc76ddbb59bd9882a
-Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
-Name: AppData (Roothide)
-SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
-Depiction: https://jtisvn.github.io/depictions/AppData.html
-Icon: https://jtisvn.github.io/sectionIcons/AppData.png
-Author: iosdump
-
-Package: com.jtisvn.appdata
-Architecture: iphoneos-arm
-Version: 2.7.1
-Section: Tweaks
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.jtisvn.appdata_2.7.1_iphoneos-arm.deb
-Size: 1718636
-MD5sum: 40dcab5765d782ecfeb5e4a373f4ad00
-SHA1: ba5c369e0e6103556eccb8724ead6ef3ad744c37
-SHA256: da8b63abcc4b5348b8e1130bed6cf417e21337a00762c1212a50af56b6d9fd96
-SHA512: c0a5ec4795a6327cc31884b104a7be2ff47f8a3ef33388886ad4d48df6e11606d2a1d155f8725b9939381f6a9d6b054ea9cc7d96486e4c7f4459d4c469d572a3
-Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
-Name: AppData
-SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
-Depiction: https://jtisvn.github.io/depictions/AppData.html
-Icon: https://jtisvn.github.io/sectionIcons/AppData.png
-Author: iosdump
-
-Package: com.jtisvn.appdata
-Architecture: iphoneos-arm64
-Version: 2.7.1
-Section: Tweaks
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.jtisvn.appdata_2.7.1_iphoneos-arm64.deb
-Size: 1718740
-MD5sum: 6a610af32d17a05b184973cedc3c6801
-SHA1: 139b1dcdba1c8695519982347fa4f207d54f94f0
-SHA256: e4bae3f3a0dcf7c2762d415b965823e43f6b6a9ceec2bf1e010f6f5a9ab748a3
-SHA512: 73638381057739d7d2e4837b69389d3c99f9009b2e0af6f60267cb4b27db888e6daa0d8e729cdb454afed51584a9cda61f93d75744fbb4de114b0fc74dbb549a
-Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
-Name: AppData (Rootless)
-SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
-Depiction: https://jtisvn.github.io/depictions/AppData.html
-Icon: https://jtisvn.github.io/sectionIcons/AppData.png
-Author: iosdump
-
-Package: com.jtisvn.appdata
 Architecture: iphoneos-arm64e
 Version: 2.7.1
 Section: Tweaks
@@ -20384,67 +20283,6 @@ MD5sum: f3cc6656c8d2aeb2101d254598c4f921
 SHA1: 1a44fb9eccf7333ac00a1f0af2ccaf341315c24a
 SHA256: 7f13a96c075772f7404e0fdbd2e71b594d8e26d3a8a0a045ae40b199f9ae60e8
 SHA512: ee80d51b16c03d0ce079a7cb8a4d2b630de630407206459810d772bcaefb7503175b7a35d5a5fefbc8b63178d112c380bb19e33855a376e2e41ab6d94a12d77c
-Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
-Name: AppData (Roothide)
-SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
-Depiction: https://jtisvn.github.io/depictions/AppData.html
-Icon: https://jtisvn.github.io/sectionIcons/AppData.png
-Author: iosdump
-
-Package: com.jtisvn.appdata
-Architecture: iphoneos-arm
-Version: 2.7.3
-Section: Tweaks
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.jtisvn.appdata_2.7.3_iphoneos-arm.deb
-Size: 1711036
-MD5sum: b2c6c07a1bca919d063a3588dd53523c
-SHA1: fbabf8c8263af76517f095d7ba5bbea674c33787
-SHA256: 605dc5d68ca1f3169a75ba068823bdaf9768428cf7df63fbb962eeb2802cb1b3
-SHA512: 43ac2a562a21d42143afdc29dc00c9ef9b806fcc2566cc551983aa5cfb8b81f5c8e2a5e054c2ed98193879e0b62a25e61890d625737ff3e52653a380d2b9a49e
-Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
-Name: AppData
-SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
-Depiction: https://jtisvn.github.io/depictions/AppData.html
-Icon: https://jtisvn.github.io/sectionIcons/AppData.png
-Author: iosdump
-
-Package: com.jtisvn.appdata
-Architecture: iphoneos-arm64
-Version: 2.7.3
-Section: Tweaks
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.jtisvn.appdata_2.7.3_iphoneos-arm64.deb
-Size: 1712680
-MD5sum: 99d579d58948ff981cb0dab111f0e0d3
-SHA1: 91915a6c271c2d3f7798f48e6a1691fc7243e9a0
-SHA256: 3862aa5088bc890a74e61c54f31b4a31367b858f064eaec14b6ffc5ad69edc96
-SHA512: 8aa551c76bb05dc29e5cc29cb97b940b3cb02f6363977d518203b6a8723f9037a80950603a02b0aac46cdde72d851262a42572708ed120c8a3596664d3d900f5
-Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
-Name: AppData (Rootless)
-SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
-Depiction: https://jtisvn.github.io/depictions/AppData.html
-Icon: https://jtisvn.github.io/sectionIcons/AppData.png
-Author: iosdump
-
-Package: com.jtisvn.appdata
-Architecture: iphoneos-arm64e
-Version: 2.7.3
-Section: Tweaks
-Maintainer: iosdump
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.jtisvn.appdata_2.7.3_iphoneos-arm64e.deb
-Size: 1701228
-MD5sum: 70767ff0add9a488f3ee51e7bdaeef74
-SHA1: 32585d5e1b32c929d79511fe36b9f2b695ff8792
-SHA256: dcfce4ae214246dc26f7076bbfc7c95119c2c21cad58f1484ce44c3531167475
-SHA512: 3e22b93d1681faf7cfd1f86e81730091d06e80bbaec45220e0d865b0fc130fcc8b9f6d972489c21938b22a4fada05ecb2c1065d9bb353992da0aab968b3b5c5b
 Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
 Name: AppData (Roothide)
 SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
@@ -20506,6 +20344,47 @@ MD5sum: 9cd27fb934667c1e1a207eba1a1e68e9
 SHA1: c5cf72be89866b70b0865001c9b50707f22c64b0
 SHA256: 6bd96b20f99139177facb8d947ef15eb42e2e491af29a39202020ead2dbf057c
 SHA512: 4e4fd5f69f67bc7448652067880d635ece9a073357e3ab235972a9118d944b7ff7bec67c7bb9196a1179d09e4862557c9c58d45e64e32855ef31a25489111814
+Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
+Name: AppData (Roothide)
+SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
+Depiction: https://jtisvn.github.io/depictions/AppData.html
+Icon: https://jtisvn.github.io/sectionIcons/AppData.png
+Author: iosdump
+
+Package: com.jtisvn.appdata
+Architecture: iphoneos-arm64
+Version: 2.7.5k
+Section: Tweaks
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.jtisvn.appdata_2.7.5k_iphoneos-arm64.deb
+Size: 1734040
+MD5sum: 4b34080a2db5c0f4f1318e63f043d304
+SHA1: 88bf121fc9d43a9ad30d5361f863e0ab1367fa82
+SHA256: d4663e62d81ea251969b2808ea390a2280241ed47f6f34dc41483fa72d18b327
+SHA512: 5e06d317bd3ff54b07b0e69d10c941f5ace874d613cbc94c209682d255fa1734722486383911646871a7ebfc634be89d0745e08d1965565c7d6ccd3ab1d79ec2
+Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
+Name: AppData (Rootless)
+SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
+Depiction: https://jtisvn.github.io/depictions/AppData.html
+Icon: https://jtisvn.github.io/sectionIcons/AppData.png
+Author: iosdump
+
+Package: com.jtisvn.appdata
+Architecture: iphoneos-arm64e
+Version: 2.7.5k
+Section: Tweaks
+Maintainer: iosdump
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.jtisvn.appdata_2.7.5k_iphoneos-arm64e.deb
+Size: 1721732
+MD5sum: 5097fc0a88c3bd5ae86e21a923a84aca
+SHA1: c3be2aea46d388cf3a724213c029ca016c56e2f5
+SHA256: 6a4ccea14ce52246e269a4222136b3575910c9437c22568bb41a7d5d76a4c3f0
+SHA512: f261faae8019674f9ba1e0af1c2a6388c9004ada9a08dc9451dd9b967cb037273aa444b4df779abbec6b7b5ab3f21a9e388b2ab85dd352bc5d0a9300bd9f4366
 Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
 Name: AppData (Roothide)
 SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
@@ -23587,6 +23466,47 @@ Depiction: https://k37ios.pages.dev/info/depictions/PrismClock.html
 SileoDepiction: https://k37ios.pages.dev/info/sileodepictions/PrismClock.json
 Icon: https://k37ios.pages.dev/assets/PrismClock.png
 
+Package: com.kitsudo.prismclock
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 468
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.kitsudo.prismclock_1.2.0_iphoneos-arm64.deb
+Size: 60344
+MD5sum: 48e93dc3b84fd106d072adf138179e7e
+SHA1: 00e829317f87b2d4e8731a1b49df25c0d38a30da
+SHA256: 446a2628e65c1499a9fa67c3d1a13b858cb189b227a97eb7aa07e17d5b95ed00
+SHA512: c8a54a6d2c6e75468c007872c38cca06232f0eed3609696bacbaaa77098f54a4273f33d0671f7a153bb8e8eb0f949b91fbbf22874945dcba5c77208746bd96cf
+Description: Hiệu ứng màu gradient cho đồng hồ/ngày Màn hình khóa; cầu nối biểu tượng LiquidGlss
+Name: PrismClock (Rootless)
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/PrismClock.html
+SileoDepiction: https://k37ios.pages.dev/info/sileodepictions/PrismClock.json
+Icon: https://k37ios.pages.dev/assets/PrismClock.png
+
+Package: com.kitsudo.prismclock
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 468
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.kitsudo.prismclock_1.2.0_iphoneos-arm64e.deb
+Size: 58988
+MD5sum: 7f1cad64976eaf8c8de7c165a0bfc173
+SHA1: 4c7671389b43452cd36d1760eab03d1e1846f856
+SHA256: 91538f4e36c891fa923ca04a7e31b05503edf44a2f79a3ad6a49edf176abc056
+SHA512: 60e45385980f7696dbbb7326e5f60cc32cd1729481518eb358bec42d4f156a5d803d02efc0d7dd5d7a8d04b5834614746d63199c5a7abde19ca343e9f2579359
+Description: Hiệu ứng màu gradient cho đồng hồ/ngày Màn hình khóa; cầu nối biểu tượng LiquidGlss
+Name: PrismClock (Roothide)
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/PrismClock.html
+SileoDepiction: https://k37ios.pages.dev/info/sileodepictions/PrismClock.json
+Icon: https://k37ios.pages.dev/assets/PrismClock.png
+
 Package: com.kitsudo.tiktokautoswipe
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -23669,17 +23589,17 @@ Icon: https://jtisvn.github.io/sectionIcons/goiviethoa.png
 
 Package: com.kitsudo.triggrvh
 Architecture: iphoneos-arm64
-Version: 1.0.2
+Version: 1.0.3
 Section: Tweaks
 Maintainer: Kitsudo
-Installed-Size: 296
+Installed-Size: 364
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.kitsudo.triggrvh_1.0.2_iphoneos-arm64.deb
-Size: 26352
-MD5sum: f45fd30f4eea061de2e73c32d7757e58
-SHA1: 644e157b0f4cd7a6941817ef8997ad3b27bdc990
-SHA256: 31cf8627699dfde235b9146d211cb2ae92bd8288d2065fd459496606c7f78aea
-SHA512: f677918f13e848a2b1f338dc1ad79bb79b81a52d715163c76635d955c1027297fac88a0b4f0ade0ff5e2e29856a72066b77f9d32c9a7ccc73951eb93a4aca310
+Filename: ./debs/com.kitsudo.triggrvh_1.0.3_iphoneos-arm64.deb
+Size: 33180
+MD5sum: 98d165f4096fff58e41bf6543c3837b8
+SHA1: c4ada479689608e0a43ce8a49de08222e03ca19a
+SHA256: 14e4ec6abf3c8106098b6df8fe155211605c4d43265fe6a2651abb8be2844abe
+SHA512: fdee555102edc74c0a38d8fb57adf2240f598c0f26f3c94730f24f9223872b7eb5277d4f37ecc91cafa771ada32e80ae439ad4c38e3cb1a31210f42df9f02a45
 Description: Thêm ngôn ngữ Tiếng Việt trong giao diện cài đặt và ứng dụng Triggr
 Name: Triggr gói Việt Hoá (Rootless)
 Author: Kitsudo
@@ -23689,18 +23609,18 @@ Icon: https://jtisvn.github.io/sectionIcons/goiviethoa.png
 
 Package: com.kitsudo.triggrvh
 Architecture: iphoneos-arm64e
-Version: 1.0.2
+Version: 1.0.3
 Section: Tweaks
 Maintainer: Kitsudo
-Installed-Size: 296
+Installed-Size: 364
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.kitsudo.triggrvh_1.0.2_iphoneos-arm64e.deb
-Size: 24476
-MD5sum: 7db238ffc56aba20a91c3f9d8c7438a8
-SHA1: c9d66f06e8a6d90361d9d9b6fb6410e21485ba37
-SHA256: c709aa66ef5e5a7ddb8187bdac9b33722965abad1457a393a70823721c4993d7
-SHA512: a6cbe5ee5881ec301ebfd192bdfbd12d440c1d7f591a934be42ff198f4cc146e88be47890ebbe1d28564b98ad146ec949871854da71e27d31985d07279a7138b
+Filename: ./debs/com.kitsudo.triggrvh_1.0.3_iphoneos-arm64e.deb
+Size: 32092
+MD5sum: c3057028801c94a8273017a189760b0b
+SHA1: 5e0810efcc5c32889f4dd87a21bbf12a4fae59cb
+SHA256: 1fb50314814d511da38c6a416e017ed68ffd28791f753dc5ea7a5d09a303f150
+SHA512: f8243d7542d00e0208e2fa62e00e518329999721a0e8abac728fc0a394a1404b7bc8ff4c7a48aa08b2caa94cd3127b557a712a9618c412f75d1fab5b55c493c2
 Description: Thêm ngôn ngữ Tiếng Việt trong giao diện cài đặt và ứng dụng Triggr
 Name: Triggr gói Việt Hoá (Roothide)
 Author: Kitsudo
@@ -26606,6 +26526,47 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/ytvideooverlay.html
 SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/ytvideooverlay.json
 Icon: https://jtisvn.github.io/sectionIcons/Caidat.png
+
+Package: com.quyluong.dockpre
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: quyluong
+Installed-Size: 652
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.quyluong.dockpre_1.0.0_iphoneos-arm64.deb
+Size: 119984
+MD5sum: 4800a493a254457dbc5657673757a61e
+SHA1: b80574a9e162fc10c54fc4dbc3c3e7def3b844e8
+SHA256: 82e64729cb802cd9ba990e4c03ed2c4baa7d1dd0ee67c0360be1a6dbf99aaca8
+SHA512: 7e6f9d68601a5de58d39681de4808ecfc2a1f97fa9d12d94912c841a6ba6c5f1159192873b939b4e7c48196ebcdb49371c05748c557c96f2990f8ff6dc6e1948
+Description: Nền ảnh và video cho Dock iPhone.
+Name: DockPremium (Rootless)
+Author: quyluong
+SileoDepiction: https://jtisvn.github.io/sileodepictions/DockPremium.json
+Depiction: http://jtisvn.github.io/depiction/DockPremium.html
+Icon: https://jtisvn.github.io/sectionIcons/DockPremium.png
+
+Package: com.quyluong.dockpre
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: quyluong
+Installed-Size: 652
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.quyluong.dockpre_1.0.0_iphoneos-arm64e.deb
+Size: 120100
+MD5sum: c17b181eb7976cc7fc0cc6356f66e53d
+SHA1: 5925ce70d6dae5924561e1cc34a1d3da5fa01bb9
+SHA256: a40e8523cb5cdafa2081b4e7a59920b43093ba606736238f6cc8dfd91274f2a2
+SHA512: c393577feb0efb608a80dff4442d14ded1448287e6e749bb809fed3e51bb854c76dfcfaef40ab1382e231330b995f9e60186b7252f5e592b8dde0f06cf0d9f93
+Description: Nền ảnh và video cho Dock iPhone.
+Name: DockPremium (Roothide)
+Author: quyluong
+SileoDepiction: https://jtisvn.github.io/sileodepictions/DockPremium.json
+Depiction: http://jtisvn.github.io/depiction/DockPremium.html
+Icon: https://jtisvn.github.io/sectionIcons/DockPremium.png
 
 Package: com.raulsaeed.bhtiktok++s
 Architecture: iphoneos-arm64

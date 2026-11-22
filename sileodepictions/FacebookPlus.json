@@ -109,7 +109,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "19/11/2026",
+"text": "22/11/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -127,7 +127,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.8",
+"text": "1.0.9",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -275,7 +275,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "November 19, 2026",
+"text": "November 22, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -293,7 +293,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.8",
+"text": "1.0.9",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -358,7 +358,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 1.0.8\n- Bản bảo trì: Tắt HDR hoạt động đúng trên các view ảnh/video/Reels của Facebook (#7), kèm fix OLED và 2 công tắc mới.\n- Hiện đường phân cách bài viết (OLED): bật/tắt đường chia bài trong Giao diện (mặc định bật).\n- Yêu cầu quyền (Tải xuống): cấp hoặc kiểm tra lại quyền Ảnh ngay trong cài đặt Tải xuống.\n- Sửa OLED làm đen nhầm bài đăng giao diện sáng (#8), sửa lỗi font tùy chỉnh bị phình to khi gõ bình luận, làm gọn cảnh báo lưu ảnh/Story và hoàn thiện dịch tiếng Việt + 16 ngôn ngữ.\n- Xóa banner sản phẩm bình luận nay ẩn cả thẻ sản phẩm trong video Reels.\n- Thêm gói RootHide .deb và TrollFools zip (không kèm mã FB), bỏ file FacebookPlus.dylib rời và bớt spam log plus.*.\n- Lưu ý: Chỉ là bản preview phía client, mở khóa tính năng trả phí có thể gây rủi ro cho tài khoản.",
+"markdown": "### Phiên bản 1.0.9\n- Tự động chỉnh cỡ chữ tiêu đề cài đặt theo màn hình và Display Zoom, tự xuống dòng không bị cắt ...\n- Sửa lỗi OLED bị nửa đen nửa sáng khi chuyển từ Tối sang Sáng (#10) bằng màu động và layout pass của window.\n- Sửa màn hình chọn ngôn ngữ lần đầu (#9) bị kẹt thông báo chưa tải gói ngôn ngữ bằng cách tự động nhấn thử lại.\n- Sửa hàng menu bên trái di chuyển mượt cùng danh sách và ẩn trọn nội dung + đường kẻ khi ẩn mục đang mở.\n- Dọn cache chạy trước khi khởi động qua thư mục tạm, giữ nguyên phiên đăng nhập, WebKit và file đang tải.\n- Khôi phục nhấn giữ chữ facebook mở cài đặt, cấp thư mục Library/Caches cho container bản re-signed, nhường quyền gốc trên .deb jailbreak và cải thiện vị trí Toast.\n- Sắp xếp lại công tắc Stories, giảm trùng lặp log Mach-O và hoàn thiện bản dịch 18 ngôn ngữ.\n- Cải tiến công cụ kiểm tra mã chết, chẩn đoán log cho bản sideload và kiểm tra hook với radare2.",
 "useSpacing": true
 },
 {
@@ -380,7 +380,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Version 1.0.8\n- Maintenance release: Disable HDR now clamps Facebook's custom image views and video/Reels paths (#7), alongside an OLED fix and two new toggles.\n- Show Post Dividers (OLED): toggle separator lines between posts in Appearance (on by default).\n- Request Permission (Downloads): grant or re-check Photos access directly in Downloads settings.\n- Fixes: OLED no longer darkens light-appearance cards (#8); custom font stops growing while typing in comments; cleaner save failure alert and no duplicate Story save notice; completed Vietnamese picker and translations across 16 locales.\n- Remove Comment Product Banner now also hides the in-video Reel product card.\n- Under the hood: Added roothide .deb and TrollFools zip variants (no Facebook code), removed loose FacebookPlus.dylib, and reduced plus.* diagnostic log spam.\n- Disclaimer: Client-side preview only; unlocking paid features can put your account at risk.",
+"markdown": "### Version 1.0.9\n- Auto-adjusting font size for settings titles based on screen size and Display Zoom with multi-line wrapping instead of truncating with ....\n- Fixed OLED leaving the UI half black after switching to Light (#10) using dynamic colors and window layout pass.\n- Fixed the language wall at first launch (#9) where picking a language could stall on missing pack prompts by auto-tapping Try Again.\n- Fixed left-menu row motion with expanding sections and hiding a section now removes its contents and rules.\n- Cache sweep now runs before startup via a temporary staging folder while preserving account sessions, WebKit storage, and active downloads.\n- Restored long-pressing the facebook wordmark, created Library/Caches for re-signed containers, stood down sideload shims on .deb jailbreak installs, and improved Toast positioning.\n- Reorganized Stories toggles, deduplicated hook installation logs, and completed translations across all 18 languages.\n- Added dead-code checks, debug diagnostics for sideloaded builds exported in Settings logs, and unified repository checks with radare2.",
 "useSpacing": true
 },
 {
