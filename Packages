@@ -11423,45 +11423,6 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/FastLock.json
 
 Package: com.jtis.filzacrack
 Architecture: iphoneos-arm64
-Version: 1.1-8
-Section: Tweaks
-Maintainer: Netskao
-Installed-Size: 88
-Depends: firmware (>= 15.0), mobilesubstrate, com.tigisoftware.filza64bit
-Filename: ./debs/com.jtis.filzacrack_1.1-8_iphoneos-arm64.deb
-Size: 5008
-MD5sum: c489cc78a0dd63ac96cc0c5f7c9df55e
-SHA1: 08674bcc9f022623e96576e165f251253026f6d9
-SHA256: 3fcba824327405f73a5e0a30a945c5fc38cf706b11d3faef22e6f311be8e5476
-SHA512: 6ad640c3283a45e3706f9eb437585120e3b5693a384aa7790d650a812e0e03a977d2eb634f6fe5df73342e924661b096424736e98f025325ce86f26d1a6612ef
-Homepage: https://tigisoftware.com/cydia/
-Description: Kích hoạt tất cả quyền chức năng cho Filza bản chính thức.
-Name: Filza Crack (Rootless)
-Author: Netskao
-Icon: https://jtisvn.github.io/sectionIcons/Caidat.png
-
-Package: com.jtis.filzacrack
-Architecture: iphoneos-arm64e
-Version: 1.1-8
-Section: Tweaks
-Maintainer: Jtis Repo
-Installed-Size: 72
-Pre-Depends: rootless-compat(>= 0.1)
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: ./debs/com.jtis.filzacrack_1.1-8_iphoneos-arm64e.deb
-Size: 5424
-MD5sum: d84a0b109da594f2ea358939b8b300b0
-SHA1: 61935e5b1354c27ed092eaf9ffc817317160bf7c
-SHA256: 8d09294b88e6bfc5848adedfa8f1ad4c6b84674fc1ed16c2efc51f6429ebb7e0
-SHA512: abf5a5fd5e0b91ed38c511475a843ec9d6274923ff7b3a6ed264f3cdf1976fffc7fbc32afd2d5dd979a0485b77c71f21d4dfe1016806cc04c3caf51cb3ef009b
-Homepage: https://tigisoftware.com/cydia/
-Description: Kích hoạt tất cả quyền chức năng cho Filza bản chính thức.
-Name: Filza Crack (Roothide)
-Author: Netskao
-Icon: https://jtisvn.github.io/sectionIcons/Caidat.png
-
-Package: com.jtis.filzacrack
-Architecture: iphoneos-arm64
 Version: 1.1-9
 Section: Tweaks
 Maintainer: JTISVN Repo
@@ -20270,27 +20231,6 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/AnxieTea.json
 Depiction: http://jtisvn.github.io/depiction/AnxieTea.html
 
 Package: com.jtisvn.appdata
-Architecture: iphoneos-arm64e
-Version: 2.7.1
-Section: Tweaks
-Maintainer: iosdump
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.jtisvn.appdata_2.7.1_iphoneos-arm64e.deb
-Size: 1706844
-MD5sum: f3cc6656c8d2aeb2101d254598c4f921
-SHA1: 1a44fb9eccf7333ac00a1f0af2ccaf341315c24a
-SHA256: 7f13a96c075772f7404e0fdbd2e71b594d8e26d3a8a0a045ae40b199f9ae60e8
-SHA512: ee80d51b16c03d0ce079a7cb8a4d2b630de630407206459810d772bcaefb7503175b7a35d5a5fefbc8b63178d112c380bb19e33855a376e2e41ab6d94a12d77c
-Description: Xem dữ liệu ứng dụng và quản lý ứng dụng trên màn hình chính.
-Name: AppData (Roothide)
-SileoDepiction: https://jtisvn.github.io/sileodepictions/AppData.json
-Depiction: https://jtisvn.github.io/depictions/AppData.html
-Icon: https://jtisvn.github.io/sectionIcons/AppData.png
-Author: iosdump
-
-Package: com.jtisvn.appdata
 Architecture: iphoneos-arm
 Version: 2.7.5
 Section: Tweaks
@@ -24194,73 +24134,19 @@ Icon: https://mlgm66.github.io/icon/FilzaCrack.png
 
 Package: com.mlgm.filzapatch
 Architecture: iphoneos-arm64e
-Version: 1.0.1
+Version: 1.1.5
 Section: Tweaks
 Maintainer: mlgm
-Installed-Size: 154
-Depends: firmware (>= 15.0), com.roothide.patchloader (>= 0.0.8), roothide (>= 0.1.0)
+Installed-Size: 143
+Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (>> 5.0.1-5)
 Conflicts: roothide.patches.filza
-Filename: ./debs/com.mlgm.filzapatch_1.0.1_iphoneos-arm64e.deb
-Size: 38778
-MD5sum: fcaa25746aa2c5755f622d459852b2eb
-SHA1: 8718f02ad2d28d2634c5ab242d0faa5e0c523671
-SHA256: 15d96e0255bdc5bcd6db04036b9ee4c1e64c746e6468d18926ac8d4731cd8c72
-SHA512: 3715a3293f01712fdbe642ecba751400188e461ea8d006223d27cd926bf991828f4117ee590fff52ac297855561e6314f5584587ff749df469ee82ac793280de
-Description: Filza 5.x 的 RootHide 动态补丁
-Name: Filza Patch
-Icon: https://mlgm66.github.io/icon/FilzaPatch.png
-
-Package: com.mlgm.filzapatch
-Architecture: iphoneos-arm64e
-Version: 1.0.2
-Section: Tweaks
-Maintainer: mlgm
-Installed-Size: 170
-Depends: firmware (>= 15.0), com.roothide.patchloader (>= 0.0.8), roothide (>= 0.1.0)
-Conflicts: roothide.patches.filza
-Filename: ./debs/com.mlgm.filzapatch_1.0.2_iphoneos-arm64e.deb
-Size: 39566
-MD5sum: f37d4476873e51e021f82f544b64e719
-SHA1: 9fe3f9db3bb1bdb44372a55ee03b751e02bf5b4f
-SHA256: d74f3b167f62dc5fd5325a43dc7fc926f483a98989c98339d6a4754e72505bd3
-SHA512: 8f7014099ebf76dbf7f9722bcd3fc58c2ddd36d41015b738dd33ee328fb5bfc4a0fb0b336a3ae95b4487f5962c77bed08ef662422e775c931a10a582db397a0e
-Description: Filza 5.x 的 RootHide 动态补丁
-Name: Filza Patch
-Icon: https://mlgm66.github.io/icon/FilzaPatch.png
-
-Package: com.mlgm.filzapatch
-Architecture: iphoneos-arm64e
-Version: 1.1.3
-Section: Tweaks
-Maintainer: mlgm
-Installed-Size: 178
-Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (= 5.0.1-4)
-Conflicts: roothide.patches.filza
-Filename: ./debs/com.mlgm.filzapatch_1.1.3_iphoneos-arm64e.deb
-Size: 10810
-MD5sum: dca08931ced03f5f38caecd28359bf58
-SHA1: 2620ea5b61d128a31d30b0b4b98e338d24ca5c83
-SHA256: 5300df2e4cc6865aed96996931c365ec118bb6348238ebbd9c824032dd02d7ab
-SHA512: 07a8a203b06b42ca343e80f0778f4d567a4f0fb27d2db65cb69dc36ca3023b19c290a8670555f855fe9740577f71bc1a5f91dfdc8b930498111bfbf7ddfaa186
-Description: 适用于 Filza 5.0.1-4，增加常用随机化路径收藏、调整 Documents 路径，并注册 filza:// 跳转。
-Name: Filza Patch
-Icon: https://mlgm66.github.io/icon/FilzaPatch.png
-
-Package: com.mlgm.filzapatch
-Architecture: iphoneos-arm64e
-Version: 1.1.4
-Section: Tweaks
-Maintainer: mlgm
-Installed-Size: 178
-Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (= 5.0.1-6)
-Conflicts: roothide.patches.filza
-Filename: ./debs/com.mlgm.filzapatch_1.1.4_iphoneos-arm64e.deb
-Size: 10820
-MD5sum: 02ee26bb1df6e903dbcb6c3030576633
-SHA1: b1f97dd231b8bd54dbd32a38660bf1e3244b5c82
-SHA256: cfa1041d754497c956269f51152335efef5f8dca057860addbc8e1fe3043d651
-SHA512: 9c309214f5cebeddad28738d8d1838e722ab6d7dc69baed365ecf3c836b83ac2e97d57fef53f222ab89ece47f113be9f10f0faf46ad8dbfc24f0b56c4c8a2b8f
-Description: 适用于 Filza 5.0.1-6，增加常用随机化路径收藏、调整 Documents 路径，并注册 filza:// 跳转。
+Filename: ./debs/com.mlgm.filzapatch_1.1.5_iphoneos-arm64e.deb
+Size: 10886
+MD5sum: 00b0280175955d4cd6b4c47f8e925675
+SHA1: 40e99e09da29464872f31e32932a5a6bf98beb7b
+SHA256: 14b7a854bb38d812e71ef80c0471ce4ef54be2519f70313dfed0697d1c01f7b6
+SHA512: b3d99bac8f32c00bcfae851ae7656dd9fd5d702111d36de202c0cde1263395fffe011131a9d8d651190ba56e8d8ecfaf1901fcf70527b54b2073e7938cc2bbc6
+Description: 为 RootHide 版 Filza 增加常用随机路径收藏，将原生 Applications 和 Documents 指向越狱根，并注册 filza:// 跳转。
 Name: Filza Patch
 Icon: https://mlgm66.github.io/icon/FilzaPatch.png
 
@@ -28091,101 +27977,6 @@ SHA1: 718d5c9bb34d0c749ca311e4917736804fe217ec
 SHA256: 35be3aa392b06cd7ed53dd3aa05bf5c3ddaa126ee692b33fba67321fc6cec28d
 SHA512: bcd8b044a4b877f5a2873b009ac40f0d61293ab01cf61326950a6137bfb55bb1445af0b395023ce910abc238456c39c5baedc4379ab2bc9904b16850746a12c8
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 11+. This version only supports 64-bit devices
-Name: Filza File Manager 64-bit
-Author: TIGI Software
-
-Package: com.tigisoftware.filza64bit
-Architecture: iphoneos-arm64e
-Version: 5.0.1-2
-Section: Utilities
-Maintainer: TIGI Software
-Installed-Size: 28321
-Depends: firmware (>= 15.0), com.mlgm.filzapatch
-Recommends: zip, tar
-Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
-Filename: ./debs/com.tigisoftware.filza64bit_5.0.1-2_iphoneos-arm64e.deb
-Size: 11222784
-MD5sum: 777291dd94543c3c5a6e3edc01259d81
-SHA1: c6924019be8194718197fbcfd400be6fd09c725b
-SHA256: f73d3cdfb8ae3d1a824de2014df7c24ca77b459ade027096e1a48c0b52fce147
-SHA512: 4f7632e3ce2e22ea7d4e02222bf312606907f44147fdf071c922f0201865c701327b53d5323a9d59625c1c9c7d5272a84cca21adc874d5fe8fbe51a4741fcf70
-Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
-Name: Filza File Manager 64-bit
-Author: TIGI Software
-
-Package: com.tigisoftware.filza64bit
-Architecture: iphoneos-arm64
-Version: 5.0.1-3
-Section: Utilities
-Maintainer: TIGI Software
-Installed-Size: 32348
-Depends: firmware (>= 15.0)
-Recommends: zip, tar
-Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
-Filename: ./debs/com.tigisoftware.filza64bit_5.0.1-3_iphoneos-arm64.deb
-Size: 12375808
-MD5sum: 86a09861c52dc64e43c2a4ff4affacf4
-SHA1: afba0836152724025e00c8d0939dd4bbb56d4ad4
-SHA256: c8f9d4d454ed97c16968b29af0fa42ac8c1b83b3e37c28a4b4787e2e57aea158
-SHA512: 43af178be80d33e2a206ab7206400f4c986a292c40239fd88b4b12aa24a361e516e812096a5a70abd6404ff24346d4d6515792d508cfe2ed9775495fd306b69f
-Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
-Name: Filza File Manager 64-bit
-Author: TIGI Software
-
-Package: com.tigisoftware.filza64bit
-Architecture: iphoneos-arm64e
-Version: 5.0.1-3
-Section: Utilities
-Maintainer: TIGI Software
-Installed-Size: 28616
-Depends: firmware (>= 15.0), com.mlgm.filzapatch (>= 1.0.2)
-Recommends: zip, tar
-Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
-Filename: ./debs/com.tigisoftware.filza64bit_5.0.1-3_iphoneos-arm64e.deb
-Size: 12433456
-MD5sum: 8873db32acc0ffc386269c2e258f2aa3
-SHA1: ba6324fda7d3f702e8267496c6b6c8c7c4f492b2
-SHA256: 1c0d6c6998cafab2265b9a9af17dcbb6738d3e5eb2d616d7dc21c814daadb743
-SHA512: 38b3f072e8cf3c6917d54f66b68a4ca4bf1e4253511b7209a79450122ff231a2a65a02ef137b70e9b90f0aaa792883bbf6467fa3e6a71870f1c54a0260e80c9d
-Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
-Name: Filza File Manager 64-bit
-Author: TIGI Software
-
-Package: com.tigisoftware.filza64bit
-Architecture: iphoneos-arm64
-Version: 5.0.1-4
-Section: Utilities
-Maintainer: TIGI Software
-Installed-Size: 32452
-Depends: firmware (>= 15.0)
-Recommends: zip, tar
-Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
-Filename: ./debs/com.tigisoftware.filza64bit_5.0.1-4_iphoneos-arm64.deb
-Size: 12403594
-MD5sum: 2185bc1bdfea90acb051f9e927a7a8cb
-SHA1: 6d3b97f6d95cb13aa82974f98c65ca6b997488d8
-SHA256: c00b480f817606c0232fcd6424498ccd64bcffc39e754e2681e5dd3cf82c440b
-SHA512: cfea9ce2e7b2b26f24a242f428997fa876156721d705560c1bb20dffe74add4fcc4c104a855421a1cf2b8be698ff04bd930930993934c750a4298624ed65827d
-Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
-Name: Filza File Manager 64-bit
-Author: TIGI Software
-
-Package: com.tigisoftware.filza64bit
-Architecture: iphoneos-arm64e
-Version: 5.0.1-4
-Section: Utilities
-Maintainer: TIGI Software
-Installed-Size: 32452
-Depends: firmware (>= 15.0)
-Recommends: zip, tar
-Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
-Filename: ./debs/com.tigisoftware.filza64bit_5.0.1-4_iphoneos-arm64e.deb
-Size: 12403684
-MD5sum: 04ffba4f80fc367442c3a3ab842fa848
-SHA1: 44aeb5244f2c4cb99e8f1fbb3d4ad230371c288d
-SHA256: fce1bdcef31a121594158ceb169614a0b37a8b98747b32f238f68460ef2d3e60
-SHA512: 2e0759e82f3cb61efbe050d6613fd0a0da1f4bd093ab02f11982d3a7460dd6d3ed1ac7d92dd1ecce61db62ed370a3c012ad0bce54aaf6435982b75192be76c91
-Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 Name: Filza File Manager 64-bit
 Author: TIGI Software
 
