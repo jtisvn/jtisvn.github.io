@@ -109,7 +109,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "22/11/2026",
+"text": "26/11/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -127,7 +127,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.9",
+"text": "1.1.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -275,7 +275,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "November 22, 2026",
+"text": "November 26, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -293,7 +293,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.9",
+"text": "1.1.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -358,7 +358,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 1.0.9\n- Tự động chỉnh cỡ chữ tiêu đề cài đặt theo màn hình và Display Zoom, tự xuống dòng không bị cắt ...\n- Sửa lỗi OLED bị nửa đen nửa sáng khi chuyển từ Tối sang Sáng (#10) bằng màu động và layout pass của window.\n- Sửa màn hình chọn ngôn ngữ lần đầu (#9) bị kẹt thông báo chưa tải gói ngôn ngữ bằng cách tự động nhấn thử lại.\n- Sửa hàng menu bên trái di chuyển mượt cùng danh sách và ẩn trọn nội dung + đường kẻ khi ẩn mục đang mở.\n- Dọn cache chạy trước khi khởi động qua thư mục tạm, giữ nguyên phiên đăng nhập, WebKit và file đang tải.\n- Khôi phục nhấn giữ chữ facebook mở cài đặt, cấp thư mục Library/Caches cho container bản re-signed, nhường quyền gốc trên .deb jailbreak và cải thiện vị trí Toast.\n- Sắp xếp lại công tắc Stories, giảm trùng lặp log Mach-O và hoàn thiện bản dịch 18 ngôn ngữ.\n- Cải tiến công cụ kiểm tra mã chết, chẩn đoán log cho bản sideload và kiểm tra hook với radare2.",
+"markdown": "### Phiên bản 1.1.1\n- Gỡ bỏ các nút video có thể di chuyển/tự mờ dần (giữ lại Chế độ Rạp phim (Cinema Mode), Tải xuống và Ẩn thanh biểu tượng cảm xúc bình luận); cả hai công tắc ẩn menu bên trái nay mặc định tắt trên bản cài mới\n- Sửa lỗi giật khi cuộn và crash (lỗi hồi quy từ v1.1.0) do quét giao diện 0.75 giây và việc bọc/giải phóng màu đệ quy\n- Thêm cơ chế khóa cài đặt (install latch) cho 12 kiểm tra lớp HDR để không lặp lại trên hàng trăm ảnh được tải\n- Sửa nền Marketplace bị xám và trang sản phẩm nửa đen nửa xám (#19) bằng cách hook luồng vẽ của React Native và sửa lỗi khớp tiền tố FBP quá rộng\n- Sửa ba màu xám trong Tìm kiếm, vòng tròn xám phía sau nút ba chấm và các ô xám phía sau lối tắt menu bên trái (#19)\n- Sửa cả hai luồng thanh Stories (#17), thông báo \"Bạn có quan tâm bài viết này không?\" (#18) và việc bỏ qua xác nhận khi không tìm thấy view controller\n- Sửa lỗi gói RootHide không nạp được do thiếu đường dẫn tìm kiếm runtime và liên kết Substrate cố định\n- Cải tiến: chuyển 8 hộp thoại xác nhận sang thẻ riêng của tweak (chữ căn giữa, nút cạnh nhau, nút hủy diệt màu đỏ, hiệu ứng Liquid Glass trên iOS được hỗ trợ) và phản chiếu giá trị theo dõi từng khung hình để lớp phủ Reels mượt hơn.",
 "useSpacing": true
 },
 {
@@ -380,7 +380,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Version 1.0.9\n- Auto-adjusting font size for settings titles based on screen size and Display Zoom with multi-line wrapping instead of truncating with ....\n- Fixed OLED leaving the UI half black after switching to Light (#10) using dynamic colors and window layout pass.\n- Fixed the language wall at first launch (#9) where picking a language could stall on missing pack prompts by auto-tapping Try Again.\n- Fixed left-menu row motion with expanding sections and hiding a section now removes its contents and rules.\n- Cache sweep now runs before startup via a temporary staging folder while preserving account sessions, WebKit storage, and active downloads.\n- Restored long-pressing the facebook wordmark, created Library/Caches for re-signed containers, stood down sideload shims on .deb jailbreak installs, and improved Toast positioning.\n- Reorganized Stories toggles, deduplicated hook installation logs, and completed translations across all 18 languages.\n- Added dead-code checks, debug diagnostics for sideloaded builds exported in Settings logs, and unified repository checks with radare2.",
+"markdown": "### Version 1.1.1\n- Removed movable/auto-fading video buttons (kept Cinema Mode, Download, and Hide Comment Emoji Bar); both left-menu hide toggles now start off on fresh installs\n- Fixed scrolling stutters and crashes (v1.1.0 regression) caused by the 0.75s appearance sweep and recursive color wrapping/releasing\n- Added install latches for the 12 HDR class checks so they no longer repeat across hundreds of loaded images\n- Fixed grey Marketplace backgrounds and half-black/half-grey product pages (#19) by hooking React Native's paint path and fixing overbroad FBP prefix matching\n- Fixed the three greys in Search, the grey disc behind the three-dot button, and the grey tiles behind left-menu shortcuts (#19)\n- Fixed both Stories tray paths (#17), \"Are you interested in this post?\" (#18), and confirmation prompts getting skipped when no view controller was found\n- Fixed RootHide package failing to load due to missing runtime search paths and a fixed Substrate link\n- Improvements: moved 8 confirmation prompts to the tweak's own card (centered text, side-by-side buttons, red destructive button, liquid glass on supported iOS) and mirrored per-frame tracker values for smoother Reels overlays.",
 "useSpacing": true
 },
 {

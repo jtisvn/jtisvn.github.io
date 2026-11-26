@@ -155,18 +155,17 @@ Icon: https://ellekit.space/logos/logo.png
 
 Package: com.shajon.fbplus
 Architecture: iphoneos-arm64e
-Version: 1.0.9
+Version: 1.1.1
 Section: Tweaks
 Maintainer: S. SHAJON
-Installed-Size: 1616
-Pre-Depends: rootless-compat(>= 0.9)
+Installed-Size: 1684
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.0.9-roothide.deb
-Size: 693688
-MD5sum: 5b7d76ac913ed7013215b9c45e0d296e
-SHA1: 4466026541f4e0fc86e74fdd40378309c74c4c74
-SHA256: 59d6a9c0a550702533667eae5e2a138c83de4e6327976f2fe13617204e322a74
-SHA512: 258f5fbf8abb1f8e155e6671055b81fe3e1d12912578590154fd075b07621cf986cdbe723294917a91458628c4becb1a51853d77ce5239ad4a9376353caa7a8b
+Filename: ./debs/Facebook-Plus-v1.1.1-roothide.deb
+Size: 711712
+MD5sum: f0b3c92eda184c33ce55db3677927f4e
+SHA1: 3a7be820b1ebdb7e7107af5af54c3fdaa7d63b09
+SHA256: 69d3a757586585fe1f9f885677a52d407342346c3b776a8fbef48e9c76edc802
+SHA512: 71f1f387229e5cd9987829f84ad12e10f9bb0920019e9c0c9d5597749c32453aeab7ac09bc378a9482a8d0254e71b7920310325dc45076e1203c42d9fbc95f7c
 Description: Browse stories privately, confirm before liking, and quieten the feed.
 Tag: role::hacker
 Name: Facebook Plus (Roothide)
@@ -177,17 +176,17 @@ Icon: https://jtisvn.github.io/sectionIcons/FacebookPlus.png
 
 Package: com.shajon.fbplus
 Architecture: iphoneos-arm64
-Version: 1.0.9
+Version: 1.1.1
 Section: Tweaks
 Maintainer: S. SHAJON
-Installed-Size: 1616
+Installed-Size: 1684
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.0.9-rootless.deb
-Size: 697484
-MD5sum: a7f85e63d49b3e99a9a7fa2bcb4be7cd
-SHA1: 1bff96dc1cd1c4be9d634f260e56fc88b37977b0
-SHA256: 0ce755e022838ce76a9e4811cb27f1e2d95790b5b2477a592e2ba75833c7bcef
-SHA512: 0dddbece80616cad2adb1a02603c0bf40ddca69f4ee061245102be0696b0a64b87c0a0ef40991bdebf26f6f66a55ba0a6f39457afcb1b4ac14a8dadf34d24d8d
+Filename: ./debs/Facebook-Plus-v1.1.1-rootless.deb
+Size: 711336
+MD5sum: 73ee031dcfa869d1a3da467bf94476df
+SHA1: 9048379aa84732e6b45994cbf91a5652c3771cde
+SHA256: f12ad88422f9482c22b5ab002b9509b3062ca5db997aab10f6c129b7272ffab4
+SHA512: 98ee7c1f7a8c163f66912434c589895831b3efe3d29a0bdb5fee14669d232e1f75aabc53ae4e9ea848bb2efc20fdf11d3a9a25d927c8d071de5e2ffa4f5b4611
 Description: Browse stories privately, confirm before liking, and quieten the feed.
 Tag: role::hacker
 Name: Facebook Plus (Rootless)

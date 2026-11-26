@@ -157,7 +157,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "20/10/2026",
+"text": "20/11/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -175,7 +175,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.5",
+"text": "1.0.6",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -389,7 +389,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.5",
+"text": "1.0.6",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
