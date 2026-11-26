@@ -127,7 +127,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "3.4.0",
+"text": "5.2.0-14",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -293,7 +293,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "3.4.0",
+"text": "5.2.0-14",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -358,7 +358,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 3.4.0\n- Cập nhật công cụ quét, xem chẩn đoán, nhật ký hệ thống và quản lý dọn dẹp bộ nhớ đệm trên iOS.",
+"markdown": "### Phiên bản 5.2.0-14\n- Cập nhật công cụ quét, xem chẩn đoán, nhật ký hệ thống và quản lý dọn dẹp bộ nhớ đệm trên iOS.",
 "useSpacing": true
 },
 {
