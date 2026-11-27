@@ -4278,15 +4278,15 @@ Package: com.ichitaso.hideserialnumber
 Architecture: iphoneos-arm64
 Version: 0.0.4
 Section: Tweaks
-Maintainer: JTISVN Repo
+Maintainer: ichitaso
 Installed-Size: 472
 Depends: firmware (>= 12.2), mobilesubstrate, preferenceloader
 Filename: ./debs/com.ichitaso.hideserialnumber_0.0.4_iphoneos-arm64.deb
-Size: 54196
-MD5sum: 529eeee0d2a220d3775bda7cca903a07
-SHA1: ee197e9fe4ee46dcf4dea5cb1cf18555a6e6b634
-SHA256: 27961e9fc1577b8c66d4aab8cd232b3a138d607084a6521c157721e179361d5b
-SHA512: 63a69a901b02c3601801c736544d842971644236f3bf156bbae6c2b28341a4d8366b741f7a66b7153f4811167eccd2f1022366b764f9d16f41987c355c3545a6
+Size: 62628
+MD5sum: 15c8c8673fe3f6ee1b9d6af2cd058fc5
+SHA1: 45ec50a924a0a71767833a2997d7e632811b82a2
+SHA256: 84614de8fc7e0385546a7466403db0bda7a8a892fd69fc39fce7db4cc2d5fa14
+SHA512: 450b52c1463ffaa8bbe72f99bc2fafac282b324206ede036549c3f4a099c34da4d098762812ee3264f609025505a5336d955c0d6787ca0d7b254622272282481
 Homepage: https://jtisvn.github.io
 Description: Hide Serial Number in Settings About page.
 Tag: purpose::extension, compatible_min::ios12.2, compatible_max::ios17.1.2
@@ -4300,16 +4300,16 @@ Package: com.ichitaso.hideserialnumber
 Architecture: iphoneos-arm64e
 Version: 0.0.4
 Section: Tweaks
-Maintainer: JTISVN Repo
+Maintainer: ichitaso
 Installed-Size: 472
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 12.2), mobilesubstrate, preferenceloader
 Filename: ./debs/com.ichitaso.hideserialnumber_0.0.4_iphoneos-arm64e.deb
-Size: 54340
-MD5sum: 8ef734dcc985f5eb0346a0f599919274
-SHA1: 0e2d35bf2c791c10f787f7ca5beb5c3a8acfaa2c
-SHA256: 1466d237eabc82ecc8db59fe42dd203afb27065379cd53470cc9b993d01380c6
-SHA512: 5c99f30c94c01098489391005a5e1c2ef11d101e48f1064410793ba3fffaf3ac3f90d403657bd8beacd080187f120d9e7ff138ad17cfa39888ed57b589b9113c
+Size: 62120
+MD5sum: 72ae5aae0bba7ea5027f8d258697beae
+SHA1: 59749b4e3490ebaeb72fdfccd3adc418235e6d06
+SHA256: d33e52d5c84400f8c1c3257dd01352050735f0a8b48546d2d94ffe08bbf17845
+SHA512: 69ed8b929cd41e1c23e72a64d1d8fe4ee3f44db9c3988e28288679f7d58ed791caac1ab8c2efc90919a874edefe1b7c490d2c8986abaa765ef17eeced8b7d977
 Homepage: https://jtisvn.github.io
 Description: Hide Serial Number in Settings About page.
 Tag: purpose::extension, compatible_min::ios12.2, compatible_max::ios17.1.2
@@ -8801,46 +8801,6 @@ Author: @psprrom<rromero-mosso@hotmail.com>
 SileoDepiction: https://jtisvn.github.io/sileodepictions/BlackBerryClassic.json
 Depiction: https://jtisvn.github.io/depictions/LiquidGlass.html
 Icon: https://jtisvn/jtisvn.github.io/features/Goku.png
-
-Package: com.jtis.bloom
-Architecture: iphoneos-arm64
-Version: 1.0.3
-Section: Tweaks
-Maintainer: JTISVN Repo
-Installed-Size: 2668
-Depends: dev.theos.orion14, firmware (>= 14.0), com.ginsu.comet, mobilesubstrate, com.yan.lottie, gzip
-Filename: ./debs/com.jtis.bloom_1.0.3_iphoneos-arm64.deb
-Size: 1940712
-MD5sum: 2553736e62953a6acc58296b07cdecbb
-SHA1: 34d76be7e495239dbd9be2a164b9461c71519067
-SHA256: 8ede25cf13dd4eabfd9fb227505fedec23bb1d7a183388cffa2fc6dfe51f4381
-SHA512: 7b128dd980d03d33ad86504da9728bfec7c65a3519f87c6f253d94515efc04e5db9e0f4f4f9696ae8af20c11db64af8719327ffe8b87f68115d95db33c2bf991
-Description: Thông báo hoạt hình tuyệt đẹp.
-Name: Bloom (Rootless)
-SileoDepiction: https://jtisvn.github.io/sileodepictions/Bloom.json
-Depiction: https://jtisvn.github.io/depictions/Bloom.html
-Icon: https://jtisvn.github.io/sectionIcons/Bloom.png
-Author: yan
-
-Package: com.jtis.bloom
-Architecture: iphoneos-arm64
-Version: 1.3
-Section: Tweaks
-Maintainer: yan
-Installed-Size: 2648
-Depends: dev.theos.orion14, firmware (>= 14.0), com.ginsu.comet, com.yan.lottie
-Filename: ./debs/com.jtis.bloom_1.3_iphoneos-arm64.deb
-Size: 351480
-MD5sum: 8ecf882ee4eca950abd7eb15b49f2c6f
-SHA1: ee22c433e0d4e09d91a96949453d3e7580ef904b
-SHA256: 7f134711d35d1c65a3aa1327070d0c339bb5e621765c68939f803379c9575f75
-SHA512: 75cf05220cc3285e2ad3591bb548da713a137051d88a87d6ade48298632e619ce71361f8a133c1f7e4848f0a5ff7f6812f85fd93e04717afef4468e86de14ac3
-Description: Beautiful animated notifications.
-Name: Bloom (Rootless)
-Author: yan
-SileoDepiction: https://jtisvn.github.io/sileodepictions/Bloom.json
-Depiction: https://jtisvn.github.io/depictions/Bloom.html
-Icon: https://jtisvn.github.io/sectionIcons/Bloom.png
 
 Package: com.jtis.blur
 Architecture: iphoneos-arm64
@@ -20059,6 +20019,45 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/Zetsu.json
 Depiction: https://jtisvn.github.io/depictions/Zetsu.html
 Icon: https://jtisvn.github.io/sectionIcons/Zetsu.png
 
+Package: com.jtisvn.aerial
+Architecture: iphoneos-arm64
+Version: 5.1k
+Section: Tweaks
+Maintainer: uz.ra
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/com.jtisvn.aerial_5.1k_iphoneos-arm64.deb
+Size: 14671052
+MD5sum: eb6007d2b9616c1ec24ba7f0ea992bee
+SHA1: ff59fac9b5426ce8db810dccfcc9765919d1273f
+SHA256: 9fcb2acffc455f399c3edf9565578b2181c52b83ae9aabc61344ee12dec9f2c7
+SHA512: edd57a6eea01f0b16a6e3320e7a6ecac33e195b6bd8fda0fb21752acef42ae6abcb8f4cc568d643c202897116cdf4b2d365d7bc1127d2c5e1b9bdf7cc809ed69
+Description: Stage Manager, redesigned for iOS.
+Name: Aerial (Rootless)
+Author: uz.ra
+depiction: https://jtisvn.github.io/depictions/Aerial.html
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Aerial.json
+Icon: https://jtisvn.github.io/sectionIcons/Aerial.png
+
+Package: com.jtisvn.aerial
+Architecture: iphoneos-arm64e
+Version: 5.1k
+Section: Tweaks
+Maintainer: uz.ra
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/com.jtisvn.aerial_5.1k_iphoneos-arm64e.deb
+Size: 14671292
+MD5sum: 7f1dbb62b880d1b7e9e342c00ce9d505
+SHA1: d887ae824b8f1f5731dbb57eb471ee03f1fcfc81
+SHA256: 788ec500d6f173e64c3c10b0fec1e7b18cd7d3452652072f27e77c3eb93caa73
+SHA512: da50caf78e1a9daa7d42bb1e51f927111ace551ad8f1e655f664145687399bb6819c5467aaa7df245aef952ce4666ba65bd80a2863c26d353b3226838c1e011e
+Description: Stage Manager, redesigned for iOS.
+Name: Aerial (Roothide)
+Author: uz.ra
+depiction: https://jtisvn.github.io/depictions/Aerial.html
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Aerial.json
+Icon: https://jtisvn.github.io/sectionIcons/Aerial.png
+
 Package: com.jtisvn.amimfx
 Architecture: iphoneos-arm
 Version: 1.0.1
@@ -20239,36 +20238,13 @@ Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: dev.tattle
 Replaces: dev.tattle
 Filename: ./debs/com.jtisvn.anxietea_1.0.6_iphoneos-arm64.deb
-Size: 732936
-MD5sum: 549a55fe31de5b5d096e49f85c8596f6
-SHA1: 4ad56636ca022fd9b75202752ed3feb17686e238
-SHA256: e67a674d39bf50edd3fffe128419fb9645829314eacf506246b9aba975124391
-SHA512: bca52bab6223c2f3a184b00a017384e4d186d968352c78520cf7cbd6b8f507b15b4606c00364d280341a1f5a800dff52008cfef5fae1cbb04c27a94542a8a064
+Size: 787184
+MD5sum: 5dfba417803155f5d0e51f477b11b394
+SHA1: 270bc48022cde24d2611f34ed9a0fa61739198dd
+SHA256: 6e20cbb237276b945bc5ede148fd64731880b934389e4c04227d07602e35c332
+SHA512: 8de39cc4881c53b9cab8c786761fd098f74e54b8927bd02620e7dfc0811fedfe084b560a920c35f229708907106b84b07752427d5855530da45175091fb74113
 Description: Ứng dụng giám sát mạng và tường lửa dành cho iPhone của bạn.
 Name: AnxieTea (Rootless)
-Author: AADiOS
-SileoDepiction: https://jtisvn.github.io/sileodepictions/AnxieTea.json
-Depiction: http://jtisvn.github.io/depiction/AnxieTea.html
-Icon: https://media.havoc.app/6acf782e6e46a2bf96db5ba0
-
-Package: com.jtisvn.anxietea
-Architecture: iphoneos-arm64e
-Version: 1.0.6
-Section: Tweaks
-Maintainer: AADiOS
-Installed-Size: 3789
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: dev.tattle
-Replaces: dev.tattle
-Filename: ./debs/com.jtisvn.anxietea_1.0.6_iphoneos-arm64e.deb
-Size: 721924
-MD5sum: 74e9442b0bc5148ae213424522efcc6e
-SHA1: c51c6a2a475def567f14434f08bb1dd3a655d635
-SHA256: 058f802d5a83496fe2ade848ba2b51f00fd3084585b113823105c7a1600da8ad
-SHA512: d7d5814b7a9527c24892e71817c951301ea36554b0bbeff13ab2408624134d5c542d959a1bdd87611b0c624d534bcc0e3954cd81c5d0c9b21740bf1db8e6e2ff
-Description: Ứng dụng giám sát mạng và tường lửa dành cho iPhone của bạn.
-Name: AnxieTea (Roothide)
 Author: AADiOS
 SileoDepiction: https://jtisvn.github.io/sileodepictions/AnxieTea.json
 Depiction: http://jtisvn.github.io/depiction/AnxieTea.html
@@ -20416,6 +20392,45 @@ Author: aReo
 SileoDepiction: https://jtisvn.github.io/sileodepictions/AppTools.json
 Depiction: https://jtisvn.github.io/depictions/AppTools.html
 Icon: https://jtisvn.github.io/sectionIcons/AppTools.png
+
+Package: com.jtisvn.bloom
+Architecture: iphoneos-arm64
+Version: 1.6k
+Section: Tweaks
+Maintainer: yan
+Depends: firmware (>= 14.0), com.ginsu.comet, com.yan.lottie
+Filename: ./debs/com.jtisvn.bloom_1.6k_iphoneos-arm64.deb
+Size: 427984
+MD5sum: 06522f7f463a6d1caf88bc70cee28059
+SHA1: 19dfc828e882cbf17eee1364307034214bc62ae9
+SHA256: a757050fff616cc3ce57cb6073779676bc1f26c6ccc4a45f93cb646b4f79f0be
+SHA512: 86c730aef9eb9411956a364625a358ac3a0b260e8b30a1e192dcead5672a8df941214d4f30b617c3663b8b84fb04a8fc1f385d7b6042538fca10305ffe9e22d0
+Description: Beautiful animated notifications. Cracked by trwmd34.
+Name: Bloom (Rootless)
+Author: yan
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Bloom.json
+Depiction: https://jtisvn.github.io/depictions/Bloom.html
+Icon: https://jtisvn.github.io/sectionIcons/Bloom.png
+
+Package: com.jtisvn.bloom
+Architecture: iphoneos-arm64e
+Version: 1.6k
+Section: Tweaks
+Maintainer: yan
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), com.ginsu.comet, com.yan.lottie
+Filename: ./debs/com.jtisvn.bloom_1.6k_iphoneos-arm64e.deb
+Size: 427276
+MD5sum: ce322b232d068d14d44ba66ae37df6cf
+SHA1: a3abeae9d2e22b96bf78392ae4df4d3b069837c5
+SHA256: 6a0100b4a38357338b9859a4acca6140f5a34f2465315f4181eca63b02852ff3
+SHA512: 13b17593b21fc7fc86e64790850e6d8e731422b12c2cd4665b6181a8dabdc0f0f0619e1b2a248ab6337212b62bb04706eb7cc522c852214969d99d3ad31dbe90
+Description: Beautiful animated notifications. Cracked by trwmd34.
+Name: Bloom
+Author: yan
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Bloom.json
+Depiction: https://jtisvn.github.io/depictions/Bloom.html
+Icon: https://jtisvn.github.io/sectionIcons/Bloom.png
 
 Package: com.jtisvn.capcutcrack
 Architecture: iphoneos-arm
@@ -20683,6 +20698,49 @@ Name: DuoCap (Roothide)
 Author: Kernelrw
 Icon: https://jtisvn.github.io/sectionIcons/DuoCap.png
 SileoDepiction: https://jtisvn.github.io/sileodepictions/DuoCap.json
+
+Package: com.jtisvn.dynamicseth
+Architecture: iphoneos-arm64
+Version: 1.0.2k
+Section: Tweaks
+Maintainer: Whoops!
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.whoops.dynamicseth
+Replaces: com.whoops.dynamicseth
+Filename: ./debs/com.jtisvn.dynamicseth_1.0.2k_iphoneos-arm64.deb
+Size: 466184
+MD5sum: c5983adeefa0f7c67ad01428c893c61c
+SHA1: c37749dbe961cb7ddc5ee0488ab38563b508c7ca
+SHA256: 862edc96960cd4596bae072cfca9765fee78517bd92f3d1fce23ebb36553c9a2
+SHA512: 85b55fd05ededdec5e2121faea7f4bf3f7e930b0a9efed0e60d1a37d6346e55cbd5436fe079df5bfe8e7dd47f76f412648f034e08df9f1806372366dca609be0
+Description: The Dynamic Island, for your notch. Cracked by trwmd34.
+Name: DynamicSeth (Rootless)
+Author: Whoops!
+SileoDepiction: https://jtisvn.github.io/sileodepictions/DynamicSeth.json
+Depiction: http://jtisvn.github.io/depiction/DynamicSeth.html
+Icon: https://jtisvn.github.io/sectionIcons/DynamicSeth.png
+
+Package: com.jtisvn.dynamicseth
+Architecture: iphoneos-arm64e
+Version: 1.0.2k
+Section: Tweaks
+Maintainer: Whoops!
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.whoops.dynamicseth
+Replaces: com.whoops.dynamicseth
+Filename: ./debs/com.jtisvn.dynamicseth_1.0.2k_iphoneos-arm64e.deb
+Size: 463584
+MD5sum: fb97884de7e6c797f74903700212f744
+SHA1: c05a9ea9829592c9515a6239d8e6328ac11d4d40
+SHA256: 78b3fbcb570eca157b313434a139cb249791345559e122a63f9acbd67303e067
+SHA512: bd3a1d74d1ee84a6f47f7378b7248e5983ca73e422176d8663af3c1bb6314758ccd85478add13709ef33cb341ee4d800ad5a43753333164051fdd8f1086b56b9
+Description: The Dynamic Island, for your notch. Cracked by trwmd34.
+Name: DynamicSeth (Roothide)
+Author: Whoops!
+SileoDepiction: https://jtisvn.github.io/sileodepictions/DynamicSeth.json
+Depiction: http://jtisvn.github.io/depiction/DynamicSeth.html
+Icon: https://jtisvn.github.io/sectionIcons/DynamicSeth.png
 
 Package: com.jtisvn.ersatz
 Architecture: iphoneos-arm64
@@ -21041,92 +21099,6 @@ Name: Kayoko (Roothide)
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/kayoko.png
 SileoDepiction: https://jtisvn.github.io/sileodepictions/Kayoko2.json
-
-Package: com.jtisvn.kinewall
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Section: Applications
-Maintainer: JTISVN Repo
-Installed-Size: 472
-Depends: mobilesubstrate, firmware (>= 16.0), oldabi-stub
-Filename: ./debs/com.jtisvn.kinewall_1.0.0_iphoneos-arm64.deb
-Size: 65980
-MD5sum: 8c6d5aa1444936e69c68c9b4ee2b3f20
-SHA1: a14aa2372e78a6d357180a4250398a45291dd458
-SHA256: 343dadf960b3624cab480504e4c3823a41243ed76a53abf99aced96e6da8ca74
-SHA512: 8a489a1d1aea4f08dbce99ffd54d60da7e45e6483d2f2658859335328c3a5a371d9a938d777bc0466bcb5ea808977f5e18c987a5d4f2a3b048584edc7d3ba38e
-Homepage: https://jtisvn.github.io
-Description: Ung dung chọn nền video cho màn hình khoá và màn hình chính, Chỉ hỗ trợ iOS 16+
-Name: KineWall (Rootless)
-Author: Kitsudo
-Depiction: http://jtisvn.github.io/depiction/KineWall.html
-SileoDepiction: https://jtisvn.github.io/sileodepictions/KineWall.json
-Icon: https://jtisvn.github.io/sectionIcons/KineWall.png
-
-Package: com.jtisvn.kinewall
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Section: Applications
-Maintainer: JTISVN Repo
-Installed-Size: 472
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 16.0), oldabi
-Filename: ./debs/com.jtisvn.kinewall_1.0.0_iphoneos-arm64e.deb
-Size: 66032
-MD5sum: a22beddecb1adb970ebdaece351658ca
-SHA1: b6db1ff84b41ba12494b261deb9a46954825b9e5
-SHA256: 1ee8a9529865e11c93beec3db46c9e83ce8b3b6cdb96b3dd57a8693159377c68
-SHA512: e218504cd879230bb65dcb1a403e8c7b0a63f54a2454ad939b28c67274d1e69b6e05efb4a72083bcfb80587d1bfeea9e1136d3e09b6a61aa9403c0648b1ba3ab
-Homepage: https://jtisvn.github.io
-Description: Ung dung chọn nền video cho màn hình khoá và màn hình chính, Chỉ hỗ trợ iOS 16+
-Name: KineWall (Roothide)
-Author: Kitsudo
-Depiction: http://jtisvn.github.io/depiction/KineWall.html
-SileoDepiction: https://jtisvn.github.io/sileodepictions/KineWall.json
-Icon: https://jtisvn.github.io/sectionIcons/KineWall.png
-
-Package: com.jtisvn.kinewall
-Architecture: iphoneos-arm64
-Version: 1.0.2
-Section: Applications
-Maintainer: JTISVN Repo
-Installed-Size: 524
-Depends: mobilesubstrate, firmware (>= 16.0), oldabi-stub
-Filename: ./debs/com.jtisvn.kinewall_1.0.2_iphoneos-arm64.deb
-Size: 73220
-MD5sum: b07d1ae7d870aa5935d08c117821551a
-SHA1: 95b2d2d1221fab772cb9c890f6102d3ef2bcd722
-SHA256: 9f182f3afdbefb43bf6aebe2e5bb26ec37f2da1df0adf2ba95f719d1acc75f7c
-SHA512: 0ef5892effe62e1c70830a452ccde7308d1f857dee33e267dacd3ffb37bbc737cc6f4fecd9475106e9241b52e73ad07ff22349bb7a6dfb09008ab0b21dc6a7f0
-Homepage: https://jtisvn.github.io
-Description: Ứng dụng chọn nền video màn hình khoá và màn hình chính, Chỉ hỗ trợ iOS 16+
-Name: KineWall (Rootless)
-Author: Kitsudo
-Depiction: http://jtisvn.github.io/depiction/KineWall.html
-SileoDepiction: https://jtisvn.github.io/sileodepictions/KineWall.json
-Icon: https://jtisvn.github.io/sectionIcons/KineWall.png
-
-Package: com.jtisvn.kinewall
-Architecture: iphoneos-arm64e
-Version: 1.0.2
-Section: Applications
-Maintainer: JTISVN Repo
-Installed-Size: 524
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 16.0), oldabi
-Filename: ./debs/com.jtisvn.kinewall_1.0.2_iphoneos-arm64e.deb
-Size: 73400
-MD5sum: 9e8fcbed3849d7333601e6598f7b98fe
-SHA1: 85e911eaa8de19f25b1dc36869ff655590e2a6eb
-SHA256: b3c3deed735ee162b6507b9859e2a65c5df39342801164dbecfe75a8c690af9f
-SHA512: 0fa67c151d3bbf0bbae3675978fe0517b569dc43b18043f763ff2f94ffd44d213b8cb9271481c769f993d1930062bc34481bd815c32a443455d8b9ee4d09d0eb
-Homepage: https://jtisvn.github.io
-Description: Ứng dụng chọn nền video màn hình khoá và màn hình chính, Chỉ hỗ trợ iOS 16+
-Name: KineWall (Roothide)
-Author: Kitsudo
-Depiction: http://jtisvn.github.io/depiction/KineWall.html
-SileoDepiction: https://jtisvn.github.io/sileodepictions/KineWall.json
-Icon: https://jtisvn.github.io/sectionIcons/KineWall.png
 
 Package: com.jtisvn.kroppenroud
 Architecture: iphoneos-arm64
@@ -22680,23 +22652,6 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/KitsudoClean.json
 Depiction: http://jtisvn.github.io/depiction/KitsudoClean.html
 Icon: https://jtisvn.github.io/sectionIcons/KitsudoClean.png
 
-Package: com.kitsudo.SquidGestureProVH
-Architecture: iphoneos-arm64
-Version: 1.0.1b
-Section: Tweaks
-Maintainer: JTISVN Repo
-Depends: firmware (>= 13.0)
-Filename: ./debs/com.kitsudo.SquidGestureProVH_1.0.1b_iphoneos-arm64.deb
-Size: 9720
-MD5sum: 80366c7deb109bc3fa38fe80cad51f8b
-SHA1: 63defec8e15d38ca0d96048d44217c112140e9e3
-SHA256: 1028662bc21c610782d46a2f244a4f235115c9ee8175155be6550e9575de955b
-SHA512: 5a658a4981a3ef586db6f8f112a1744da293bb3beac11bc310f8cb997ad9acc313e679fdb0a449318b19a3376ae1127a328971ba86a5426d64c280a2990c86e9
-Description: Patch Tiếng Việt cho tweak SquidGesturePro, Yêu cầu mua tweak trên nghồn Havoc mới đc sử dụng gói này
-Name: SquidGesturePro gói Việt Hoá
-Author: JTISVN Repo
-Icon: https://jtisvn.github.io/sectionIcons/goiviethoa.png
-
 Package: com.kitsudo.aerialviethoa
 Architecture: iphoneos-arm64
 Version: 1.0.1-1
@@ -23159,42 +23114,48 @@ Author: Kitsudo
 SileoDepiction: https://jtisvn.github.io/sileodepictions/FrostBoardVH.json
 Icon: https://jtisvn.github.io/sectionIcons/goiviethoa.png
 
-Package: com.kitsudo.hidesnviethoa
+Package: com.kitsudo.kinewall
 Architecture: iphoneos-arm64
-Version: 1.0.0
-Section: Tweaks
-Maintainer: JTISVN Repo
-Installed-Size: 172
-Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: ./debs/com.kitsudo.hidesnviethoa_1.0.0_iphoneos-arm64.deb
-Size: 9768
-MD5sum: fa5656daf50b36dc1c5faf9e222cb6ca
-SHA1: 745c6334bedf0629b8809b30dabf3cf9d5834017
-SHA256: e33cfdfa4caf0be096448fe396890418ee3a9f9887ff189d18fc5b681fc0e555
-SHA512: e7ba18104387c877c96ca9e744dc47afa47361a9b72d519d795c05468d57305cf49eed6b1dd49c401a2f215a22cf99c6096af26857ff00b86474cc262eafe1dd
-Description: Thêm đầy đủ ngôn ngữ Tiếng Viet cho tweak HideSerialNumber
-Name: HideSerialNumber gói Việt Hóa
+Version: 1.0.5
+Section: Applications
+Maintainer: Kitsudo
+Installed-Size: 592
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.kitsudo.kinewall_1.0.5_iphoneos-arm64.deb
+Size: 86060
+MD5sum: b5f534067d9004e48c56484a5fa8650e
+SHA1: 7f450bc0f4820957df36eb51fbcd35a41fc29f4b
+SHA256: 004d58a919691ca59058ee95eccb019104c8c512fd1fcc6965c79daf8b3b633d
+SHA512: b3c2f29eb1906302a0d0799714fd4c86a9ccace887b9294276dae17c59132e32b6ecf49b092a63b00d1d970480dc68f00eb21f6634bdb728d75ea84a80fcc3c6
+Homepage: https://jtisvn.github.io
+Description: Nền video cho màn hình khoá và màn hình chính, Hỗ trợ iOS 15+
+Name: KineWall (Rootless)
 Author: Kitsudo
-Icon: https://jtisvn.github.io/sectionIcons/goiviethoa.png
+Depiction: http://jtisvn.github.io/depiction/KineWall.html
+SileoDepiction: https://jtisvn.github.io/sileodepictions/KineWall.json
+Icon: https://jtisvn.github.io/sectionIcons/KineWall.png
 
-Package: com.kitsudo.hidesnviethoa
+Package: com.kitsudo.kinewall
 Architecture: iphoneos-arm64e
-Version: 1.0.0
-Section: Tweaks
-Maintainer: JTISVN Repo
-Installed-Size: 172
+Version: 1.0.5
+Section: Applications
+Maintainer: Kitsudo
+Installed-Size: 592
 Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: ./debs/com.kitsudo.hidesnviethoa_1.0.0_iphoneos-arm64e.deb
-Size: 13198
-MD5sum: be61ea568bba44c16297a87b4dda21de
-SHA1: ace83dd2a44e94b28d82600d9fe6ca0a66d3bf2d
-SHA256: 6c6851399518df2f2e5aeabb389a1344442fd7a6fb5a7e351f4b6f400f8ff7e6
-SHA512: 9d6bab74c488049f4409f7559bb713ddf176b1e5fb9b716be55069eea600627093f8a238cd7b67807fcbb665a0b80d262567aee1b1018e8e0d3fbfbcd794b71e
-Description: Thêm đầy đủ ngôn ngữ Tiếng Viet cho tweak HideSerialNumber
-Name: HideSerialNumber gói Việt Hóa
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.kitsudo.kinewall_1.0.5_iphoneos-arm64e.deb
+Size: 83776
+MD5sum: 4dece3ae82f0b7173cb82dd8d80a1ad6
+SHA1: 36517ff6c47ab30621284b399ae5dcb0c7c2e4b4
+SHA256: 4c8f64012a587b8c6dfc7dd5b25c9d3dc6ed8f949e9ef9b61162ca77c097c83c
+SHA512: 72e1844f64aec0527b12f619eb5f6897280b28faf342f53398bb8bd37073e7b42dda2be644ec677aab1b59b94d0081c09b26ba05dc7911636647a18f259163b9
+Homepage: https://jtisvn.github.io
+Description: Nền video cho màn hình khoá và màn hình chính, Hỗ trợ iOS 15+
+Name: KineWall (Roothide)
 Author: Kitsudo
-Icon: https://jtisvn.github.io/sectionIcons/goiviethoa.png
+Depiction: http://jtisvn.github.io/depiction/KineWall.html
+SileoDepiction: https://jtisvn.github.io/sileodepictions/KineWall.json
+Icon: https://jtisvn.github.io/sectionIcons/KineWall.png
 
 Package: com.kitsudo.lockbuttoncall
 Architecture: iphoneos-arm64
@@ -29213,6 +29174,45 @@ SHA256: 101d9d464ede214153b7878f98cf11d65ad74b9e5adba903e37be9942372d576
 SHA512: a47a21ff2b76a86fb6fe93739c2f92fcc694ae5b3d84577c4f61e1fe4ca90b351c7fcc27db89fc18767f91703f635d71ecfb139804d5650584598b1bb4483668
 Homepage: https://github.com/AnubisTweaks
 Description: Tích hợp dịch nâng cao cho iOS, hỗ trợ nhận diện chữ trong ảnh (OCR) – bản DEBUG có ghi nhật ký chi tiết. Thêm nút dịch vào menu chọn văn bản trong mọi ứng dụng. Tích hợp với Snapper 3 để nhận diện và dịch chữ trong ảnh. Hỗ trợ các dịch vụ dịch Google, Baidu, ModernMT, Microsoft và OCR từ Youdao, Yandex. Có giao diện tùy chỉnh và danh sách ứng dụng được phép sử dụng.
+Name: TransLux (Roothide)
+Author: AnubisTweaks
+SileoDepiction: https://jtisvn.github.io/sileodepictions/TransLux.json
+Depiction: http://jtisvn.github.io/depiction/TransLux.html
+Icon: https://jtisvn.github.io/sectionIcons/TransLux.png
+
+Package: eg.anubistweaks.translux
+Architecture: iphoneos-arm64
+Version: 1.6
+Section: Tweaks
+Maintainer: AnubisTweaks
+Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Filename: ./debs/eg.anubistweaks.translux_1.6_iphoneos-arm64.deb
+Size: 2076940
+MD5sum: cbde6aa5553b992c9ee90a8d5f48e418
+SHA1: e63b6eef815b1c833ff1f0187a627f1fc5ea8b80
+SHA256: de2fd85a4e05ce88a0ff6c436d8ccdcd7bd237d5f11a5d0a847f02b71dbf1f27
+SHA512: 7b6800cabddda064584991c1e410d9c4e9d9e65069ccfd6708e582ae277b4e4e6ad80b4698232bdd068c11078bf07b3b3cae60bbd06290e7846ff9d8f3e97525
+Description: Advanced translation integration for iOS with OCR support. Adds translation buttons to text selection menus across all apps. Includes Snapper 3 integration for image OCR and translation. Supports Google, Baidu, ModernMT, Microsoft translation engines and Youdao, Yandex OCR engines. Features customizable UI, app whitelist.
+Name: TransLux (Rootless)
+Author: AnubisTweaks
+SileoDepiction: https://jtisvn.github.io/sileodepictions/TransLux.json
+Depiction: http://jtisvn.github.io/depiction/TransLux.html
+Icon: https://jtisvn.github.io/sectionIcons/TransLux.png
+
+Package: eg.anubistweaks.translux
+Architecture: iphoneos-arm64e
+Version: 1.6
+Section: Tweaks
+Maintainer: AnubisTweaks
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Filename: ./debs/eg.anubistweaks.translux_1.6_iphoneos-arm64e.deb
+Size: 2076732
+MD5sum: 4cfc79e6534d0c011e867a68ac7b03d9
+SHA1: 3f18f287bc82159bfbfa3e75de9fd2107cee4bd5
+SHA256: a23b79043e243b06566a226ebf51cc1434b582fc1cae9aa3f2de6859c67cf241
+SHA512: 367e29135f744dfa2741e87c048ddcc6e61ab515833d6c0038e49deae2c632343bae1b1e6d9fc83a41d2e1001937102084313eda1b17b7e42c083168db5a35e3
+Description: Advanced translation integration for iOS with OCR support. Adds translation buttons to text selection menus across all apps. Includes Snapper 3 integration for image OCR and translation. Supports Google, Baidu, ModernMT, Microsoft translation engines and Youdao, Yandex OCR engines. Features customizable UI, app whitelist.
 Name: TransLux (Roothide)
 Author: AnubisTweaks
 SileoDepiction: https://jtisvn.github.io/sileodepictions/TransLux.json
