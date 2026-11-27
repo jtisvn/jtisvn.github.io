@@ -1,32 +1,54 @@
 {
-"minVersion":"0.4",
-"headerImage":"https://jtisvn.github.io/coverimage/Bloom.png",
-"tintColor":"#5777B8",
-"tabs":[
+"minVersion": "0.3",
+"headerImage": "https://jtisvn.github.io/coverimage/Bloom.png",
+"tintColor": "#5777B8",
+"tabs": [
 {
-"tabname":"Giới thiệu",
-"views":[
+"tabname": "Giới thiệu",
+"views": [
 {
-"class":"DepictionScreenshotsView",
-"screenshots":[
+"class": "DepictionTabView",
+"tabs": [
 {
-"url":"https://jtisvn.github.io/infodeb/Bloom/Screenshots/1.png",
-"accessibilityText":"Screenshot"
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
 },
 {
-"url":"https://jtisvn.github.io/infodeb/Bloom/Screenshots/2.png",
-"accessibilityText":"Screenshot"
+"class": "DepictionSpacerView",
+"spacing": 10
 },
 {
-"url":"https://jtisvn.github.io/infodeb/Bloom/Screenshots/3.png",
-"accessibilityText":"Screenshot"
+"markdown": "### Bloom\n\n**Nâng cấp thông báo iPhone lên một tầm cao mới về sự tinh tế.** Tạm biệt những cảnh báo đơn điệu và bước vào thế giới chuyển động thanh lịch, tinh tế.\n\n> **Lưu ý:** Hỗ trợ mọi iPhone chạy iOS 14 trở lên trên môi trường jailbreak chuẩn (hỗ trợ cho iPad có thể ra mắt ở bản cập nhật sau). Nếu một số hiệu ứng chưa khớp khung máy, hãy liên hệ tác giả để được cập nhật thêm.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://jtisvn.github.io/infodeb/Bloom/Screenshots/1.png",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/Bloom/Screenshots/2.png",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/Bloom/Screenshots/3.png",
+"accessibilityText": "Screenshot 3"
 }
 ],
-"itemCornerRadius":0,
-"itemSize":"{185,400}"
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
 },
 {
-"markdown":"Bloom\n\n- Nâng cấp thông báo iPhone của bạn lên một tầm cao mới về sự tinh tế với Bloom.\n\n- Nói lời tạm biệt với những cảnh báo trần tục và chào một thế giới thanh lịch tinh tế\n\n- Mang trải nghiệm một loạt các hình ảnh động quyến rũ giúp nâng cao thông báo của bạn một cách dõc đáo!\n\n- Tweak này chỉ hỗ trợ cho Rootless.",
+"markdown": "- **Tính năng nổi bật:**\n\n- **Hiệu ứng thông báo sống động:** Mang đến nhiều hiệu ứng chuyển động cuốn hút giúp thông báo nổi bật và tinh tế hơn.\n- **Tùy chỉnh chuyển động linh hoạt:** Điều chỉnh số lần lặp lại và tinh chỉnh tốc độ hiệu ứng theo sở thích cá nhân.\n- **Cá nhân hóa màu sắc:** Chọn dùng màu chủ đạo theo biểu tượng ứng dụng hoặc chọn màu tùy chỉnh theo tâm trạng và phong cách.\n- **Chế độ Blackout tập trung:** Giữ màn hình tối khi đang khóa máy lúc có thông báo để giảm xao nhãng; tùy chọn bật màn hình sau khi chạy xong hiệu ứng hoặc giữ màn hình tắt khi khóa máy, đồng thời tôn trọng chế độ Không làm phiền (trừ khi bật hiển thị trong DND).",
 "useSpacing": false,
 "class": "DepictionMarkdownView"
 },
@@ -87,7 +109,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "5/1/2025",
+"text": "07/11/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -105,7 +127,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.3",
+"text": "1.6",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -118,7 +140,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "13,3 MB",
+"text": "13.3 MB",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -131,7 +153,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "15.0 - 17.7.10",
+"text": "14.0 - 18.7.9",
 "fontWeight": "semibold",
 "fontSize": 17,
 "usePadding": false
@@ -145,60 +167,289 @@
 "class": "DepictionSpacerView"
 },
 {
-"class":"DepictionLabelView",
-"text":"Copyright © 2025 - 2030 by JTISVN",
-"textColor":"#999999",
-"fontSize":"10.0",
-"alignment":1
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### Bloom\n\n**Elevate your iPhone notifications to a new level of sophistication.** Say goodbye to mundane alerts and hello to a world of subtle elegance.\n\n> **Note:** Supports all iPhones running iOS 14 or newer on a proper jailbreak (iPad support may come in a future release). If some animations don't quite fit your device, reach out to get them updated.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://jtisvn.github.io/infodeb/Bloom/Screenshots/1.png",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/Bloom/Screenshots/2.png",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/Bloom/Screenshots/3.png",
+"accessibilityText": "Screenshot 3"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Key Features:**\n\n- **Captivating Animations:** Enjoy a range of refined notification animations that elevate alerts with subtle elegance.\n- **Customizable Motion:** Adjust animation repeat counts and fine-tune animation speed to your preference.\n- **Personalized Colors:** Use the dominant color of the app's icon or pick a custom color to match your mood and style.\n- **Blackout Focus Mode:** Keep the screen dark when locked and receiving notifications to minimize distractions, choose whether to wake after an animation or stay off while locked, and respect Do Not Disturb unless Show in DND is enabled.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "yan",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Updated",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "November 7, 2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.6",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Size",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "13.3 MB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 14.0 - 18.7.9",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
 }
 ],
 "class": "DepictionStackView"
 },
 {
-"tabname":"Nhật ký thay đổi",
-"views":[
+"tabname": "Nhật ký thay đổi",
+"views": [
 {
-"class":"DepictionMarkdownView",
-"markdown":"### Phiên bản 1.0.3\n\n- Hỗ trợ Rootless Jailbreak"
-}
-],
-"class":"DepictionStackView"
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 1.6\n- Thêm hai hiệu ứng chuyển động mới: \"Halo\" và \"Blossom\" cho mọi thiết bị\n- Căn chỉnh và sửa nhiều hiệu ứng trên mọi dòng iPhone để khớp hơn với khung viền thực tế của máy\n- Đồng nhất độ dày các đường nét trên mọi thiết bị\n- Sửa lỗi cải thiện độ ổn định.",
+"useSpacing": true
 },
 {
-"tabname":"Liên hệ Hỗ trợ",
-"views":[
+"class": "DepictionSpacerView",
+"spacing": 15
+},
 {
-"class":"DepictionTableButtonView",
-"openExternal": 1,
-"title": "Kênh Telegram",
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 1.6\n- Added two new animations: \"Halo\" and \"Blossom\" for all devices\n- Adjusted and fixed several animations across all iPhones to better fit the actual device frame\n- Lines are now the same thickness on every device\n- Stability fixes.",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
 "action": "https://t.me/jtisvn"
 },
 {
-"class":"DepictionTableButtonView",
-"openExternal": 1,
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
 "title": "Nhóm Facebook",
 "action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
 },
 {
-"class":"DepictionTableButtonView",
+"class": "DepictionTableButtonView",
+"openExternal": true,
 "title": "Paypal",
 "action": "https://paypal.me/HiuKitsudo"
 },
 {
-"class":"DepictionTableButtonView",
-"title": "Ủng hộ tôi",
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
 "action": "https://jtisvn.github.io/homepage/donate/donate.html"
 },
 {
-"class":"DepictionLabelView",
-"text":"Copyright © 2025 - 2030 by JTISVN",
-"textColor":"#999999",
-"fontSize":"10.0",
-"alignment":1
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
 }
 ],
-"class":"DepictionStackView"
+"class": "DepictionStackView"
 }
 ],
-"class":"DepictionTabView"
+"class": "DepictionTabView"
 }

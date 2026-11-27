@@ -105,7 +105,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "3.7",
+"text": "5.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -159,7 +159,7 @@
 "views":[
 {
 "class":"DepictionMarkdownView",
-"markdown":"### Phiên bản 3.7\n\n- Thêm hỗ trợ Camera (Cần Reboot UserSpace cho lần đầu sử dụng).\n\n- Tối ưu hóa việc tải lại FBScene, giúp nó không bị load lại mỗi khi thay đổi chế độ môi trường.\n\n- Cả 2 thay đổi trên đều là đóng góp của @m4fn3.\n\n- Hỗ trợ Rootless & Roothide Jailbreak"
+"markdown":"### Phiên bản 5.1\n- Sửa lỗi stage phình to thoáng qua khi đóng từ menu.\n- Sửa lỗi Split Stage bị quay lại trạng thái cũ khi xoay ngang.\n- Thay tùy chọn chia 1/3 trên iPad bằng chế độ chia 4 vùng.\n- Thử khắc phục hiển thị và kích thước bàn phím khi xoay iPad."
 }
 ],
 "class":"DepictionStackView"
