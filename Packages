@@ -20420,13 +20420,13 @@ Maintainer: yan
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 14.0), com.ginsu.comet, com.yan.lottie
 Filename: ./debs/com.jtisvn.bloom_1.6k_iphoneos-arm64e.deb
-Size: 427276
-MD5sum: ce322b232d068d14d44ba66ae37df6cf
-SHA1: a3abeae9d2e22b96bf78392ae4df4d3b069837c5
-SHA256: 6a0100b4a38357338b9859a4acca6140f5a34f2465315f4181eca63b02852ff3
-SHA512: 13b17593b21fc7fc86e64790850e6d8e731422b12c2cd4665b6181a8dabdc0f0f0619e1b2a248ab6337212b62bb04706eb7cc522c852214969d99d3ad31dbe90
+Size: 427436
+MD5sum: e41f144d7a57718e4f6bb113aef9c2a8
+SHA1: 045a2b1eaa2f2c47955ff6a64f42f5166c241a91
+SHA256: b6c1470b92ea11fe4a1bf26ac222cf61469669ec0dd03076d9f9fa88da5be9e1
+SHA512: d87bc30edf3d9e88dd6f19f04b74dbdab6e5ed120f2b9f341749d616256bfdd0522d4a96cf9860d6c838092d4df318ab3bad8c030ff3f756a20a410c46cb53a6
 Description: Beautiful animated notifications. Cracked by trwmd34.
-Name: Bloom
+Name: Bloom (Roothide)
 Author: yan
 SileoDepiction: https://jtisvn.github.io/sileodepictions/Bloom.json
 Depiction: https://jtisvn.github.io/depictions/Bloom.html

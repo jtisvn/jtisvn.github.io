@@ -24,7 +24,7 @@
 "spacing": 10
 },
 {
-"markdown": "### KineWall\n\n**Ứng dụng cho phép cài đặt Video làm hình nền cho Màn hình khóa và Màn hình chính dễ dàng.** Hỗ trợ hẹn giờ đổi video thông minh, phát nhạc nền mượt mà và tùy chỉnh âm lượng chi tiết.\n\n> **Lưu ý:** Hỗ trợ thiết bị chip A12 trở lên trên iOS 15.0 - 17.7. Yêu cầu cài **oldabi-stub** (Rootless) hoặc **oldabi** (RootHide) trước khi sử dụng.",
+"markdown": "### KineWall\n\n**Ứng dụng cho phép cài đặt Video làm hình nền cho Màn hình khóa và Màn hình chính dễ dàng.** Hỗ trợ hẹn giờ đổi video thông minh, phát nhạc nền mượt mà và tùy chỉnh âm lượng chi tiết.",
 "useSpacing": false,
 "class": "DepictionMarkdownView"
 },
@@ -190,7 +190,7 @@
 "spacing": 10
 },
 {
-"markdown": "### KineWall\n\n**An app that lets you easily set videos as wallpapers for your Lock Screen and Home Screen.** Includes smart scheduled video switching, smooth audio playback, and fine volume controls.\n\n> **Note:** Works on A12 and newer devices running iOS 15.0 - 17.7. Requires **oldabi-stub** (Rootless) or **oldabi** (RootHide) installed first.",
+"markdown": "### KineWall\n\n**An app that lets you easily set videos as wallpapers for your Lock Screen and Home Screen.** Includes smart scheduled video switching, smooth audio playback, and fine volume controls.",
 "useSpacing": false,
 "class": "DepictionMarkdownView"
 },
