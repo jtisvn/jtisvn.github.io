@@ -109,7 +109,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "26/11/2026",
+"text": "30/11/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -127,7 +127,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.5",
+"text": "1.1.0",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -153,7 +153,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "15.x - 17.x",
+"text": "15.x - 18.x",
 "fontWeight": "semibold",
 "fontSize": 17,
 "usePadding": false
@@ -275,7 +275,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "November 26, 2026",
+"text": "November 30, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -293,7 +293,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.5",
+"text": "1.1.0",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -358,7 +358,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 1.0.5\n- Thêm hỗ trợ cho iOS 17 trở lên\n- Thêm tùy chọn chọn video từ Tệp (hỗ trợ đầy đủ định dạng MP4, MOV và M4V)\n- Thêm xử lý hẹn giờ đổi video khi thiết bị đang ngủ và bổ sung bảng chọn giờ trực quan\n- Cải thiện phát video đồng thời với nhạc từ ứng dụng khác, khắc phục xung đột âm thanh và làm mới giao diện cài đặt.",
+"markdown": "### Phiên bản 1.1.0\n- Sửa lỗi xung đột âm thanh video và nhạc (tự động tắt tiếng video khi đang phát nhạc từ ứng dụng khác).\n- Sửa lỗi video không hoạt động trên một số thiết bị iOS 17–18.",
 "useSpacing": true
 },
 {
@@ -380,7 +380,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Version 1.0.5\n- Added support for iOS 17 and newer\n- Added video selection from Files supporting MP4, MOV, and M4V formats\n- Added scheduled video switching while asleep along with an intuitive time picker\n- Improved concurrent playback with other music apps, fixed audio conflicts, and refreshed the settings UI.",
+"markdown": "### Version 1.1.0\n- Fixed video and music audio conflicts (automatically mutes video audio when playing music from other apps).\n- Fixed videos not working on some iOS 17–18 devices.",
 "useSpacing": true
 },
 {

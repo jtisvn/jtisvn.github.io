@@ -23116,17 +23116,17 @@ Icon: https://jtisvn.github.io/sectionIcons/goiviethoa.png
 
 Package: com.kitsudo.kinewall
 Architecture: iphoneos-arm64
-Version: 1.0.5
+Version: 1.1.0
 Section: Applications
 Maintainer: Kitsudo
 Installed-Size: 592
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.kitsudo.kinewall_1.0.5_iphoneos-arm64.deb
-Size: 86060
-MD5sum: b5f534067d9004e48c56484a5fa8650e
-SHA1: 7f450bc0f4820957df36eb51fbcd35a41fc29f4b
-SHA256: 004d58a919691ca59058ee95eccb019104c8c512fd1fcc6965c79daf8b3b633d
-SHA512: b3c2f29eb1906302a0d0799714fd4c86a9ccace887b9294276dae17c59132e32b6ecf49b092a63b00d1d970480dc68f00eb21f6634bdb728d75ea84a80fcc3c6
+Filename: ./debs/com.kitsudo.kinewall_1.1.0_iphoneos-arm64.deb
+Size: 90584
+MD5sum: 27db830c05aad047f1e5267794bec230
+SHA1: 4dcf4d1c91eb1d5ea8ba784372b00e7ba71808c2
+SHA256: 49882767612dbcf63d3497b16e0356b3fa43c97f9926476ede0fecb4bc48511f
+SHA512: 19c1afba90a96231ad320df688745991e4e2b149cad01c6b785a6b020f64407b422f4a0a6609b88d270c79ed1bdb022c71b39d37e3a9d2ac4b44481698396224
 Homepage: https://jtisvn.github.io
 Description: Nền video cho màn hình khoá và màn hình chính, Hỗ trợ iOS 15+
 Name: KineWall (Rootless)
@@ -23137,18 +23137,18 @@ Icon: https://jtisvn.github.io/sectionIcons/KineWall.png
 
 Package: com.kitsudo.kinewall
 Architecture: iphoneos-arm64e
-Version: 1.0.5
+Version: 1.1.0
 Section: Applications
 Maintainer: Kitsudo
 Installed-Size: 592
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.kitsudo.kinewall_1.0.5_iphoneos-arm64e.deb
-Size: 83776
-MD5sum: 4dece3ae82f0b7173cb82dd8d80a1ad6
-SHA1: 36517ff6c47ab30621284b399ae5dcb0c7c2e4b4
-SHA256: 4c8f64012a587b8c6dfc7dd5b25c9d3dc6ed8f949e9ef9b61162ca77c097c83c
-SHA512: 72e1844f64aec0527b12f619eb5f6897280b28faf342f53398bb8bd37073e7b42dda2be644ec677aab1b59b94d0081c09b26ba05dc7911636647a18f259163b9
+Filename: ./debs/com.kitsudo.kinewall_1.1.0_iphoneos-arm64e.deb
+Size: 87992
+MD5sum: 6a194b8a79bcde44411a666525e7fadd
+SHA1: 8679b0d40482f44233c8331e07c9eaca9399b12f
+SHA256: 64381239b6f54be6afee0ae8a4463be3830d2bbd258d5d70b7a5865e3f636874
+SHA512: e8415c1d28b0db0500d46dc7c76d445463d078fbdb4bb6703eddadf51f0f56a3c12dcfc9b6be17b01598110dc076108a65c3fba000af040919c6bf84d7d8b039
 Homepage: https://jtisvn.github.io
 Description: Nền video cho màn hình khoá và màn hình chính, Hỗ trợ iOS 15+
 Name: KineWall (Roothide)
