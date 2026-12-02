@@ -1,220 +1,487 @@
 {
-"minVersion":"0.4",
-"headerImage":"https://jtisvn.github.io/coverimage/YTLite.png",
-"tintColor":"#FF0000",
-"tabs":[
-{
-"tabname":"Giới thiệu",
-"views":[
-{
-"class":"DepictionScreenshotsView",
-"screenshots":[
-{
-"url":"https://jtisvn.github.io/infodeb/YTLite/Screenshots/1.png",
-"accessibilityText":"Screenshot"
-},
-{
-"url":"https://jtisvn.github.io/infodeb/YTLite/Screenshots/2.png",
-"accessibilityText":"Screenshot"
-},
-{
-"url":"https://jtisvn.github.io/infodeb/YTLite/Screenshots/3.png",
-"accessibilityText":"Screenshot"
-},
-{
-"url":"https://jtisvn.github.io/infodeb/YTLite/Screenshots/4.png",
-"accessibilityText":"Screenshot"
-},
-{
-"url":"https://jtisvn.github.io/infodeb/YTLite/Screenshots/5.png",
-"accessibilityText":"Screenshot"
-},
-{
-"url":"https://jtisvn.github.io/infodeb/YTLite/Screenshots/6.png",
-"accessibilityText":"Screenshot"
-},
-{
-"url":"https://jtisvn.github.io/infodeb/YTLite/Screenshots/7.png",
-"accessibilityText":"Screenshot"
-}
-],
-"itemCornerRadius":0,
-"itemSize":"{185,400}"
-},
-{
-"markdown":"### YTLite - YouTube Plus\n\n- Bổ sung thêm nhiều tính năng tiện ích cho ứng dụng YouTube.\n\n- Các tính năng chính:\n\n- **Tải về:** Tải xuống Video, âm thanh (bao gồm cả việc chọn luồng âm thanh riêng), ảnh bìa video (thumbnail), bài đăng và ảnh đại diện.\n\n- **Sao chép thông tin:** Sao chép nội dung của video, bình luận và bài đăng.\n\n- **Tùy chỉnh giao diện:** Loại bỏ các thành phần trên trang chủ, sắp xếp lại thứ tự các tab, bật chế độ OLED (tiết kiệm pin cho màn hình AMOLED) và sử dụng chế độ chỉ xem Shorts.\n\n- **Cài đặt trình phát:** Điều khiển bằng cử chỉ, chọn chất lượng mặc định và luồng âm thanh ưu tiên.\n\n- **Quản lý cài đặt:** Lưu, tải và khôi phục cài đặt của YouTube Plus. Xóa bộ nhớ đệm một lần hoặc tự động mỗi khi khởi động ứng dụng.\n\n- **Tích hợp SponsorBlock:** Tự động bỏ qua các đoạn quảng cáo được tài trợ, giới thiệu, hoặc những đoạn không cần thiết trong video.\n\n- Và còn nhiều tính năng khác nữa..",
-"useSpacing": false,
-"class": "DepictionMarkdownView"
-},
-{
-"spacing": 20,
-"class": "DepictionSpacerView"
-},
-{
-"class": "DepictionSeparatorView"
-},
-{
-"class": "DepictionLabelView",
-"text": "Thông tin chi tiết",
-"fontWeight": "semibold",
-"fontSize": 16,
-"usePadding": true,
-"useMargins": true,
-"margins": "{10,0,8,0}"
-},
-{
-"class": "DepictionStackView",
-"orientation": "landscape",
-"views": [
-{
-"class": "DepictionStackView",
-"views": [
-{
-"class": "DepictionLabelView",
-"text": "Tác giả",
-"textColor": "#777",
-"margins": "{16,0,8,0}"
-},
-{
-"class": "DepictionLabelView",
-"text": "dvntm",
-"fontWeight": "semibold",
-"fontSize": 16,
-"usePadding": false
-},
-{
-"class": "DepictionLabelView",
-"text": "Thể loại",
-"textColor": "#777",
-"margins": "{16,0,8,0}"
-},
-{
-"class": "DepictionLabelView",
-"text": "Tweaks",
-"fontWeight": "semibold",
-"fontSize": 16,
-"usePadding": false
-},
-{
-"class": "DepictionLabelView",
-"text": "Ngày cập nhật",
-"textColor": "#777",
-"margins": "{16,0,8,0}"
-},
-{
-"class": "DepictionLabelView",
-"text": "22/5/2026",
-"fontWeight": "semibold",
-"fontSize": 16,
-"usePadding": false
-}
-]
-},
-{
-"class": "DepictionStackView",
-"views": [
-{
-"class": "DepictionLabelView",
-"text": "Phiên bản",
-"textColor": "#777",
-"margins": "{16,0,8,0}"
-},
-{
-"class": "DepictionLabelView",
-"text": "5.2.2",
-"fontWeight": "semibold",
-"fontSize": 16,
-"usePadding": false
-},
-{
-"class": "DepictionLabelView",
-"text": "Kích thước",
-"textColor": "#777",
-"margins": "{16,0,8,0}"
-},
-{
-"class": "DepictionLabelView",
-"text": "19 MB",
-"fontWeight": "semibold",
-"fontSize": 16,
-"usePadding": false
-},
-{
-"class": "DepictionLabelView",
-"text": "Tương thích iOS",
-"textColor": "#777",
-"margins": "{16,0,8,0}"
-},
-{
-"class": "DepictionLabelView",
-"text": "14.0 - 16.7.11",
-"fontWeight": "semibold",
-"fontSize": 17,
-"usePadding": false
-}
-]
-}
-]
-},
-{
-"spacing": 25,
-"class": "DepictionSpacerView"
-},
-{
-"class":"DepictionLabelView",
-"text":"Copyright © 2025 - 2030 by JTISVN",
-"textColor":"#999999",
-"fontSize":"10.0",
-"alignment":1
-}
-],
-"class": "DepictionStackView"
-},
-{
-"tabname":"Nhật ký thay đổi",
-"views":[
-{
-"class":"DepictionMarkdownView",
-"markdown":"### Phiên bản 5.2.2\n- Sửa lỗi\n- Hỗ trợ YouTube phiên bản mới nhất."
-}
-],
-"class":"DepictionStackView"
-},
-{
-"tabname":"Liên hệ Hỗ trợ",
-"views":[
-{
-"class":"DepictionTableButtonView",
-"openExternal": 1,
-"title": "Kênh Telegram",
-"action": "https://t.me/jtisvn"
-},
-{
-"class":"DepictionTableButtonView",
-"openExternal": 1,
-"title": "Nhóm Facebook",
-"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
-},
-{
-"class":"DepictionTableButtonView",
-"title": "Paypal",
-"action": "https://paypal.me/HiuKitsudo"
-},
-{
-"class":"DepictionTableButtonView",
-"title": "Ủng hộ tôi",
-"action": "https://jtisvn.github.io/homepage/donate/donate.html"
-},
-{
-"class":"DepictionLabelView",
-"text":"Copyright © 2025 - 20300 by JTISVN",
-"textColor":"#999999",
-"fontSize":"10.0",
-"alignment":1
-}
-],
-"class":"DepictionStackView"
-}
-],
-"class":"DepictionTabView"
-}
+    "minVersion": "0.3",
+    "headerImage": "https://jtisvn.github.io/coverimage/YTLite.png",
+    "tintColor": "#FF0000",
+    "class": "DepictionTabView",
+    "tabs": [
+      {
+        "tabname": "Giới thiệu",
+        "class": "DepictionStackView",
+        "views": [
+          {
+            "class": "DepictionTabView",
+            "tabs": [
+              {
+                "class": "DepictionStackView",
+                "tabname": "Tiếng Việt",
+                "views": [
+                  {
+                    "class": "DepictionButtonView",
+                    "text": "Tham gia nhóm K37•JTISVN",
+                    "action": "https://t.me/jtisvietnamrepo",
+                    "openExternal": true
+                  },
+                  {
+                    "class": "DepictionSpacerView",
+                    "spacing": 10
+                  },
+                  {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "### YTLite - YouTube Plus\n\n**Bổ sung thêm nhiều tính năng tiện ích cho ứng dụng YouTube.** Mang đến trải nghiệm tải nội dung, tùy chỉnh giao diện, trình phát và bỏ qua đoạn tài trợ mượt mà hơn.",
+                    "useSpacing": false
+                  },
+                  {
+                    "class": "DepictionScreenshotsView",
+                    "screenshots": [
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/1.png",
+                        "accessibilityText": "Screenshot 1"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/2.png",
+                        "accessibilityText": "Screenshot 2"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/3.png",
+                        "accessibilityText": "Screenshot 3"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/4.png",
+                        "accessibilityText": "Screenshot 4"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/5.png",
+                        "accessibilityText": "Screenshot 5"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/6.png",
+                        "accessibilityText": "Screenshot 6"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/7.png",
+                        "accessibilityText": "Screenshot 7"
+                      }
+                    ],
+                    "itemCornerRadius": 12,
+                    "itemSize": "{185,400}"
+                  },
+                  {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- **Tính năng nổi bật:**\n\n- **Tải về đa dạng:** Tải xuống video, âm thanh (hỗ trợ chọn riêng luồng âm thanh), ảnh bìa video (thumbnail), bài đăng và ảnh đại diện.\n- **Sao chép thông tin:** Sao chép nhanh nội dung của video, bình luận và bài đăng.\n- **Tùy chỉnh giao diện:** Ẩn bớt các thành phần trên trang chủ, sắp xếp lại thứ tự tab, bật chế độ OLED tối ưu cho màn hình AMOLED và chế độ chỉ xem Shorts.\n- **Cài đặt trình phát & SponsorBlock:** Điều khiển cử chỉ, chọn chất lượng mặc định và luồng âm thanh ưu tiên; tự động bỏ qua đoạn tài trợ, giới thiệu hoặc đoạn không cần thiết.\n- **Quản lý cài đặt:** Sao lưu, tải và khôi phục cài đặt của YouTube Plus, xóa bộ nhớ đệm thủ công hoặc tự động khi mở ứng dụng.",
+                    "useSpacing": false
+                  },
+                  {
+                    "class": "DepictionSpacerView",
+                    "spacing": 20
+                  },
+                  {
+                    "class": "DepictionSeparatorView"
+                  },
+                  {
+                    "class": "DepictionLabelView",
+                    "text": "Thông tin chi tiết",
+                    "fontWeight": "semibold",
+                    "fontSize": 16,
+                    "usePadding": true,
+                    "useMargins": true,
+                    "margins": "{10,0,8,0}"
+                  },
+                  {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                      {
+                        "class": "DepictionStackView",
+                        "views": [
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Tác giả",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "dvntm",
+                            "fontWeight": "semibold",
+                            "fontSize": 16,
+                            "usePadding": false
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Thể loại",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Tweaks",
+                            "fontWeight": "semibold",
+                            "fontSize": 16,
+                            "usePadding": false
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Ngày cập nhật",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "02/12/2026",
+                            "fontWeight": "semibold",
+                            "fontSize": 16,
+                            "usePadding": false
+                          }
+                        ]
+                      },
+                      {
+                        "class": "DepictionStackView",
+                        "views": [
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Phiên bản",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "6.0.1",
+                            "fontWeight": "semibold",
+                            "fontSize": 16,
+                            "usePadding": false
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Kích thước",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "19 MB",
+                            "fontWeight": "semibold",
+                            "fontSize": 16,
+                            "usePadding": false
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Tương thích iOS",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "14.x - 26.x",
+                            "fontWeight": "semibold",
+                            "fontSize": 17,
+                            "usePadding": false
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "class": "DepictionSpacerView",
+                    "spacing": 25
+                  },
+                  {
+                    "class": "DepictionLabelView",
+                    "text": "Copyright © 2025 - 2030 by JTISVN",
+                    "textColor": "#999999",
+                    "fontSize": 10.0,
+                    "alignment": 1
+                  }
+                ]
+              },
+              {
+                "class": "DepictionStackView",
+                "tabname": "English",
+                "views": [
+                  {
+                    "class": "DepictionButtonView",
+                    "text": "Join K37•JTISVN Group",
+                    "action": "https://t.me/jtisvietnamrepo",
+                    "openExternal": true
+                  },
+                  {
+                    "class": "DepictionSpacerView",
+                    "spacing": 10
+                  },
+                  {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "### YTLite - YouTube Plus\n\n**Adds many useful features and enhancements to the YouTube app.** Brings media downloads, UI and player customization, and SponsorBlock support.",
+                    "useSpacing": false
+                  },
+                  {
+                    "class": "DepictionScreenshotsView",
+                    "screenshots": [
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/1.png",
+                        "accessibilityText": "Screenshot 1"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/2.png",
+                        "accessibilityText": "Screenshot 2"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/3.png",
+                        "accessibilityText": "Screenshot 3"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/4.png",
+                        "accessibilityText": "Screenshot 4"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/5.png",
+                        "accessibilityText": "Screenshot 5"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/6.png",
+                        "accessibilityText": "Screenshot 6"
+                      },
+                      {
+                        "url": "https://jtisvn.github.io/infodeb/YTLite/Screenshots/7.png",
+                        "accessibilityText": "Screenshot 7"
+                      }
+                    ],
+                    "itemCornerRadius": 12,
+                    "itemSize": "{185,400}"
+                  },
+                  {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- **Key Features:**\n\n- **Media Downloads:** Download videos, audio (including individual audio track selection), thumbnails, community posts, and profile avatars.\n- **Copy Info:** Quickly copy video details, comments, and posts.\n- **UI Customization:** Hide home feed elements, reorder tabs, enable OLED mode for AMOLED displays, and use Shorts-only mode.\n- **Player Controls & SponsorBlock:** Gesture controls, default quality and preferred audio tracks, plus automatic skipping of sponsored, intro, or unwanted segments.\n- **Settings Management:** Save, load, and restore YouTube Plus settings, and clear cache once or automatically on app launch.",
+                    "useSpacing": false
+                  },
+                  {
+                    "class": "DepictionSpacerView",
+                    "spacing": 20
+                  },
+                  {
+                    "class": "DepictionSeparatorView"
+                  },
+                  {
+                    "class": "DepictionLabelView",
+                    "text": "Information",
+                    "fontWeight": "semibold",
+                    "fontSize": 16,
+                    "usePadding": true,
+                    "useMargins": true,
+                    "margins": "{10,0,8,0}"
+                  },
+                  {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                      {
+                        "class": "DepictionStackView",
+                        "views": [
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Developer",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "dvntm",
+                            "fontWeight": "semibold",
+                            "fontSize": 16,
+                            "usePadding": false
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Category",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Tweaks",
+                            "fontWeight": "semibold",
+                            "fontSize": 16,
+                            "usePadding": false
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Updated",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "December 2, 2026",
+                            "fontWeight": "semibold",
+                            "fontSize": 16,
+                            "usePadding": false
+                          }
+                        ]
+                      },
+                      {
+                        "class": "DepictionStackView",
+                        "views": [
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Version",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "6.0.1",
+                            "fontWeight": "semibold",
+                            "fontSize": 16,
+                            "usePadding": false
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Size",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "19 MB",
+                            "fontWeight": "semibold",
+                            "fontSize": 16,
+                            "usePadding": false
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "Compatibility",
+                            "textColor": "#777777",
+                            "margins": "{16,0,8,0}"
+                          },
+                          {
+                            "class": "DepictionLabelView",
+                            "text": "14.x - 26.x",
+                            "fontWeight": "semibold",
+                            "fontSize": 17,
+                            "usePadding": false
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "class": "DepictionSpacerView",
+                    "spacing": 25
+                  },
+                  {
+                    "class": "DepictionLabelView",
+                    "text": "Copyright © 2025 - 2030 by JTISVN",
+                    "textColor": "#999999",
+                    "fontSize": 10.0,
+                    "alignment": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tabname": "Nhật ký thay đổi",
+        "class": "DepictionStackView",
+        "views": [
+          {
+            "class": "DepictionTabView",
+            "tabs": [
+              {
+                "class": "DepictionStackView",
+                "tabname": "Tiếng Việt",
+                "views": [
+                  {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "### Phiên bản 6.0.1\n- Thêm tùy chọn Ẩn thanh đăng ký (Hide subscriptions bar) trong cài đặt thanh điều hướng.\n- Tùy chọn Ẩn Lens trong cài đặt Shorts nay ẩn luôn nút Lens phía trên nút phát khi tạm dừng video ngắn.\n- Thêm tùy chọn Thanh tab gốc (Native tab bar) thay thế thanh tab nổi mới của YouTube.\n- Thêm nút tải xuống của YouTube Plus ngay bên dưới trình phát video.\n- Sửa các lỗi liên quan đến lịch sử xem (watch history).\n- Sửa phụ đề ưu tiên ngôn ngữ gốc chọn sai ngôn ngữ trên video một rãnh âm thanh (cả trình phát YouTube và YTPlus).\n- Phụ đề tự động nay ưu tiên ngôn ngữ gốc thay vì bản dịch khi không có phụ đề chính thức.\n- Sửa lỗi khựng âm thanh khi bật/tắt Hình trong hình (PiP) trên YTPlus và lỗi không mở được Recaps.",
+                    "useSpacing": true
+                  },
+                  {
+                    "class": "DepictionSpacerView",
+                    "spacing": 15
+                  },
+                  {
+                    "class": "DepictionLabelView",
+                    "text": "Copyright © 2025 - 2030 by JTISVN",
+                    "textColor": "#999999",
+                    "fontSize": 10.0,
+                    "alignment": 1
+                  }
+                ]
+              },
+              {
+                "class": "DepictionStackView",
+                "tabname": "English",
+                "views": [
+                  {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "### Version 6.0.1\n- Added Hide subscriptions bar option in navigation bar settings.\n- Hide Lens in Shorts settings now also hides the Lens button above the play button when a Short is paused.\n- Added Native tab bar option to replace YouTube's new floating tab bar.\n- Added YouTube Plus download button right below the video player.\n- Fixed watch history related issues.\n- Fixed original audio captions preferring the wrong language on single-audio-track videos (both YouTube player and YTPlus).\n- Auto-generated captions now prefer the original language instead of translated captions when no official captions are available.\n- Fixed audio stutter when toggling Picture-in-Picture (PiP) in YTPlus and fixed Recaps failing to open.",
+                    "useSpacing": true
+                  },
+                  {
+                    "class": "DepictionSpacerView",
+                    "spacing": 15
+                  },
+                  {
+                    "class": "DepictionLabelView",
+                    "text": "Copyright © 2025 - 2030 by JTISVN",
+                    "textColor": "#999999",
+                    "fontSize": 10.0,
+                    "alignment": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tabname": "Liên Kết Hỗ Trợ",
+        "class": "DepictionStackView",
+        "views": [
+          {
+            "class": "DepictionTableButtonView",
+            "openExternal": true,
+            "title": "Liên hệ tôi ở Telegram",
+            "action": "https://t.me/Kitsudo"
+          },
+          {
+            "class": "DepictionTableButtonView",
+            "openExternal": true,
+            "title": "Kênh thông báo",
+            "action": "https://t.me/jtisvn"
+          },
+          {
+            "class": "DepictionTableButtonView",
+            "openExternal": true,
+            "title": "Theo dõi tôi trên X (Twitter)",
+            "action": "https://x.com/hiukitsudo?s=11"
+          },
+          {
+            "class": "DepictionTableButtonView",
+            "openExternal": true,
+            "title": "Nhóm Facebook",
+            "action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+          },
+          {
+            "class": "DepictionTableButtonView",
+            "openExternal": true,
+            "title": "Paypal",
+            "action": "https://paypal.me/HiuKitsudo"
+          },
+          {
+            "class": "DepictionTableButtonView",
+            "openExternal": true,
+            "title": "Ủng hộ tôi một ly cà phê",
+            "action": "https://jtisvn.github.io/homepage/donate/donate.html"
+          },
+          {
+            "class": "DepictionLabelView",
+            "text": "Copyright © 2025 - 2030 by JTISVN",
+            "textColor": "#999999",
+            "fontSize": 10.0,
+            "alignment": 1
+          }
+        ]
+      }
+    ]
+  }

@@ -2694,6 +2694,47 @@ Author: dvntm
 Icon: https://jtisvn.github.io/sectionIcons/YTLite.png
 SileoDepiction: https://jtisvn.github.io/sileodepictions/YTLite.json
 
+Package: com.dvntm.ytlite
+Architecture: iphoneos-arm64
+Version: 6.0.1
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 40680
+Depends: mobilesubstrate
+Filename: ./debs/com.dvntm.ytlite_6.0.1_iphoneos-arm64.deb
+Size: 13895008
+MD5sum: e6c777640c4c4d057d667813c62b7a30
+SHA1: f13749638013106e83fe17b4d2567ba8f242228f
+SHA256: 7bb1a3f99dbe45f9b4c8cf5be2463dd38e2d0db64efc5136b2fe3f99a4073c85
+SHA512: fb775f975c0b542e50a87af9e5060f01bae9f74c990cf301ed5fc183123d39f780947c3695d099d845f75daf1ab19a1bc33a45e668703796c68a3f708c244be8
+Description: Lightweight YouTube Enhancer
+Name: YTLite (Rootless)
+Author: dvntm
+SileoDepiction: https://jtisvn.github.io/sileodepictions/YTLite.json
+Depiction: http://jtisvn.github.io/depiction/YTLite.html
+Icon: https://jtisvn.github.io/sectionIcons/YTLite.png
+
+Package: com.dvntm.ytlite
+Architecture: iphoneos-arm64e
+Version: 6.0.1
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 40680
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: ./debs/com.dvntm.ytlite_6.0.1_iphoneos-arm64e.deb
+Size: 13886504
+MD5sum: 8a78d3dae6d5a1def3a677e176e340b4
+SHA1: 7ce40f148f0e7d50e7a8a8459d8bdf655cc10c1b
+SHA256: 538a4b7ce2bd3882f1fe17a4a053ad48205e27f3861b18a38a8013e307b1efaf
+SHA512: 013a7cc114b0eab62091f820fdbf0915149233848c09bf2d96642e71db481006e3f840b2789a83fb6a324d29ee06b726aff0951293721acdbe9ce3f6bd5053b6
+Description: Lightweight YouTube Enhancer
+Name: YTLite (Roothide)
+Author: dvntm
+SileoDepiction: https://jtisvn.github.io/sileodepictions/YTLite.json
+Depiction: http://jtisvn.github.io/depiction/YTLite.html
+Icon: https://jtisvn.github.io/sectionIcons/YTLite.png
+
 Package: com.evgeniy558.controlcenter18
 Architecture: iphoneos-arm64
 Version: 3.0-beta
