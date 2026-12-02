@@ -20533,49 +20533,6 @@ Name: CC26 Liquid Glass
 Author: therealhoodboy
 Icon: https://jtisvn.github.io/sectionIcons/Caidat.png
 
-Package: com.jtisvn.clocktimefont
-Architecture: iphoneos-arm64
-Version: 1.0.0+debug
-Section: Tweaks
-Maintainer: JTISVN Repo
-Installed-Size: 1640
-Depends: mobilesubstrate, firmware (>= 15.0), oldabi-stub
-Filename: ./debs/com.jtisvn.clocktimefont_1.0.0+debug_iphoneos-arm64.deb
-Size: 404204
-MD5sum: 632937b39978a9338b413b5da35bafa8
-SHA1: a964e8c61e19c879670385b5f8bc4d327d1e9378
-SHA256: da8638c04ebfbe7f7e786f141a164040a17923e7a13b1da6f6c7e0bc918d4b6e
-SHA512: 7b6ed6782d1eabac065cca6cb6af7dd48fbbf63374e1b649bbc58a876fc41cd73cf35bf5c56f2a3df3028e68961ce467d7d9d3f1e61bd79b8fd848e6946611be
-Homepage: https://jtisvn.github.io/
-Description: Tuỳ chỉnh phông chữ đồng hồ màn hình khoá theo ý muốn của bạn.
-Name: ClockTimeFont (Rootless)
-Author: Kitsudo
-Depiction: http://jtisvn.github.io/depiction/ClockTimeFont.html
-SileoDepiction: https://jtisvn.github.io/sileodepictions/ClockTimeFont.json
-Icon: https://jtisvn.github.io/sectionIcons/ClockTimeFont.png
-
-Package: com.jtisvn.clocktimefont
-Architecture: iphoneos-arm64e
-Version: 1.0.0+debug
-Section: Tweaks
-Maintainer: JTISVN Repo
-Installed-Size: 1640
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 15.0), oldabi
-Filename: ./debs/com.jtisvn.clocktimefont_1.0.0+debug_iphoneos-arm64e.deb
-Size: 404000
-MD5sum: 024cb175883af0205db763cfc4839ccf
-SHA1: 0cd0a950c48ab47e4899df57130ef9fc7e405f37
-SHA256: b5269ba8cd7ae9d6b3739d711db901faf60a46c5141bf4da3184e67ff677af61
-SHA512: 500811d40a842de55cf6c52c6800ae0a3ccc42507fb25e2dd477d28d1b04b9f5d8163dd0be498d31064317cebdcfdc8985c3203953d1435cb69430dca3fd6a75
-Homepage: https://jtisvn.github.io/
-Description: Tuỳ chỉnh phông chữ đồng hồ màn hình khoá theo ý muốn của bạn.
-Name: ClockTimeFont (Roothide)
-Author: Kitsudo
-Depiction: http://jtisvn.github.io/depiction/ClockTimeFont.html
-SileoDepiction: https://jtisvn.github.io/sileodepictions/ClockTimeFont.json
-Icon: https://jtisvn.github.io/sectionIcons/ClockTimeFont.png
-
 Package: com.jtisvn.dockbeauty
 Architecture: iphoneos-arm64
 Version: 5.2.0-26
@@ -23036,6 +22993,51 @@ Author: Kitsudo
 Depiction: https://k37ios.pages.dev/info/depictions/ChromaFlow.html
 SileoDepiction: https://k37ios.pages.dev/info/sileodepictions/ChromaFlow.json
 Icon: https://k37ios.pages.dev/assets/ChromaFlow.png
+
+Package: com.kitsudo.clocktimefont
+Architecture: iphoneos-arm64
+Version: 1.3.0
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 5564
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.kitsudo.nexus16
+Replaces: com.kitsudo.nexus16
+Filename: ./debs/com.kitsudo.clocktimefont_1.3.0_iphoneos-arm64.deb
+Size: 995052
+MD5sum: 776d86c5a62600d3fefeaaf4d293de0c
+SHA1: f146972b2dbeb12daa1d23745a0de70b8e72161f
+SHA256: 97eccc40cd719d8082f3e906cf928a1a3e7396bbc1b07bf646e59d10d6e4886e
+SHA512: d7f9b7c37fc129c8240af6b100909cde6713077dcb65c1821f95e9e0ef19073d7baac8a9eb61df9df95d0fe708f57abb6ec17f4800512b624ad2ccd4cc83def9
+Description: Tùy chỉnh phông chữ, đồng hồ, ngày tháng, bố cục và biểu tượng màu gốc (native color glyphs) trên Màn hình khóa cho iOS 15 trở lên.
+Name: ClockTimeFont (Rootless)
+Author: Kitsudo
+SileoDepiction: https://jtisvn.github.io/sileodepictions/ClockTimeFont.json
+Depiction: http://jtisvn.github.io/depiction/ClockTimeFont.html
+Icon: https://jtisvn.github.io/sectionIcons/ClockTimeFont.png
+
+Package: com.kitsudo.clocktimefont
+Architecture: iphoneos-arm64e
+Version: 1.3.0
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 5564
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.kitsudo.nexus16
+Replaces: com.kitsudo.nexus16
+Filename: ./debs/com.kitsudo.clocktimefont_1.3.0_iphoneos-arm64e.deb
+Size: 992968
+MD5sum: 199bb927662731ba8b14df4b8c74d0c5
+SHA1: 69d7146146fda6debd119a0d6f198f4a011f6377
+SHA256: 80fc03514fb2f7c8c9d5e16f5eb3734b02b32fcdd11b28e474d070b1998ad7ac
+SHA512: d6827f75460d2bc9920d21137b2bab2924b14bb286e70a03aacb47aee804dc59a01b12ecbad878b561c5947674d8fbcc880a46063625e34f598397bbb60b8062
+Description: Tùy chỉnh phông chữ, đồng hồ, ngày tháng, bố cục và biểu tượng màu gốc (native color glyphs) trên Màn hình khóa cho iOS 15 trở lên.
+Name: ClockTimeFont (Roothide)
+Author: Kitsudo
+SileoDepiction: https://jtisvn.github.io/sileodepictions/ClockTimeFont.json
+Depiction: http://jtisvn.github.io/depiction/ClockTimeFont.html
+Icon: https://jtisvn.github.io/sectionIcons/ClockTimeFont.png
 
 Package: com.kitsudo.fixstatusbarrdar
 Architecture: iphoneos-arm
@@ -26459,6 +26461,57 @@ Depiction: https://poomsmart.github.io/repo/depictions/ytvideooverlay.html
 SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/ytvideooverlay.json
 Icon: https://jtisvn.github.io/sectionIcons/Caidat.png
 
+Package: com.puc.battle27
+Architecture: iphoneos-arm
+Version: 2.0.0
+Section: Tweaks
+Maintainer: PUC
+Installed-Size: 252
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0), preferenceloader
+Filename: ./debs/com.puc.battle27_2.0.0_iphoneos-arm.deb
+Size: 153538
+MD5sum: 2c055f18fa86003a86e56bdbc94a36ad
+SHA1: 02c486301a45da5dc8401371f97020b051853fc4
+SHA256: f78eff5e691d4bd951c70716ef6b2bcfbc466347c004ab2425b8ccf5675dfa77
+SHA512: 845fc20850b367c0d4ccc0ed49c31f05cb2f451417ff0134cfbc513cc121f0a958f7702e5e527c7196758bed33676ba15b9050169a97257f7d7c8ddc11e6f459
+Description: iOS 15 / iOS 26 style battery, signal and Wi-Fi icons (charging bolt, low power yellow, low battery red) for iOS 12, with a Settings page
+Name: Battle27
+Author: PUC
+
+Package: com.puc.claudemini
+Architecture: iphoneos-arm
+Version: 0.8.0-37-72
+Section: Utilities
+Maintainer: puc <puc@users.noreply.github.com>
+Depends: firmware (>= 12.0)
+Filename: ./debs/com.puc.claudemini_0.8.0-37-72_iphoneos-arm.deb
+Size: 4273402
+MD5sum: 09b72ba1ed62f0b186e82e9e379bb449
+SHA1: 4024aac75a574b1500b353c42e8e1a53fe7018a8
+SHA256: 7c067c5720e5a423b0c8f72b84a93540e89427e2e4cfbcb8965c1e42a400ae9b
+SHA512: b76009d67b5a2e6c48e138249a3dfdffa27a21b4cd8bbaec679193378ebae58fad7924a054fa2baecbe2b5c652a0e6de740d8fb0c35aef917d4f87978aad6cc8
+Description: Lightweight Gemini and Claude AI chat client for iOS 12+ (rootful) with skins, dark mode, chat wallpapers and alternate app icons. Bring your own API key.
+Name: ClaudeMini
+Author: puc <puc@users.noreply.github.com>
+Icon: file:///Applications/ClaudeMini.app/AppIcon60x60@2x.png
+
+Package: com.puc.mochyios
+Architecture: iphoneos-arm
+Version: 0.20.1-2.231
+Section: Utilities
+Maintainer: puc <puc@users.noreply.github.com>
+Depends: firmware (>= 12.2)
+Filename: ./debs/com.puc.mochyios_0.20.1-2.231_iphoneos-arm.deb
+Size: 1868540
+MD5sum: fa9bb0e2eecccb6b736d1d4265e89b30
+SHA1: 1d389c46c7afc1e4522e7af4ba953355a3f127ea
+SHA256: 586da2d3018fb635e7881deb1e5bdf2102e63f4f641bd29e88889a34e1da25d1
+SHA512: 288feac0ea4a718b645cd99ae3e35bf02167a6058048fbc65d6f148b48e63ebd9907047b96f2fbec3364b6dc0fc7521244df660ab41abd42dfba5eca3ca31202
+Description: Music player for iOS 12+ (rootful), a Swift port of Mochy Music. Search and stream from YouTube Music, background playback and lock screen controls.
+Name: Mochy Remake
+Author: puc <puc@users.noreply.github.com>
+Icon: file:///Applications/MochyiOS.app/AppIcon60x60@2x.png
+
 Package: com.quyluong.dockpre
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -28347,6 +28400,142 @@ Author: huy
 SileoDepiction: https://jtisvn.github.io/sileodepictions/VivoStyle.json
 Depiction: https://jtisvn.github.io/depictions/VivoStyle.html
 Icon: https://jtisvn.github.io/sectionIcons/VivoStyle.png
+
+Package: com.wave12.box26
+Architecture: iphoneos-arm
+Version: 6.0.2
+Section: Tweaks
+Maintainer: PucPucPuc
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Suggests: preferenceloader
+Filename: ./debs/com.wave12.box26_6.0.2_iphoneos-arm.deb
+Size: 230840
+MD5sum: a179ec6bcdf00535993d2c2d09bf5a9b
+SHA1: 34f4d676dd3a9b6c554526b0ea0415e2256c1b9b
+SHA256: 59ddfe20261088cb233d41bbd4bcef4e35af145ed1ee1f2a185f514558af4596
+SHA512: 94b4e75063b22714ec7ed4b88b14de968fb73b0404725c1dd51f08b80881a3abfbe92ff2c21cf8cb7903f4bcba783c2d24a4ece2e9178a5f7b0fcf9fdf871c4e
+Description: Hộp thoại thông báo iOS 26
+Name: 26Box
+Author: PucPucPuc
+Icon: file:///Library/PreferenceBundles/W12PrefBox.bundle/sileo-icon.png
+SileoDepiction: file:///Library/PreferenceBundles/W12PrefBox.bundle/depiction.json
+
+Package: com.wave12.cc27
+Architecture: iphoneos-arm
+Version: 6.0.6
+Section: Tweaks
+Maintainer: PucPucPuc
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Suggests: preferenceloader
+Filename: ./debs/com.wave12.cc27_6.0.6_iphoneos-arm.deb
+Size: 255828
+MD5sum: 8fa3f4031609837ace3aa06a4d34ba2b
+SHA1: 6cb0e724ddc31e2adaa366c765832db502ac682a
+SHA256: c789933e70515c2ad52cf9fd1ea341a86e9f19f53ad131fa7d5c7e2e998c8d53
+SHA512: 3895c5d0bcd6be833563880a47bbb104c905e9879e7dcac441fb5d98e771c5946394f67f98c883fa198607b40a576bd16a9612dcfcee4a7a3efd9c2c0639d7bc
+Description: Control Center viền glass iOS 26
+Name: 27CC
+Author: PucPucPuc
+Icon: file:///Library/PreferenceBundles/W12PrefCC.bundle/sileo-icon.png
+SileoDepiction: file:///Library/PreferenceBundles/W12PrefCC.bundle/depiction.json
+
+Package: com.wave12.dynafake
+Architecture: iphoneos-arm
+Version: 6.0.29
+Section: Tweaks
+Maintainer: PucPucPuc
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Suggests: preferenceloader
+Filename: ./debs/com.wave12.dynafake_6.0.29_iphoneos-arm.deb
+Size: 279864
+MD5sum: 324a5a20f70d45bd743384302c95efe2
+SHA1: c7aecf19930a711bb595152cd3f0fcde0c254bb1
+SHA256: 2d7d75576d37a95c54d8a8b3f7263ebc7e282fb60e0c81abcd32f1e2271e329b
+SHA512: 4c2ee70032fb76929f5c3c9fdfa4aa863e442cb932d5b260edbffc3b8a066cb8e8e9d715e0ea533f90e6c96ca5a6e9ba0d47dfd2b525902c42bfa11126b45954
+Description: Dynamic Island ảo
+ Hiện hẹn giờ, nhạc, cuộc gọi, âm lượng, pin... trên đảo. Có hiệu ứng Face ID khi mở khóa.
+Name: DynaFake
+Author: PucPucPuc
+Icon: file:///Library/PreferenceBundles/W12PrefDyna.bundle/sileo-icon.png
+SileoDepiction: file:///Library/PreferenceBundles/W12PrefDyna.bundle/depiction.json
+
+Package: com.wave12.home26
+Architecture: iphoneos-arm
+Version: 6.0.4
+Section: Tweaks
+Maintainer: PucPucPuc
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Suggests: preferenceloader
+Filename: ./debs/com.wave12.home26_6.0.4_iphoneos-arm.deb
+Size: 35804390
+MD5sum: 29fa1c9f3cdd691264412da1b002ab55
+SHA1: 4f15644217c8aee5f599cd04f24ac24a9d5a00fd
+SHA256: 1039b6142d082707ff66384ddcaae10f32a4f7978776dedac2a30fa3ec60c3f8
+SHA512: 603d62561d90d4727ccfc41f59ef8a0404848371e6ebcbcfce5f4feba4c93b0dbe584813469664f0c8a7bd75a5f05074337e80680ce01079440238edfda6fee2
+Description: Tùy chỉnh màn hình chính giống iOS 26/27
+Name: 26Home
+Author: PucPucPuc
+Icon: file:///Library/PreferenceBundles/W12PrefHome.bundle/sileo-icon.png
+SileoDepiction: file:///Library/PreferenceBundles/W12PrefHome.bundle/depiction.json
+
+Package: com.wave12.liquidtab
+Architecture: iphoneos-arm
+Version: 6.0.2
+Section: Tweaks
+Maintainer: PucPucPuc
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Suggests: preferenceloader
+Filename: ./debs/com.wave12.liquidtab_6.0.2_iphoneos-arm.deb
+Size: 185020
+MD5sum: e3a1ed7c77e85fb29177d56871987e3b
+SHA1: a5289fddedab8adb5fa7f2f5dd012ade94d08255
+SHA256: 681bcaf7cfdba5215b6ba0e5dba68e5b35e51b26a6313e54502ebb7b4b81461e
+SHA512: 9ab0266945c76c9575188b5d3076fcb78b6604207613fbd0e6807214eef0af721d867636bef5e34f6c2645d7f2ca1d2be0379eef049841943d488e8b70bb8bfc
+Description: Tab bar iOS 26
+Name: Liquid Tab
+Author: PucPucPuc
+SileoDepiction: https://jtisvn.github.io/sileodepictions/LiquidTab.json
+Depiction: http://jtisvn.github.io/depiction/LiquidTab.html
+Icon: https://jtisvn.github.io/sectionIcons/Caidat.png
+
+Package: com.wave12.unlockcode
+Architecture: iphoneos-arm
+Version: 6.0.7
+Section: Tweaks
+Maintainer: PucPucPuc
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Suggests: preferenceloader
+Filename: ./debs/com.wave12.unlockcode_6.0.7_iphoneos-arm.deb
+Size: 247570
+MD5sum: 9142103fa05d9fded215b870a76c5217
+SHA1: 9a2bc8dfbaaadc38a340441a1877ae0be9574312
+SHA256: 29fcfdb25282ab77c8b17de67aacd6218c959028ad881a73d10059b52fcd2574
+SHA512: 93636eb4bb245084a05fcd8e32678ad96ce210edeaca0747d9580b69989810181e4eee414788b7e4a22fe1dadd05e06b74eda7a42fdae5a9984f76d96c90b3f4
+Description: Animation nảy mật khẩu của iOS 26
+ Mã nguồn của Blutek.
+Name: UnlockCode
+Author: PucPucPuc
+Icon: file:///Library/PreferenceBundles/W12PrefCode.bundle/sileo-icon.png
+SileoDepiction: file:///Library/PreferenceBundles/W12PrefCode.bundle/depiction.json
+
+Package: com.wave12.unlockwave
+Architecture: iphoneos-arm
+Version: 6.0.3
+Section: Tweaks
+Maintainer: PucPucPuc
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Suggests: preferenceloader
+Filename: ./debs/com.wave12.unlockwave_6.0.3_iphoneos-arm.deb
+Size: 271336
+MD5sum: 0918998202fa40b8df13a3c6063b7b31
+SHA1: d65e1e374a426d0874685b0461b3d421c3bc25f6
+SHA256: 9a8bd46fe6f97541a6479350a51f4ecce8b2000715dfe4af2c47b8a4f5b30308
+SHA512: d74b0020ef5edb797dfec2e3b46f986fafa1eec60f7991f73ecd279b5a81c7a51989f6fbed574cbb63bc22bf50493c04db0e99fcb42b175f33195cd0e43a070f
+Description: Animation mở khóa iOS 26, giống 26Unlock
+Name: OpenWave
+Author: PucPucPuc
+Icon: file:///Library/PreferenceBundles/Wave12Prefs.bundle/sileo-icon.png
+SileoDepiction: file:///Library/PreferenceBundles/Wave12Prefs.bundle/depiction.json
 
 Package: com.wkk.dndmyrecording
 Architecture: iphoneos-arm64
