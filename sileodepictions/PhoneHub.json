@@ -1,0 +1,487 @@
+{
+"minVersion": "0.3",
+"headerImage": "https://media.havoc.app/6a03ce9ee8e7f6cb1bc1d4cb",
+"tintColor": "#34C759",
+"tabs": [
+{
+"tabname": "Giới thiệu",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### PhoneHub\n\n**Nâng cấp toàn diện ứng dụng Điện thoại mặc định trên iOS với hệ thống nhận diện người gọi 4 nguồn tra cứu.** Tích hợp tự động gọi lại, chọn SIM thông minh cùng hàng loạt cải tiến cho lịch sử cuộc gọi, giao diện trong cuộc gọi và thanh điều hướng mà không cần ứng dụng chạy nền.\n\n> **Lưu ý:** Các nguồn tra cứu quốc tế như Truecaller và GetContact yêu cầu cài đặt ứng dụng chính thức và đăng nhập tài khoản đang hoạt động (có thể cần gói đăng ký nếu vượt giới hạn tra cứu miễn phí hằng ngày).",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://media.havoc.app/6a03ce2ce8e7f6cb1bc1d188",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://media.havoc.app/6a03ce4be8e7f6cb1bc1d26c",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://media.havoc.app/6a03ce5fe8e7f6cb1bc1d303",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://media.havoc.app/6a03ce6ae8e7f6cb1bc1d36c",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://media.havoc.app/6a03ce7de8e7f6cb1bc1d3ed",
+"accessibilityText": "Screenshot 5"
+},
+{
+"url": "https://media.havoc.app/6a03ce8ce8e7f6cb1bc1d440",
+"accessibilityText": "Screenshot 6"
+},
+{
+"url": "https://media.havoc.app/6a03ce96e8e7f6cb1bc1d489",
+"accessibilityText": "Screenshot 7"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Tính năng nổi bật:**\n\n- **Nhận diện người gọi 4 nguồn (Caller ID):** Tra cứu số lạ qua Truecaller, GetContact, NumberBook và Kuwait; hỗ trợ 3 kiểu hiển thị (Alert, In Cell, AnuAlert), nhận diện trực tiếp khi gọi và lưu bộ nhớ đệm cục bộ dùng cả khi ngoại tuyến.\n- **Tự động gọi lại (Auto Redial):** Tự động gọi lại khi máy bận (chờ 1 - 30 giây) hoặc không trả lời (chờ 1 - 60 giây), tùy chọn tự bật loa ngoài và phản hồi rung.\n- **Loa ngoài thông minh & Chọn SIM:** Tự chuyển đổi loa ngoài/loa trong theo cảm biến tiệm cận, cho phép chọn SIM trước khi gọi đi và thêm nút nhắn tin nhanh iMessage, WhatsApp ngay trên lịch sử cuộc gọi.\n- **Cải tiến Gần đây & Thanh tab:** Hỗ trợ tìm kiếm, hiển thị giờ gọi chính xác, tô màu phân loại cuộc gọi, ẩn bớt cuộc gọi VoIP/FaceTime, xác nhận trước khi gọi và ẩn các tab không dùng.\n- **Tương thích rộng:** Hoạt động mượt mà trên iOS 15.0 - 17.0 (Rootless Dopamine và RootHide), tích hợp sẵn 9 ngôn ngữ bao gồm Tiếng Việt.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Thông tin chi tiết",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Tác giả",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "AnubisTweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Thể loại",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Ngày cập nhật",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "20/09/2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Phiên bản",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.1.4",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Kích thước",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "2.26 MB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tương thích iOS",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0 - 17.0",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### PhoneHub\n\n**Complete iOS Phone app overhaul with four-engine Caller ID lookup.** Brings automated redial, dual-SIM call controls, and dozens of refinements to recents, in-call UI, and tab layout right inside the native Phone app.\n\n> **Note:** Global Caller ID engines such as Truecaller and GetContact require the official apps to be installed and signed into an active user account (a subscription may be needed if free daily limits are exceeded).",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://media.havoc.app/6a03ce2ce8e7f6cb1bc1d188",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://media.havoc.app/6a03ce4be8e7f6cb1bc1d26c",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://media.havoc.app/6a03ce5fe8e7f6cb1bc1d303",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://media.havoc.app/6a03ce6ae8e7f6cb1bc1d36c",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://media.havoc.app/6a03ce7de8e7f6cb1bc1d3ed",
+"accessibilityText": "Screenshot 5"
+},
+{
+"url": "https://media.havoc.app/6a03ce8ce8e7f6cb1bc1d440",
+"accessibilityText": "Screenshot 6"
+},
+{
+"url": "https://media.havoc.app/6a03ce96e8e7f6cb1bc1d489",
+"accessibilityText": "Screenshot 7"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Key Features:**\n\n- **Four-Engine Caller ID:** Identify unknown numbers via Truecaller, GetContact, NumberBook, and Kuwait with Alert, In Cell, and AnuAlert views, live in-call lookup, and an offline local cache.\n- **Auto Redial:** Automatically retry Busy (1 - 30s delay) or No Answer/Unreachable (1 - 60s delay) calls with optional auto-speakerphone and haptic feedback.\n- **Smart Loudspeaker & SIM Picker:** Proximity-based earpiece/speaker switching, dual-SIM selection before dialing, plus one-tap iMessage and WhatsApp shortcuts in Recents.\n- **Recents & Tab Controls:** Search bar, exact timestamps, color-coded calls, VoIP/FaceTime filtering, dial confirmation, and the ability to hide unused Phone tabs.\n- **Broad Compatibility:** Supports iOS 15.0 - 17.0 on Rootless (Dopamine) and RootHide, with 9 built-in languages including Vietnamese and English.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "AnubisTweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Updated",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "September 20, 2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.1.4",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Size",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "2.26 MB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 15.0 - 17.0",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Nhật ký thay đổi",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 1.1.4\n- Thêm tính năng tìm kiếm T9\n- Sửa lỗi cuộc gọi FaceTime Âm thanh từ Chi tiết liên hệ hiển thị sai bảng chọn SIM\n- Sửa lỗi nguồn tra cứu Caller ID NumberBook (Ả Rập Xê Út)\n- Sửa lỗi rung ngẫu nhiên khi mở ứng dụng Điện thoại\n- Sửa lỗi loa ngoài thông minh đôi khi bỏ qua danh sách loại trừ và dọn dẹp mã nguồn.",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 1.1.4\n- Added T9 search functionality\n- Fixed an issue where FaceTime Audio calls from Contact Details incorrectly displayed the SIM Picker\n- Fixed the NumberBook Saudi Caller ID engine\n- Fixed random haptic feedback occurring when opening the Phone app\n- Fixed an issue where Smart Loudspeaker occasionally ignored the exclusion list, and cleaned up the code.",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Nhóm Facebook",
+"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+],
+"class": "DepictionStackView"
+}
+],
+"class": "DepictionTabView"
+}
