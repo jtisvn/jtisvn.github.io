@@ -114,7 +114,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "27/11/2025",
+"text": "27/11/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -132,7 +132,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "2.0.15k",
+"text": "2.1.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -186,7 +186,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 2.0.15\n\n- Sửa lỗi\n\n- Hỗ trợ Rootfull, Rootless & Roothide Jailbreak."
+"markdown": "### Phiên bản 2.1.1\n- Thêm hỗ trợ cho iOS 26.\n- Cải thiện khả năng tương thích tốt hơn với các kích thước màn hình khác nhau.\n- Sửa lỗi trang cài đặt bị crash sau khi chấp nhận điều khoản sử dụng (EULA)."
 }
 ],
 "class": "DepictionStackView"

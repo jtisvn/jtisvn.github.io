@@ -23937,19 +23937,19 @@ Author: leftyfl1p <carbridge@havoc.app>
 
 Package: com.leftyfl1p.carbridge13
 Architecture: iphoneos-arm64
-Version: 2.0.15
+Version: 2.1.1
 Section: Tweaks
 Maintainer: leftyfl1p
-Installed-Size: 7344
+Installed-Size: 7712
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
 Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Filename: ./debs/com.leftyfl1p.carbridge13_2.0.15_iphoneos-arm64.deb
-Size: 432384
-MD5sum: 564897cc173efaee1ef55cbd263f830c
-SHA1: 5fedf18bef50a1767453c25c2efd8f8f2fc4033c
-SHA256: e82981c6e700bcfc8d6bbfb262695d3e22282a5428c3440abe5b0fba21810e1a
-SHA512: 882e7688ab047cefe199d181307085667f2ceff3090a9019068459e42d59f59c597a525d7b5674f94a39a87d46db2b77b1c6e7e52f74f1217d343e523b0451aa
-Description: Mở bất kỳ ứng dụng nào trong CarPlay!
+Filename: ./debs/com.leftyfl1p.carbridge13_2.1.1_iphoneos-arm64.deb
+Size: 526380
+MD5sum: 36deaa84c5596d1225d4a0362dfaf00d
+SHA1: 20d5267549da6ca3765f2cda65915476befa6edc
+SHA256: 4fe07d4eeb493cd0e5bbb3c6ed724b6a45cf94c0f7797d147db29c454534c142
+SHA512: 067cddc254bd6e38e9683cf7dafce0436ec43e677dfa3795ebce51abf420a9f3b56b049f361d5e77c48d4041ee6488252e4b8c46dfdf935bbf40c3a329055fcf
+Description: Open any app in CarPlay!
 Name: CarBridge (Rootless)
 Author: leftyfl1p <carbridge@havoc.app>
 Icon: https://jtisvn.github.io/sectionIcons/CarBridge.png
@@ -23958,63 +23958,20 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/CarBridge.json
 
 Package: com.leftyfl1p.carbridge13
 Architecture: iphoneos-arm64e
-Version: 2.0.15
+Version: 2.1.1
 Section: Tweaks
 Maintainer: leftyfl1p
-Installed-Size: 7344
+Installed-Size: 7712
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
 Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Filename: ./debs/com.leftyfl1p.carbridge13_2.0.15_iphoneos-arm64e.deb
-Size: 428596
-MD5sum: 2af7b7630d29ae2e88ff047c437e4485
-SHA1: 0756b68f16645e94bb350b6cdf5d70316ea556ba
-SHA256: 59a424ca23a0eacfe83333fdf57257edfbf04e90f71dc39b51cdc38c11a6a156
-SHA512: bc76b04b16e0e8938db399f2e16e65dc9627aaf1f1305d0a8e6e2c9b1d59e9a00d377b1e53ba5bb57a5cced6354bf26fa66b6ab693138e8241f383b32e7f2670
-Description: Mở bất kỳ ứng dụng nào trong CarPlay!
-Name: CarBridge (Roothide)
-Author: leftyfl1p <carbridge@havoc.app>
-Icon: https://jtisvn.github.io/sectionIcons/CarBridge.png
-Depiction: https://jtisvn.github.io/depictions/CarBridge.html
-SileoDepiction: https://jtisvn.github.io/sileodepictions/CarBridge.json
-
-Package: com.leftyfl1p.carbridge13
-Architecture: iphoneos-arm64
-Version: 2.0.15k
-Section: Tweaks
-Maintainer: leftyfl1p
-Installed-Size: 7344
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
-Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Filename: ./debs/com.leftyfl1p.carbridge13_2.0.15k_iphoneos-arm64.deb
-Size: 435844
-MD5sum: 8a7399498ffb1382199d77306f0440df
-SHA1: 171f5a75d122edbfbfa68d9b027e1f2ed69d0073
-SHA256: 9284f0a367363f24f0fa1afb36c5399d44180724421145ba62f254ff4445ef62
-SHA512: e4a002da525f41d62ab2d956f06e11fdaa3efbf6a1aa144657363d51144ff7890340c36aecf214da7c7e2dc5edf76b87a70266b4627f088b59f4547ed880d813
-Description: Mở bất kỳ ứng dụng nào trong CarPlay!
-Name: CarBridge (Rootless)
-Author: leftyfl1p <carbridge@havoc.app>
-Icon: https://jtisvn.github.io/sectionIcons/CarBridge.png
-Depiction: https://jtisvn.github.io/depictions/CarBridge.html
-SileoDepiction: https://jtisvn.github.io/sileodepictions/CarBridge.json
-
-Package: com.leftyfl1p.carbridge13
-Architecture: iphoneos-arm64e
-Version: 2.0.15k
-Section: Tweaks
-Maintainer: leftyfl1p
-Installed-Size: 7344
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
-Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Filename: ./debs/com.leftyfl1p.carbridge13_2.0.15k_iphoneos-arm64e.deb
-Size: 432292
-MD5sum: e6050a7df2e747f443ab6cbb9242be0c
-SHA1: cd90f458add9f0838925cf272a7352ed68bb9bba
-SHA256: b371da47d4b5426b71a840c132ef3bf4101d9d476ce99ba8fd52832ccef3fdae
-SHA512: 3a0018bcb53f01f8ee317db88b1b86a5efe2cd361b196ff18fea6d788ccb788238a3d9f877b157fd429453ec0865d4c49f4134f17b449651c97bdb19d5a28717
-Description: Mở bất kỳ ứng dụng nào trong CarPlay!
+Filename: ./debs/com.leftyfl1p.carbridge13_2.1.1_iphoneos-arm64e.deb
+Size: 520844
+MD5sum: a7ec207dc3cb1034e9600c9a7395e5fb
+SHA1: 964bef3912830f2cc40914565cf2a2ad83133b49
+SHA256: 04c4c5f67cf5cae620e8ec2ec1720cdf7284711c9b1bf0174de6e63f33b05d1c
+SHA512: 7c74b4935e3472255127b881a64cd92a17c6abe1cdddbeb1c3c0b05d56bbe37c071062adf5924343371e6c3fb6b88473b644f0d61ecdbf14ca1abda98a8a2f2e
+Description: Open any app in CarPlay!
 Name: CarBridge (Roothide)
 Author: leftyfl1p <carbridge@havoc.app>
 Icon: https://jtisvn.github.io/sectionIcons/CarBridge.png
