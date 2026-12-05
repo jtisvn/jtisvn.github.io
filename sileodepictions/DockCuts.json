@@ -85,13 +85,13 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "Ngày tải lên",
+"text": "Ngày cập nhật",
 "textColor": "#777",
 "margins": "{16,0,8,0}"
 },
 {
 "class": "DepictionLabelView",
-"text": "15/2/2026",
+"text": "17/11/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -109,7 +109,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.2",
+"text": "2,1.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -163,7 +163,7 @@
 "views":[
 {
 "class":"DepictionMarkdownView",
-"markdown":"### Phiên bản 1.0.2\n\n- Hỗ trợ Rootless & Roothide Jailbreak.\n- Sửa lỗi và cải thiện hiệu năng."
+"markdown":"### Phiên bản 2.1.1\n\n- Thêm hỗ trợ cho iOS 26.\n- Cải thiện khả năng tương thích tốt hơn với các kích thước màn hình khác nhau.\n- Sửa lỗi trang cài đặt bị crash sau khi chấp nhận điều khoản sử dụng (EULA)."
 },
 {
 "class":"DepictionLabelView",

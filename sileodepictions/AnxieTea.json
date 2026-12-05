@@ -157,7 +157,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "20/11/2026",
+"text": "05/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -175,7 +175,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.6",
+"text": "1.2.0",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -371,7 +371,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "October 20, 2026",
+"text": "December 05, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -389,7 +389,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.6",
+"text": "1.2.0",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -454,7 +454,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 1.0.5\n- **Máy chủ điều hành:** Bản đồ thế giới hiển thị đơn vị vận hành máy chủ của từng quốc gia và xếp hạng lưu lượng. Chạm vào một quốc gia để xem chi tiết.\n- **Chi tiết máy chủ:** Trang thông tin chi tiết về chủ sở hữu, nhãn, lưu lượng, ứng dụng, địa chỉ và quy tắc.\n- **Chặn theo công ty:** Cho phép chặn mọi mạng lưới của một công ty cho tất cả ứng dụng hoặc từng ứng dụng riêng lẻ.\n- **Thống kê chi tiết:** Xem lại hoạt động trong ngày hoặc tuần (lý do bị chặn, trình theo dõi vượt rào, lưu lượng chưa mã hóa, hoạt động ban đêm).\n- **Cải tiến giao diện:** Tên công ty rõ ràng (Meta, Amazon...), bản đồ toàn màn hình phóng to bằng cách nhấn đúp, hiển thị các quốc gia nhỏ và lãnh thổ trên bản đồ.",
+"markdown": "### Phiên bản 1.2.0\n- Mới - Programs: các công cụ và daemon của jailbreak (như curl hoặc dịch vụ nền của tweak) tuân theo Chế độ (Mode) như ứng dụng với Ask, Deny, rules và New Server Alerts, mỗi mục có trang riêng dưới mục Apps[cite: 8].\n- Mới: thêm tùy chọn Programs Follow the Mode trên trang Mode để cho phép kết nối tự do[cite: 8].\n- Cải tiến: Programs luôn kết nối được mạng nội bộ (SSH, thiết bị cục bộ) và lượt tải của trình quản lý gói không bị chặn hay kẹt cập nhật[cite: 8].\n- Cải tiến Focus: bài đăng có quảng cáo video vẫn ẩn sau khi đóng thay vì bật lại khi hết quảng cáo[cite: 8].",
 "useSpacing": true
 },
 {
@@ -476,7 +476,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Version 1.0.5\n- **Who runs the servers:** World Map shows company servers and ranks traffic. Tap a country for breakdown.\n- **Server details:** One page per server with owner, labels, traffic, apps, address, and rules.\n- **Block a company:** Block every network a company runs, for all apps or for individual apps.\n- **Statistics:** Review activity for the day or week (block reasons, trackers that slipped through, unencrypted traffic, overnight activity).\n- **Interface improvements:** Clear company names (Meta, Amazon...), full-screen map with double-tap zoom, and small countries and territories shown on the map.",
+"markdown": "### Version 1.2.0\n- New - Programs: the jailbreak's tools and daemons, such as curl or a tweak's background service, follow the Mode like apps: Ask, Deny, rules and New Server Alerts, each with its own page under Apps[cite: 8].\n- New: Programs Follow the Mode, on the Mode page, to let them connect freely instead[cite: 8].\n- Improved: Programs always reach your own network (SSH, local devices) and package manager downloads go through, so nothing locks you out or stalls updates[cite: 8].\n- Improved Focus: posts with a video ad stay hidden once closed, instead of opening again when the ad ends[cite: 8].",
 "useSpacing": true
 },
 {

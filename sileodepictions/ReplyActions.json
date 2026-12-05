@@ -1,0 +1,479 @@
+{
+"minVersion": "0.3",
+"headerImage": "https://media.havoc.app/6a9bf30841cbeab3dd6e7009",
+"tintColor": "#34C759",
+"tabs": [
+{
+"tabname": "Giới thiệu",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### ReplyActions\n\n**Nhắn tin và trả lời nhanh theo phong cách BiteSMS dành cho iOS hiện đại.** Hỗ trợ giao diện hiệu ứng Liquid Glass ngay cả trên các thiết bị đời cũ, hoạt động mượt mà với cả ứng dụng nhắn tin bên thứ ba.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://media.havoc.app/6a9bf34641cbeab3dd6e7229",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://media.havoc.app/6a9bf35041cbeab3dd6e7231",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://media.havoc.app/6a9bf35b41cbeab3dd6e723c",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://media.havoc.app/6a9bf36c41cbeab3dd6e7300",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://media.havoc.app/6a9bf37441cbeab3dd6e7340",
+"accessibilityText": "Screenshot 5"
+},
+{
+"url": "https://media.havoc.app/6a9bf37b41cbeab3dd6e7356",
+"accessibilityText": "Screenshot 6"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Tính năng nổi bật:**\n\n- **Cửa sổ trả lời nhanh & Soạn tin tức thì:** Hiển thị cửa sổ xem trước khi có tin nhắn đến, hỗ trợ gửi/nhận ảnh trực tiếp và soạn nhanh iMessage/SMS từ mọi nơi.\n- **Tác vụ nhanh tiện lợi:** Hẹn giờ gửi tin nhắn, đánh dấu đã đọc, chuyển đổi nhanh giữa iMessage và SMS, gọi nhanh FaceTime Video/Âm thanh và hiển thị ảnh đại diện.\n- **Hỗ trợ ứng dụng bên thứ ba:** Các tính năng cốt lõi (trả lời, nhận tin, hẹn giờ) tương thích tốt với Messenger, Instagram, Telegram, WhatsApp, Viber và X (Twitter).\n- **Tùy biến giao diện & Liquid Glass:** Mang hiệu ứng Liquid Glass lên cả các phiên bản iOS cũ cùng khả năng tùy chỉnh toàn diện giao diện.\n- **Tương thích & Đa ngôn ngữ:** Hỗ trợ chính thức RootHide cùng 11 ngôn ngữ tích hợp sẵn bao gồm Tiếng Việt.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Thông tin chi tiết",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Tác giả",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "sergy",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Thể loại",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Ngày cập nhật",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "29/11/2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Phiên bản",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "3.0.3",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Kích thước",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "662 KB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tương thích iOS",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "14.0 - 26.0.1",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### ReplyActions\n\n**A BiteSMS-like quick reply and messaging tweak for modern iOS.** Features Liquid Glass support even on older devices and works across both native and third-party messaging apps.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://media.havoc.app/6a9bf34641cbeab3dd6e7229",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://media.havoc.app/6a9bf35041cbeab3dd6e7231",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://media.havoc.app/6a9bf35b41cbeab3dd6e723c",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://media.havoc.app/6a9bf36c41cbeab3dd6e7300",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://media.havoc.app/6a9bf37441cbeab3dd6e7340",
+"accessibilityText": "Screenshot 5"
+},
+{
+"url": "https://media.havoc.app/6a9bf37b41cbeab3dd6e7356",
+"accessibilityText": "Screenshot 6"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Key Features:**\n\n- **Pop-up Reply & Quick Compose:** Modal preview when receiving messages, send/receive images directly inside the pop-up, and Quick Compose for iMessage and SMS.\n- **Handy Quick Actions:** Schedule messages, mark as read, switch between iMessage and SMS, start quick FaceTime Video/Audio calls, and view profile pictures.\n- **Third-Party App Support:** Core features (replies, receiving, scheduling) also work with Messenger, Twitter DMs, Instagram DMs, Telegram, WhatsApp, and Viber.\n- **Full UI Customization & Liquid Glass:** Brings Liquid Glass styling even to older iOS versions with complete UI customization.\n- **Compatibility & Localization:** Official RootHide support along with 11 built-in languages including Vietnamese and English.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "sergy",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Updated",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "November 29, 2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "3.0.3",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Size",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "662 KB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 14.0 - 26.0.1",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Nhật ký thay đổi",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 3.0.3\n- Sửa lỗi rất hiếm gặp khiến vùng nhập văn bản trên cửa sổ bật lên bị mất tiêu điểm ngẫu nhiên, làm bàn phím không hiển thị đúng cách\n- Tái cấu trúc mã nguồn giao diện người dùng (UI).",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 3.0.3\n- Fixed a very rare bug that caused the pop-up text area to lose focus randomly, preventing the keyboard from showing properly\n- Refactored the UI code.",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Nhóm Facebook",
+"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+],
+"class": "DepictionStackView"
+}
+],
+"class": "DepictionTabView"
+}

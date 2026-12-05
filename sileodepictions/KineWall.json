@@ -109,7 +109,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "30/11/2026",
+"text": "05/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -127,7 +127,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.1.0",
+"text": "1.1.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -275,7 +275,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "November 30, 2026",
+"text": "December 05, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -293,7 +293,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.1.0",
+"text": "1.1.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -358,7 +358,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 1.1.0\n- Sửa lỗi xung đột âm thanh video và nhạc (tự động tắt tiếng video khi đang phát nhạc từ ứng dụng khác).\n- Sửa lỗi video không hoạt động trên một số thiết bị iOS 17–18.",
+"markdown": "### Phiên bản 1.1.1\n- Thêm tùy chọn tạm tắt video khi thiết bị đang ở Chế độ Nguồn điện Thấp.\n- Thêm tùy chọn phát âm thanh video ngay cả khi thiết bị đang ở Chế độ Im lặng.\n- Thêm hiển thị hiệu ứng video chuyển cảnh sang giao diện nhập mật khẩu trên Màn hình khóa.\n- Sửa lỗi độ trễ và tối ưu hóa video khi khóa máy trong thời gian dài rồi mở lại.",
 "useSpacing": true
 },
 {
@@ -380,7 +380,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Version 1.1.0\n- Fixed video and music audio conflicts (automatically mutes video audio when playing music from other apps).\n- Fixed videos not working on some iOS 17–18 devices.",
+"markdown": "### Version 1.1.1\n- Added an option to temporarily pause videos while in Low Power Mode.\n- Added an option to play video audio even when the device is in Silent Mode.\n- Added smooth video transition display when switching to the Lock Screen passcode interface.\n- Fixed playback delay and optimized video performance after waking the device from an extended sleep.",
 "useSpacing": true
 },
 {
