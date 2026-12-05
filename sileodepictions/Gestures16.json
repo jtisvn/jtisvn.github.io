@@ -30,58 +30,76 @@
 },
 {
 "class": "DepictionAutoStackView",
-"horizontalSpacing": 12,
+"horizontalSpacing": 8,
 "views": [
 {
 "class": "DepictionVideoView",
-"preferredWidth": 165,
+"preferredWidth": 105,
 "URL": "https://siphonostb.github.io/siphonostbrepo/depictions/gestures16/video1.mp4",
-"width": 165,
-"height": 293,
-"cornerRadius": 12,
+"width": 105,
+"height": 187,
+"cornerRadius": 8,
 "autoplay": true,
 "loop": true,
 "showPlaybackControls": false
 },
 {
 "class": "DepictionVideoView",
-"preferredWidth": 165,
+"preferredWidth": 105,
 "URL": "https://siphonostb.github.io/siphonostbrepo/depictions/gestures16/video2.mp4",
-"width": 165,
-"height": 293,
-"cornerRadius": 12,
+"width": 105,
+"height": 187,
+"cornerRadius": 8,
 "autoplay": true,
 "loop": true,
 "showPlaybackControls": false
-}
-]
 },
 {
-"class": "DepictionScreenshotsView",
-"screenshots": [
-{
-"url": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/1.png",
+"class": "DepictionImageView",
+"preferredWidth": 105,
+"URL": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/1.png",
+"width": 105,
+"height": 227,
+"cornerRadius": 8,
 "accessibilityText": "Screenshot 1"
 },
 {
-"url": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/2.png",
+"class": "DepictionImageView",
+"preferredWidth": 105,
+"URL": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/2.png",
+"width": 105,
+"height": 227,
+"cornerRadius": 8,
 "accessibilityText": "Screenshot 2"
 },
 {
-"url": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/3.png",
+"class": "DepictionImageView",
+"preferredWidth": 105,
+"URL": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/3.png",
+"width": 105,
+"height": 227,
+"cornerRadius": 8,
 "accessibilityText": "Screenshot 3"
 },
 {
-"url": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/4.png",
+"class": "DepictionImageView",
+"preferredWidth": 105,
+"URL": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/4.png",
+"width": 105,
+"height": 227,
+"cornerRadius": 8,
 "accessibilityText": "Screenshot 4"
 },
 {
-"url": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/5.png",
+"class": "DepictionImageView",
+"preferredWidth": 105,
+"URL": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/5.png",
+"width": 105,
+"height": 227,
+"cornerRadius": 8,
 "accessibilityText": "Screenshot 5"
 }
-],
-"itemCornerRadius": 12,
-"itemSize": "{185,400}"
+]
 },
 {
 "markdown": "- **Tính năng nổi bật:**\n\n- **Điều hướng cử chỉ gốc:** Vuốt lên để về Màn hình chính, vuốt và giữ để mở Trình chuyển đổi ứng dụng, vuốt dọc cạnh dưới để chuyển đổi nhanh giữa các ứng dụng.\n- **Thanh trạng thái phong cách Face ID:** Bố cục giao diện iPhone X hiện đại với đồng hồ bên trái và lối tắt mở Trung tâm điều khiển từ góc trên bên phải.\n- **Phím tắt Màn hình khóa:** Tích hợp sẵn nút bật Đèn pin và Máy ảnh ngay trên Màn hình khóa.\n- **Tương thích thiết bị:** Hỗ trợ hoàn hảo cho iPhone 8, iPhone 8 Plus, iPhone SE (2020) và iPhone SE (2022) chạy iOS 16.0 - 16.7.16.",
@@ -232,58 +250,76 @@
 },
 {
 "class": "DepictionAutoStackView",
-"horizontalSpacing": 12,
+"horizontalSpacing": 8,
 "views": [
 {
 "class": "DepictionVideoView",
-"preferredWidth": 165,
+"preferredWidth": 105,
 "URL": "https://siphonostb.github.io/siphonostbrepo/depictions/gestures16/video1.mp4",
-"width": 165,
-"height": 293,
-"cornerRadius": 12,
+"width": 105,
+"height": 187,
+"cornerRadius": 8,
 "autoplay": true,
 "loop": true,
 "showPlaybackControls": false
 },
 {
 "class": "DepictionVideoView",
-"preferredWidth": 165,
+"preferredWidth": 105,
 "URL": "https://siphonostb.github.io/siphonostbrepo/depictions/gestures16/video2.mp4",
-"width": 165,
-"height": 293,
-"cornerRadius": 12,
+"width": 105,
+"height": 187,
+"cornerRadius": 8,
 "autoplay": true,
 "loop": true,
 "showPlaybackControls": false
-}
-]
 },
 {
-"class": "DepictionScreenshotsView",
-"screenshots": [
-{
-"url": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/1.png",
+"class": "DepictionImageView",
+"preferredWidth": 105,
+"URL": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/1.png",
+"width": 105,
+"height": 227,
+"cornerRadius": 8,
 "accessibilityText": "Screenshot 1"
 },
 {
-"url": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/2.png",
+"class": "DepictionImageView",
+"preferredWidth": 105,
+"URL": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/2.png",
+"width": 105,
+"height": 227,
+"cornerRadius": 8,
 "accessibilityText": "Screenshot 2"
 },
 {
-"url": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/3.png",
+"class": "DepictionImageView",
+"preferredWidth": 105,
+"URL": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/3.png",
+"width": 105,
+"height": 227,
+"cornerRadius": 8,
 "accessibilityText": "Screenshot 3"
 },
 {
-"url": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/4.png",
+"class": "DepictionImageView",
+"preferredWidth": 105,
+"URL": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/4.png",
+"width": 105,
+"height": 227,
+"cornerRadius": 8,
 "accessibilityText": "Screenshot 4"
 },
 {
-"url": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/5.png",
+"class": "DepictionImageView",
+"preferredWidth": 105,
+"URL": "https://jtisvn.github.io/infodeb/Gestures16/Screenshots/5.png",
+"width": 105,
+"height": 227,
+"cornerRadius": 8,
 "accessibilityText": "Screenshot 5"
 }
-],
-"itemCornerRadius": 12,
-"itemSize": "{185,400}"
+]
 },
 {
 "markdown": "- **Key Features:**\n\n- **Native Gesture Navigation:** Swipe up to go Home, swipe and hold to open the App Switcher, and swipe along the bottom edge to quickly switch between apps.\n- **Face ID-style Status Bar:** A modern iPhone X interface layout with the clock on the left and a shortcut to open Control Center from the top-right corner.\n- **Lock Screen Shortcuts:** Built-in Flashlight and Camera buttons right on the Lock Screen.\n- **Device Compatibility:** Fully supports iPhone 8, iPhone 8 Plus, iPhone SE (2020) and iPhone SE (2022) running iOS 16.0 - 16.7.16.",
