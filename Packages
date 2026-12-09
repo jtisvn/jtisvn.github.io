@@ -23554,6 +23554,53 @@ Depiction: https://k37ios.pages.dev/info/depictions/ClockTimeFont.html
 SileoDepiction: https://k37ios.pages.dev/info/sileodepictions/LockButtonCall.json
 Icon: https://k37ios.pages.dev/assets/LockButtonCall.png
 
+Package: com.kitsudo.nexusboard
+Architecture: iphoneos-arm64
+Version: 7.1-2
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 12956
+Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
+Filename: ./debs/com.kitsudo.nexusboard_7.1-2_iphoneos-arm64.deb
+Size: 4685580
+MD5sum: 4cd13afc2e2864db9566cdacbd437ced
+SHA1: 9d981c054831e250c47b0377b28f3886a4fda977
+SHA256: 8a641b528d60f27ff206d87c619c5386234aaaab7e12f5695eb503483311e374
+SHA512: 95b26f8f063a27b3a7332b3b15b5779c826bd92563f96a382512de52df142c97c8d1b8c5b59368e13c2d90dd98492324b1ee33f9078e8eed906a65059cd3a128
+Homepage: https://jtisvn.github.io/
+Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
+ Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
+Name: NexusBoard (Rootless)
+Author: Kitsudo
+SileoDepiction: https://jtisvn.github.io/sileodepictions/NexusBoard.json
+Depiction: https://jtisvn.github.io/depictions/NexusBoard.html
+Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
+
+Package: com.kitsudo.nexusboard
+Architecture: iphoneos-arm64e
+Version: 7.1-2
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 12956
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
+Filename: ./debs/com.kitsudo.nexusboard_7.1-2_iphoneos-arm64e.deb
+Size: 4664108
+MD5sum: cae49e2d702b7dc19eea17f021a5c1e5
+SHA1: b38b0972dcd44c211165681cc451b1e0b97592f3
+SHA256: f310e53da4cc241a3fd432b291b68e86c593cb2b49fb8390e48ea75bc8dee33a
+SHA512: ab25715e695dc08f3372f665930e1e21a34561a80e55dd1cbf973eb3a57fa89d9ef5a3631a955a39d7c605b6acc3caaf86351772d7e4df27bdef534008643ad0
+Homepage: https://jtisvn.github.io/
+Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
+ Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
+Name: NexusBoard (Roothide)
+Author: Kitsudo
+SileoDepiction: https://jtisvn.github.io/sileodepictions/NexusBoard.json
+Depiction: https://jtisvn.github.io/depictions/NexusBoard.html
+Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
+
 Package: com.kitsudo.picturemodulevh
 Architecture: iphoneos-arm64
 Version: 1.0.0
