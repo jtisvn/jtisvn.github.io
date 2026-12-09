@@ -195,6 +195,66 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/FacebookPlus.json
 Depiction: http://jtisvn.github.io/depiction/FacebookPlus.html
 Icon: https://jtisvn.github.io/sectionIcons/FacebookPlus.png
 
+Package: com.shajon.fbplus
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Section: Tweaks
+Maintainer: S. SHAJON
+Installed-Size: 1720
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/Facebook-Plus-v1.1.2-rootfull.deb
+Size: 723900
+MD5sum: 843e04aff12630b650251b3709fbc52d
+SHA1: 2340a0c799182a997867e66af03310928a6181e8
+SHA256: d55f0119cea760ea7e7a6d4d11578767b68d73ebb4cf98cc5f359b0adbef1282
+SHA512: d1dfbaf5001ee78c13ea7bf421fe8fbfc2e96f00a9895a77339e643535230ca4fd0200f84d519b3d1b83d5fea759e7161b268b08ab23830ab88746b8b1e64fc0
+Description: Browse stories privately, confirm before liking, and quieten the feed.
+Tag: role::hacker
+Name: Facebook Plus
+Author: S. SHAJON
+
+Package: com.shajon.fbplus
+Architecture: iphoneos-arm64e
+Version: 1.1.2
+Section: Tweaks
+Maintainer: S. SHAJON
+Installed-Size: 1720
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/Facebook-Plus-v1.1.2-roothide.deb
+Size: 724032
+MD5sum: f8086b2e47412c758ce94b9a6c1a8065
+SHA1: b98c2d1813346a6ced9471b2ba6c607b92e931f0
+SHA256: 06d6812febb09ddd8e697ddb504a325d22acf521b9e5ae289889f5e2a4ec2a3a
+SHA512: 1612720a55dbdbcd4edf09e82046b9ea04ec549627fdafe0c9d6333295fbf4e734332f807b64a5ea65001e7eee92505eb15378bc974c1069130c2a1a3323b435
+Description: Browse stories privately, confirm before liking, and quieten the feed.
+Tag: role::hacker
+Name: Facebook Plus (Roothide)
+Author: S. SHAJON
+SileoDepiction: https://jtisvn.github.io/sileodepictions/FacebookPlus.json
+Depiction: http://jtisvn.github.io/depiction/FacebookPlus.html
+Icon: https://jtisvn.github.io/sectionIcons/FacebookPlus.png
+
+Package: com.shajon.fbplus
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Section: Tweaks
+Maintainer: S. SHAJON
+Installed-Size: 1720
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/Facebook-Plus-v1.1.2-rootless.deb
+Size: 724284
+MD5sum: f33eb1ba8f1db7dc70b7e7d5bc3d28fa
+SHA1: d524756b44481e8ce886292c6ff0c073a3396547
+SHA256: 4127af6eb868796273b41e6429bdce60b7e59d5b580360ff62ccdb77ff2fe911
+SHA512: 791047386eee12a489afc5f26693144c51dbbc3e44ed8757a036e9843bad26bb26fadc20cfc306d04ae62f70834ffb868a8396b9eeea51c29c8ed890704ae3ce
+Description: Browse stories privately, confirm before liking, and quieten the feed.
+Tag: role::hacker
+Name: Facebook Plus (Rootless)
+Author: S. SHAJON
+SileoDepiction: https://jtisvn.github.io/sileodepictions/FacebookPlus.json
+Depiction: http://jtisvn.github.io/depiction/FacebookPlus.html
+Icon: https://jtisvn.github.io/sectionIcons/FacebookPlus.png
+
 Package: com.foxfort.foxforttools
 Architecture: iphoneos-arm64e
 Version: 1.4.13
@@ -20817,6 +20877,45 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/DynamicSeth.json
 Depiction: http://jtisvn.github.io/depiction/DynamicSeth.html
 Icon: https://jtisvn.github.io/sectionIcons/DynamicSeth.png
 
+Package: com.jtisvn.dynamicseth
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Section: Tweaks
+Maintainer: Whoops
+Depends: firmware (>= 15.0), firmware (<< 28.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.jtisvn.dynamicseth_1.0.3_iphoneos-arm64.deb
+Size: 478972
+MD5sum: f40b06c58660556a6285d08fa292b91f
+SHA1: e8529517cb09ef243295c1b8ba53a24603308f97
+SHA256: e147dd93854c32012cf291e631e813903ded64ca7020ecdf50efd01284fb1d38
+SHA512: 58c227c2e3d093849c3f81c1b4a0a535cb8f73717cf3e48f69a5f04223606c6c128931b53ccb86dd87a430fec5f6ce5bf22cadf9157f35863cf37881befa3960
+Description: Awesome Dynamic Notch! Cracked by julioverne.
+Name: DynamicSeth (Rootless)
+Author: Whoops!
+SileoDepiction: https://jtisvn.github.io/sileodepictions/DynamicSeth.json
+Depiction: http://jtisvn.github.io/depiction/DynamicSeth.html
+Icon: https://jtisvn.github.io/sectionIcons/DynamicSeth.png
+
+Package: com.jtisvn.dynamicseth
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: Tweaks
+Maintainer: Whoops
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 28.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.jtisvn.dynamicseth_1.0.3_iphoneos-arm64e.deb
+Size: 476500
+MD5sum: 71b78b5fda5c01fdde7d657adc27848d
+SHA1: 0488bb97b0967e6798a3c082b9533460c39d4ada
+SHA256: c6ef855a1eb1a949a192f0f31063ae87b44ed5b1ffe9a6d914b5dda4c080b083
+SHA512: b0c64d0d1cf9d75df63931ee65130800a6f10573aa9f54f639885678562be602ffa6df4b4a0c547d4615b80522185e49a6fb6bd73c36ec1fe3e48f988e6aade4
+Description: Awesome Dynamic Notch! Cracked by julioverne.
+Name: DynamicSeth (Roothide)
+Author: Whoops!
+SileoDepiction: https://jtisvn.github.io/sileodepictions/DynamicSeth.json
+Depiction: http://jtisvn.github.io/depiction/DynamicSeth.html
+Icon: https://jtisvn.github.io/sectionIcons/DynamicSeth.png
+
 Package: com.jtisvn.ersatz
 Architecture: iphoneos-arm64
 Version: 1.0.1
@@ -23454,100 +23553,6 @@ Author: Kitsudo
 Depiction: https://k37ios.pages.dev/info/depictions/ClockTimeFont.html
 SileoDepiction: https://k37ios.pages.dev/info/sileodepictions/LockButtonCall.json
 Icon: https://k37ios.pages.dev/assets/LockButtonCall.png
-
-Package: com.kitsudo.nexusboard
-Architecture: iphoneos-arm64
-Version: 7.1-1
-Section: Tweaks
-Maintainer: Kitsudo
-Installed-Size: 11904
-Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
-Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
-Filename: ./debs/com.kitsudo.nexusboard_7.1-1_iphoneos-arm64.deb
-Size: 4440148
-MD5sum: 0bc92181d2afe72edd02a445ecc26957
-SHA1: 1c93c50d0a8bc4857de3d5508f602cfba2b0e037
-SHA256: 8560721be35af9835a0b2d9cf43258d9279cfd71f2781e24acb90381fb961dc1
-SHA512: 317001b1fdd0c1a006d2d0dc6f0cc9ad93fbfd26d3a8da4eb6df2a224a7dabf7287e054fa73a9d2c4dac73d74c1be3285fa42b905e5dce6bd920adb841f2f743
-Homepage: https://jtisvn.github.io/
-Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
- Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
-Name: NexusBoard (Rootless)
-Author: Kitsudo
-SileoDepiction: https://jtisvn.github.io/sileodepictions/NexusBoard.json
-Depiction: http://jtisvn.github.io/depiction/NexusBoard.html
-Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
-
-Package: com.kitsudo.nexusboard
-Architecture: iphoneos-arm64e
-Version: 7.1-1
-Section: Tweaks
-Maintainer: Kitsudo
-Installed-Size: 11904
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
-Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
-Filename: ./debs/com.kitsudo.nexusboard_7.1-1_iphoneos-arm64e.deb
-Size: 4420800
-MD5sum: 69b026cfb0cc9d3825b6d262e47e64e7
-SHA1: da416fbfc90a386404734d4c3ef02540727d792d
-SHA256: 74db207fcbd1ab62ef5245578efd0bf2a9e0a5d486cb8d5136dfc7a9c98726b4
-SHA512: fc5efda8a83e75b183ef6007531d705a5e797ce8fd8baf67eb8a88294727608c1d5448c04ad646438db5d3805145ed75caa6d1b1b707c0b5f80ae2a75c09a992
-Homepage: https://jtisvn.github.io/
-Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
- Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
-Name: NexusBoard (Roothide)
-Author: Kitsudo
-SileoDepiction: https://jtisvn.github.io/sileodepictions/NexusBoard.json
-Depiction: http://jtisvn.github.io/depiction/NexusBoard.html
-Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
-
-Package: com.kitsudo.nexusboard
-Architecture: iphoneos-arm64
-Version: 7.1
-Section: Tweaks
-Maintainer: Kitsudo
-Installed-Size: 11240
-Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
-Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
-Filename: ./debs/com.kitsudo.nexusboard_7.1_iphoneos-arm64.deb
-Size: 4328876
-MD5sum: e4b8bd1ad7946ef09dc06635706b7073
-SHA1: ff3e325c6caf424c2800dc02c1b1e10aa48c7d9f
-SHA256: 3c51563500b5b1ee08c218e384feba98f532bac07e52f4f05e9248f6c60303ce
-SHA512: 4827d340a4722500ec91ba1eaf141340ede8fd66246650b77a5e4066c892cc1fdf2eb02f06520b417289e0ca958cd8e3b9d762945a864b95c8c0686e5e99e085
-Homepage: https://jtisvn.github.io/
-Description: Customize SpringBoard with many useful features for iOS.
-    * Tùy chỉnh SpringBoard với nhiều tính năng hữu ích cho iOS.
-Name: NexusBoard (Rootless)
-Author: Kitsudo
-SileoDepiction: https://jtisvn.github.io/sileodepictions/NexusBoard.json
-Depiction: http://jtisvn.github.io/depiction/NexusBoard.html
-Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
-
-Package: com.kitsudo.nexusboard
-Architecture: iphoneos-arm64e
-Version: 7.1
-Section: Tweaks
-Maintainer: Kitsudo
-Installed-Size: 11240
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
-Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
-Filename: ./debs/com.kitsudo.nexusboard_7.1_iphoneos-arm64e.deb
-Size: 4312260
-MD5sum: 2dba8ecc53f2661cca441f73e8226b1c
-SHA1: 0047fe2dbf70bd33b3b49d5a065c2eb408fb37ad
-SHA256: 39c3744e3019c25ae133e59336f1e9496a45a4a14f42b5b3724535ecf72d45b2
-SHA512: e1cf60ac646b8fb4ce1b3de973eebe7623b0526f3583bad57557dd4c8e73aae9be61c944a6e9d34827dba3be97842042cd75a8c9689b0a92090a89316633c101
-Homepage: https://jtisvn.github.io/
-Description: Customize SpringBoard with many useful features for iOS.
-    * Tùy chỉnh SpringBoard với nhiều tính năng hữu ích cho iOS.
-Name: NexusBoard (Roothide)
-Author: Kitsudo
-SileoDepiction: https://jtisvn.github.io/sileodepictions/NexusBoard.json
-Depiction: http://jtisvn.github.io/depiction/NexusBoard.html
-Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
 
 Package: com.kitsudo.picturemodulevh
 Architecture: iphoneos-arm64
@@ -27263,6 +27268,47 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/R3v4mp.json
 Depiction: http://jtisvn.github.io/depiction/R3v4mp.html
 Icon: https://jtisvn.github.io/sectionIcons/R3v4mp.png
 
+Package: com.saoqiang.switchart
+Architecture: iphoneos-arm64
+Version: 0.1.3-13
+Section: Saoqiang-Tweaks
+Maintainer: Saoqiang
+Installed-Size: 1432
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.saoqiang.switchart_0.1.3-13_iphoneos-arm64.deb
+Size: 247256
+MD5sum: 57df779a06e4976d6186dc5ae07126e5
+SHA1: d85b93a3f1cf5371cc6005e04fb03b7ab69743c8
+SHA256: d534f62a63c5a9359130b03781753a1ea65d04d8aaf7e98908a0cacf5cb27d60
+SHA512: ec32f391f25a616e972cacdb8a00a352ecb8d3fe97e9f91a16974ea7172efa7dc95cf55e545cb05a9d1a326857a3e711117c05bd677431e98563ddebb4bb2629
+Description: 全局 UISwitch 双层动态素材
+Name: SwitchArt (Rootless)
+Author: Saoqiang
+SileoDepiction: https://jtisvn.github.io/sileodepictions/SwitchArt.json
+Depiction: http://jtisvn.github.io/depiction/SwitchArt.html
+Icon: https://jtisvn.github.io/sectionIcons/SwitchArt.png
+
+Package: com.saoqiang.switchart
+Architecture: iphoneos-arm64e
+Version: 0.1.3-13
+Section: Saoqiang-Tweaks
+Maintainer: Saoqiang
+Installed-Size: 1432
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.saoqiang.switchart_0.1.3-13_iphoneos-arm64e.deb
+Size: 247948
+MD5sum: 4def1e83d186696ad35794f47c045ec8
+SHA1: 597ee4d44f9dd27cbd09cb2ba61fc1210218d64f
+SHA256: 4cdd120ec7aef566a9838fb465a1fe3cdd7da8943ab361dde8b1ca471378e557
+SHA512: 33f0607430bacb2bb4364b2612f78f32074c68dc2fa61c757fdf3593cd7959969ef233507624063d74211ca849bdf7eca9a3f85ec5390b0de5828e37bbf04c44
+Description: 全局 UISwitch 双层动态素材
+Name: SwitchArt (Roothide)
+Author: Saoqiang
+SileoDepiction: https://jtisvn.github.io/sileodepictions/SwitchArt.json
+Depiction: http://jtisvn.github.io/depiction/SwitchArt.html
+Icon: https://jtisvn.github.io/sectionIcons/SwitchArt.png
+
 Package: com.sekoandlionel.26safari
 Architecture: iphoneos-arm
 Version: 3.5.0
@@ -29920,6 +29966,40 @@ Author: 7md
 SileoDepiction: https://jtisvn.github.io/sileodepictions/iQFace.json
 Depiction: https://jtisvn.github.io/depictions/iQFace.html
 Icon: https://jtisvn.github.io/sectionIcons/iQFace.png
+
+Package: im.mjh.doleo
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 1008
+Filename: ./debs/im.mjh.doleo_1.0.4_iphoneos-arm64.deb
+Size: 241860
+MD5sum: 0d886cb870e271779b2560dc665b0610
+SHA1: 33beaa2e2e12eeae731f2bf648e6788376d7000a
+SHA256: 79cc6239801f5f4edc1086874325fb6e6ceffbe922dd8810574a54b18d48ed33
+SHA512: ab998413224ec1fcb86f70c18c246538584fef277ee5f5ee3f060c6c5efbe97f119063ebb92e3ba00040aa0bcec6f6b2b8eefe6f84523ba0427ad2fd92cf07d4
+Description: Tải xuống và lưu trữ các gói DEB cục bộ trong Sileo.
+Name: Doleo (Rootless)
+Author: Junhong
+Icon: https://apt.mjh.im/assets/im.mjh.doleo.roothide/icon.png
+
+Package: im.mjh.doleo
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 1008
+Filename: ./debs/im.mjh.doleo_1.0.4_iphoneos-arm64e.deb
+Size: 242008
+MD5sum: 7f2d56913dfe2e243385688974adbe49
+SHA1: 1fd9133e72706aa23f74f5ab59d2e699e5573647
+SHA256: 803c9321c66faec88096ab8482d3be378987723ccca0a5f9fe3421517fe9b4d3
+SHA512: 6cde75324b7f5e9e8f82cf69e2224d3f65cd57f0b03fd4837602f9f80b6f9b84df2bb1fc0709ffcd45e6377e90c65a5675249d991ae11dcd1b3b77282391e10a
+Description: Tải xuống và lưu trữ các gói DEB cục bộ trong Sileo.
+Name: Doleo (Roothide)
+Author: Junhong
+Icon: https://apt.mjh.im/assets/im.mjh.doleo.roothide/icon.png
 
 Package: iya.banana.audioservice
 Architecture: iphoneos-arm64
