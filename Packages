@@ -1921,6 +1921,49 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/iOS27Animations.json
 Depiction: http://jtisvn.github.io/depiction/iOS27Animations.html
 Icon: https://jtisvn.github.io/sectionIcons/iOS27Animations.png
 
+Package: com.bazik1337.parallelanims
+Architecture: iphoneos-arm64
+Version: 1.3.1
+Section: Tweaks
+Maintainer: bazik1337 <https://t.me/bazik1337>
+Installed-Size: 440
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.bazik1337.parallelanims_1.3.1_iphoneos-arm64.deb
+Size: 39160
+MD5sum: cf992f573c1569d929f7ff8f65a753f4
+SHA1: 7ffdfbcd06e1f6d697eba6940df13952c9af2355
+SHA256: 22aa96f4d62298832dc54c7143069e2ba7ff44f3203a26e1a4a0aa7a92544122
+SHA512: 12cdd4756a9c384cb7c01883666c1e9fbadbf1414d96d360fa7702fcf6cb4e2f87ef1d55f00b2503566ffb0896e740790b4eef95062cd00423d60ce07f6bac48
+Homepage: https://t.me/ba31k_tweaks
+Description: https://t.me/ba31k_tweaks
+Name: Parallel Animations
+Author: bazik1337 <https://t.me/bazik1337>
+SileoDepiction: https://jtisvn.github.io/sileodepictions/ParallelAnims.json
+Depiction: http://jtisvn.github.io/depiction/ParallelAnims.html
+Icon: https://jtisvn.github.io/sectionIcons/ParallelAnims.png
+
+Package: com.bazik1337.parallelanims
+Architecture: iphoneos-arm64e
+Version: 1.3.1
+Section: Tweaks
+Maintainer: bazik1337 <https://t.me/bazik1337>
+Installed-Size: 440
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.bazik1337.parallelanims_1.3.1_iphoneos-arm64e.deb
+Size: 39120
+MD5sum: 5dfbf28b84089a078e05c69443499a54
+SHA1: afe5970f2efa162c78cdb34143926fb09cd14acf
+SHA256: aa13efaa074517db9750dbb0793568b679f973636c9598c2303126e25b08b77b
+SHA512: eca8500b13dc0b708cfc785a52045163148bbf9af843738a9fe44e38c50ec9fa8030f4de492c4be2048e3a57bbe5b15d838a9e3bc134972425a6133bb323f524
+Homepage: https://t.me/ba31k_tweaks
+Description: https://t.me/ba31k_tweaks
+Name: Parallel Animations (Roothide)
+Author: bazik1337 <https://t.me/bazik1337>
+SileoDepiction: https://jtisvn.github.io/sileodepictions/ParallelAnims.json
+Depiction: http://jtisvn.github.io/depiction/ParallelAnims.html
+Icon: https://jtisvn.github.io/sectionIcons/ParallelAnims.png
+
 Package: com.be-huge.floating-view
 Architecture: iphoneos-arm64
 Version: 1.6.0-6
@@ -13429,26 +13472,6 @@ Author: Alexandra Aurora Göttlicher
 SileoDepiction: https://jtisvn.github.io/sileodepictions/Kayoko.json
 Icon: https://jtisvn.github.io/sectionIcons/Kayoko.png
 
-Package: com.jtis.kbappdock
-Architecture: iphoneos-arm64
-Version: 1.5
-Section: Tweaks
-Maintainer: JTISVN Repo
-Installed-Size: 1364
-Depends: mobilesubstrate
-Filename: ./debs/com.jtis.kbappdock_1.5_iphoneos-arm64.deb
-Size: 806972
-MD5sum: 528d6c1553155bb893a1fd77b8f0049f
-SHA1: 56ac2fbc3e5905abbe3ff67ccece06403535d62a
-SHA256: cbea377b321911605e863323793cb0626d059830ac7212e971b002f061922e40
-SHA512: 1e9e9ebaaecc1ddc9ac03168ddc718b993b69ea730baada136db8a54221a8ff21cecae9b92cde1033e3e2a162e88978c6c9fed119e89f464f246d10c1fa35fab
-Description: Thêm modun sắp xếp các ứng dụng trên dock bàn phím ⌨️.
-Name: KBApp (Rootless)
-Author: Dcsyhi
-SileoDepiction: https://jtisvn.github.io/sileodepictions/KBApp.json
-Depiction: https://jtisvn.github.io/depictions/KBApp.html
-Icon: https://jtisvn.github.io/sectionIcons/KBApp.png
-
 Package: com.jtis.killapps
 Architecture: iphoneos-arm
 Version: 1.7.8
@@ -22918,12 +22941,12 @@ Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: local.anubis.recovered, com.bvn.anuisance, xyz.cypwn.anuisance
 Filename: ./debs/com.kitsudo.anubisvip_2.0_iphoneos-arm64.deb
 Size: 22508
-MD5sum: d7d89d2024aa96f3cf0170b58dc007ee
-SHA1: bbf9ab6af78f75ad44f46913144ead770a53bb58
-SHA256: e5be9b5674b94e51f3263bf57e6d4b6d233fae9eb2ca66775b0614acf1f35518
-SHA512: d8c01f2fcb7a0e214ed91f1da721b14992727662c8168d5f5123203f46878319f3f57c23367dba2ced5e6cb3b557bbdc43f23087091e0e0ed559645aaa4d4a8c
+MD5sum: 8d9073bfbeb0dbba343707b53e8a5bf6
+SHA1: 9583f03c0cfa5726208abf67604a6d350c7d1bd6
+SHA256: 388b90090d06f2f898c6baf946fa7a7b7fe9b7e977a89fcd77b63cddc561d274
+SHA512: 77bdf98fe4de4d73583b54b429cdcab350050643b8e580cccea9b0c84ed253855605f9bfdb7622d6b44fae0fb022eb06de74acf67a7fe034613551c038d217a2
 Description: Unlocks supported Anubis tweaks.
-Name: Anubi sVIP (Rootless)
+Name: Anubis VIP (Rootless)
 Author: Kitsudo
 SileoDepiction: https://jtisvn.github.io/sileodepictions/AnubisVIP.json
 Depiction: https://jtisvn.github.io/depictions/AnubisVIP.html
@@ -22939,13 +22962,13 @@ Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: local.anubis.recovered, com.bvn.anuisance, xyz.cypwn.anuisance
 Filename: ./debs/com.kitsudo.anubisvip_2.0_iphoneos-arm64e.deb
-Size: 21196
-MD5sum: 267e9672fd59090308678de132211375
-SHA1: b7f55df4e25c7822b941e42b319d33d23c810f4b
-SHA256: e54fb8337e60e229abfffb83dda9b10df27b41abe849b3b2d316c1c438eb213c
-SHA512: 38a017e06433a91aac074b6d07fb62f4661a071fcfb5747871f28c7aee19c4afb9fba7d4736e5d849072b558f43aefe03a2403f4ab193001ed68fbf1a8fe9d01
+Size: 21216
+MD5sum: 8352ff14a69449c7f6467fa15fec34b5
+SHA1: 5b28ed8600ce09c299db6062461f18721c4bd939
+SHA256: 25c770b2c9e2e346080ce17b179633773dbd03ddcc89be0873295ba76b886618
+SHA512: dca090695a910bbb1565b9e69b0d15944704671fcff75c3cf72ff532efb7b1f758cb6319ff187bf2975369ef91eec89f3f45bf5fc4ecf8b08c8cd5833273554f
 Description: Unlocks supported Anubis tweaks.
-Name: Anubi sVIP (Roothide)
+Name: Anubis VIP (Roothide)
 Author: Kitsudo
 SileoDepiction: https://jtisvn.github.io/sileodepictions/AnubisVIP.json
 Depiction: https://jtisvn.github.io/depictions/AnubisVIP.html
@@ -29672,6 +29695,47 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/Liquidass26.json
 Depiction: https://jtisvn.github.io/depictions/Liquidass26.html
 Icon: https://jtisvn.github.io/sectionIcons/Liquidass26.png
 
+Package: eg.anubistweaks.keepeye
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: AnubisTweaks
+Installed-Size: 1744
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.kitsudo.anubisvip
+Filename: ./debs/eg.anubistweaks.keepeye_1.1.1_iphoneos-arm64.deb
+Size: 373440
+MD5sum: 009d7f4c3d151e11b37a17b6888197ad
+SHA1: 1ec6937e15132df83a942f2d74d4cfe3fcdb092c
+SHA256: 0faaf057b4c0ddfcf6c0d37ca4ade93d6d6e428e49060764912acf8e451e22a5
+SHA512: 43650089f888327b58c0d1bdf9a62915c1202fc9da93d42d83a29cff563c5caccd9facf759493b635af9d3d814613ca3f26ee58751ca413de1c9a208314b40af
+Description: system monitor HUDs with Auto Layout and auto-distribute support
+Name: KeepEye (Rootless)
+Author: AnubisTweaks
+SileoDepiction: https://jtisvn.github.io/sileodepictions/KeepEye.json
+Depiction: http://jtisvn.github.io/depiction/KeepEye.html
+Icon: https://jtisvn.github.io/sectionIcons/KeepEye.png
+
+Package: eg.anubistweaks.keepeye
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: AnubisTweaks
+Installed-Size: 1744
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.kitsudo.anubisvip
+Filename: ./debs/eg.anubistweaks.keepeye_1.1.1_iphoneos-arm64e.deb
+Size: 373540
+MD5sum: 661e2ff2bfcd04f517beb8204596f9f1
+SHA1: d6ac4769d5fe76b8beb1ff1429e4fe278279be95
+SHA256: e44bbb21bbcc879f8b10a0bdf937e5e5cc8c62138e6564782684bba0e6fe207f
+SHA512: 85e9d32d01ae0f33b7546fe731199c6b4304a2dc7595f2f78bb78297b774aee11b7be7bbae1e3bfa8503c89a80514c9b31dc6a505a427a6c61d75f4e5f591427
+Description: system monitor HUDs with Auto Layout and auto-distribute support
+Name: KeepEye (Roothide)
+Author: AnubisTweaks
+SileoDepiction: https://jtisvn.github.io/sileodepictions/KeepEye.json
+Depiction: http://jtisvn.github.io/depiction/KeepEye.html
+Icon: https://jtisvn.github.io/sectionIcons/KeepEye.png
+
 Package: eg.anubistweaks.translux
 Architecture: iphoneos-arm64
 Version: 1.1.0
@@ -30755,6 +30819,47 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/CarCast.json
 Depiction: https://jtisvn.github.io/depictions/CarCast.html
 Icon: https://jtisvn.github.io/sectionIcons/CarCast.png
 Author: Dcsyhi <dcsyhi1998@gmail.com>
+
+Package: jp.dcsyhi.kbappdock
+Architecture: iphoneos-arm64
+Version: 1.8.5
+Section: Tweaks
+Maintainer: Dcsyhi
+Installed-Size: 2088
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/jp.dcsyhi.kbappdock_1.8.5_iphoneos-arm64.deb
+Size: 1023748
+MD5sum: a20b07ddba36f856236845da74373914
+SHA1: 7c2315fcdb2cfb7523d674f90686c62d9b6c6d19
+SHA256: d26fe07481d48836a9fea9a3352a6c8d6981563cbd1864f308dfd642a41b5a95
+SHA512: 52f536ab991a18bd421bcfb0ab15c064f79e0c0e1667e31ebe9e784198ef46eee59798e20ed7651e655f3cc83db258bfcbf97989d62a061c8d174b7dbeb0d02d
+Description: You can arrange apps on the dock of keyboard ⌨️.
+Name: KBApp (Rootless)
+Author: Dcsyhi
+Icon: https://dcsyhi1998.github.io/icons/kbappdock/icon-large.png
+Depiction: https://dcsyhi1998.github.io/depiction/KBApp.html
+SileoDepiction: https://jtisvn.github.io/sileodepictions/KBApp.json
+
+Package: jp.dcsyhi.kbappdock
+Architecture: iphoneos-arm64e
+Version: 1.8.5
+Section: Tweaks
+Maintainer: Dcsyhi
+Installed-Size: 2088
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/jp.dcsyhi.kbappdock_1.8.5_iphoneos-arm64e.deb
+Size: 1024108
+MD5sum: 37721620f470723df523c86bfcefe3a9
+SHA1: 877ac62ee56c8814c6d98a2b093b05bea674d31a
+SHA256: 0f7ab53bce0762d183dbee7f51a16edb4b56cad1ed6594b0dcc6193b1179b6d3
+SHA512: 38120f0a45aa44562a26aa421820588e265bd29a91e319b66dcdfb9dec589a5c634e35ac464cf772f8607dc9474b3726f5bfc41288afb492b22946226d9bdb3a
+Description: You can arrange apps on the dock of keyboard ⌨️.
+Name: KBApp (Roothide)
+Author: Dcsyhi
+Icon: https://dcsyhi1998.github.io/icons/kbappdock/icon-large.png
+Depiction: https://dcsyhi1998.github.io/depiction/KBApp.html
+SileoDepiction: https://jtisvn.github.io/sileodepictions/KBApp.json
 
 Package: jp.uzra.aerial
 Architecture: iphoneos-arm64

@@ -1,0 +1,513 @@
+{
+"minVersion": "0.3",
+"headerImage": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/header.jpg",
+"tintColor": "#0A84FF",
+"tabs": [
+{
+"tabname": "Giới thiệu",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### ParallelAnims\n\n**Giữ nguyên hiệu ứng ứng dụng đang đóng bay mượt về biểu tượng ngay cả khi bạn chạm mở ứng dụng khác tức thì.** Cho phép mở nhiều ứng dụng liên tiếp mà không làm ngắt quãng chuyển động thu nhỏ của ứng dụng trước đó.\n\n> **Lưu ý:** Ba video minh họa bên dưới được làm chậm 2.5x để thể hiện rõ ba mức làm mờ nền: Bình thường (Normal), Nhẹ (Light) và Tắt làm mờ (Off). Đã kiểm thử trên iOS 15.0.2 và 16.2 (Rootless).",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionVideoView",
+"URL": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-normal.mp4",
+"poster": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-normal.jpg",
+"width": 200,
+"height": 433,
+"cornerRadius": 24,
+"alignment": 1,
+"autoplay": true,
+"loop": true,
+"showPlaybackControls": false
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 12
+},
+{
+"class": "DepictionVideoView",
+"URL": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-light.mp4",
+"poster": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-light.jpg",
+"width": 200,
+"height": 433,
+"cornerRadius": 24,
+"alignment": 1,
+"autoplay": true,
+"loop": true,
+"showPlaybackControls": false
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 12
+},
+{
+"class": "DepictionVideoView",
+"URL": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-off.mp4",
+"poster": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-off.jpg",
+"width": 200,
+"height": 433,
+"cornerRadius": 24,
+"alignment": 1,
+"autoplay": true,
+"loop": true,
+"showPlaybackControls": false
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "- **Tính năng nổi bật:**\n\n- **Hiệu ứng đóng/mở song song:** Ứng dụng đang đóng tiếp tục bay gọn về vị trí biểu tượng trên Màn hình chính ngay cả khi bạn nhấn mở ứng dụng khác ngay lập tức.\n- **3 chế độ làm mờ nền:** Tùy chọn mức độ làm mờ nền gồm Bình thường (Normal), Nhẹ (Light) hoặc Tắt hoàn toàn (Off) để nhìn rõ ứng dụng đang đóng bên cạnh ứng dụng mới mở.\n- **Huy hiệu thông báo đồng bộ:** Huy hiệu số (badge) di chuyển mượt cùng ứng dụng khi thu nhỏ và giữ nguyên giao diện tối hoặc nhuộm màu của iOS 18.\n- **Tương thích Rootless:** Hoạt động nhẹ nhàng, phản hồi tức thì trên iOS 15.0 trở lên.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Thông tin chi tiết",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Tác giả",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "bazik1337",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Thể loại",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Ngày cập nhật",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "10/12/2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Phiên bản",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.3.1",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Đã kiểm thử",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0.2, 16.2",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tương thích iOS",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0+ (Rootless)",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### ParallelAnims\n\n**A closing app keeps flying smoothly into its icon even when you open another one right away.** Allows rapid app switching without cutting off the closing animation of the previous app.\n\n> **Note:** The three preview videos below are slowed down 2.5x to showcase Normal, Light, and Off background blur modes. Tested on iOS 15.0.2 and 16.2 (Rootless).",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionVideoView",
+"URL": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-normal.mp4",
+"poster": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-normal.jpg",
+"width": 200,
+"height": 433,
+"cornerRadius": 24,
+"alignment": 1,
+"autoplay": true,
+"loop": true,
+"showPlaybackControls": false
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 12
+},
+{
+"class": "DepictionVideoView",
+"URL": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-light.mp4",
+"poster": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-light.jpg",
+"width": 200,
+"height": 433,
+"cornerRadius": 24,
+"alignment": 1,
+"autoplay": true,
+"loop": true,
+"showPlaybackControls": false
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 12
+},
+{
+"class": "DepictionVideoView",
+"URL": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-off.mp4",
+"poster": "https://repo.ba31k.com/depictions/com.bazik1337.parallelanims/blur-off.jpg",
+"width": 200,
+"height": 433,
+"cornerRadius": 24,
+"alignment": 1,
+"autoplay": true,
+"loop": true,
+"showPlaybackControls": false
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "- **Key Features:**\n\n- **Parallel Closing Animations:** A closing app continues flying cleanly back into its Home Screen icon even when another app is launched immediately.\n- **Three Background Blur Modes:** Choose between Normal, Light, or Off background blur so the closing app remains visible beside the newly opening app.\n- **Synced Icon Badges:** Notification badges travel smoothly with the closing app and preserve iOS 18 dark and tinted icon badge styles in flight.\n- **Rootless Compatibility:** Lightweight with reduced tap delay on iOS 15.0 and newer.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "bazik1337",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Updated",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "December 10, 2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.3.1",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tested",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0.2, 16.2",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 15.0+ (Rootless)",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Nhật ký thay đổi",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"markdown": "### Phiên bản 1.3.1\n- Áp dụng chế độ tắt làm mờ và làm mờ nhẹ ngay cả khi vuốt về Màn hình chính.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"markdown": "### Version 1.3.1\n- Blur off and light modes now also apply while you swipe home.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Nhóm Facebook",
+"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+],
+"class": "DepictionStackView"
+}
+],
+"class": "DepictionTabView"
+}
