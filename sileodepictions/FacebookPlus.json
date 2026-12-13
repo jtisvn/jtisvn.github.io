@@ -109,7 +109,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "08/12/2026",
+"text": "11/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -127,7 +127,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.1.2",
+"text": "1.1.3",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -275,7 +275,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "November 08, 2026",
+"text": "December 11, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -293,7 +293,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.1.2",
+"text": "1.1.3",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -358,7 +358,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản v1.1.2\n- Mới - Thanh tab Liquid Glass: dùng vật liệu hệ thống trên iOS 26+ (bật cờ vẽ vùng chọn của Facebook thay vì vẽ lại) và giữ nguyên trên iOS thấp hơn.\n- Mới - Tìm kiếm trong cài đặt: ô tìm kiếm nổi cuối trang gốc trượt cùng bàn phím như iOS 26, tìm theo tiêu đề/mô tả mọi chuyên mục và áp dụng trực tiếp.\n- Mới - Mở kho lưu trữ từ mọi trang, ẩn thẻ toàn trang chèn giữa Reels, ẩn thanh gợi ý dưới mô tả Reel và ẩn/vô hiệu hóa nút Theo dõi cạnh tên tác giả Reel.\n- Sửa lỗi (#32): nhạc từ app khác không bị dừng khi cuộn bảng tin nhờ dùng phiên ambient khi phù hợp.\n- Sửa lỗi (#17): khung Stories chạy giữa bảng tin vẫn hiện và thẻ quảng bá Threads quay lại do đổi cách dựng/mã nhận diện.\n- Sửa lỗi: nút tải và chế độ rạp chiếu phim của Reels không còn nổi đè lên trang cá nhân tác giả; bổ sung đủ chuỗi dịch cho 4 hàng và chuỗi tìm kiếm.\n- Sửa lỗi: ghi nhật ký hoạt động tức thời vào file khi app đang chạy; sửa biểu mẫu báo lỗi (tách thiết bị/iOS, thêm cách cài, chuyển mô tả xuống cuối, sửa link tài liệu).\n- Cải tiến: chuyển việc cần làm sang Issues, kiểm tra file YAML trước khi build và thêm trình kiểm tra giao diện trên máy cho bản debug.",
+"markdown": "### Phiên bản 1.1.3\n- Mới: Hiển thị đầy đủ nội dung thông báo trên bản cài sideload thay vì thông báo chung chung\n- Mới: Sắp xếp thông báo mới nhất lên đầu, hiển thị toàn bộ danh sách (bỏ nút Xem thông báo trước đó) và thêm trang chẩn đoán lỗi thông báo\n- Mới: Hỗ trợ Hình trong hình (PiP) cho Reels, giữ video phát khi mở Trung tâm điều khiển, chế độ Reels toàn màn hình và quản lý âm thanh không làm ngắt nhạc nền từ app khác\n- Mới: Mặc định mở Tất cả bình luận, giao diện chọn icon dạng lưới, làm mới thẻ menu tweak và ẩn khảo sát trên trình phát Reels mới\n- Sửa lỗi: Khôi phục 8 bộ lọc bảng tin bị vô hiệu hóa (Threads, gợi ý kết bạn, trang/nhóm gợi ý, khảo sát, Stories giữa bảng tin...)\n- Sửa lỗi: Khắc phục lỗi Dark Mode gốc của Facebook không lưu trạng thái, lỗi crash khi dùng PiP Reels, lỗi trang thông báo bị trống/chậm khi mở app và lỗi thanh bình luận che tên tác giả Reel (#33)\n- Cải tiến: Tăng tốc độ mở app, hoàn thiện dịch thuật 354 chuỗi ngôn ngữ và bật mặc định dải sáng chuẩn cho video HDR.",
 "useSpacing": true
 },
 {
@@ -380,7 +380,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Version v1.1.2\n- New - Liquid Glass tab bar: uses system material on iOS 26+ (setting Facebook's selection pill flag instead of redrawing) and leaves older iOS untouched.\n- New - Search the settings: floating search field at the bottom of the root page with keyboard tracking like iOS 26, matching titles and descriptions across all categories.\n- New - Open the repository from any page, remove full-page cards wedged between Reels, hide the search suggestion bar under Reel descriptions, and hide/disable the Follow button beside a Reel author's name.\n- Fixes (#32): music from other apps no longer stops when scrolling the feed by using the ambient audio session when appropriate.\n- Fixes (#17): mid-feed Stories units and returning Threads promo cards now match properly across languages and render paths.\n- Fixes: Reels download and cinema buttons no longer float over the author's profile; added missing translations for four rows and search strings.\n- Fixes: activity log entries now flush to the file immediately while running; fixed bug report fields, installation options, description order, and documentation link.\n- Improvements: moved planned work to issues, validated tracked YAML files before builds, and added an on-device layout inspector for debug builds.",
+"markdown": "### Version 1.1.3\n- New: Notifications arrive with full text on sideloaded builds instead of generic placeholder banners\n- New: Sort notifications newest-first, unfold the full list (removing the \"See previous notifications\" button), and add a notifications diagnostics page\n- New: Picture-in-Picture for Reels, keep Reels playing when pulling down Control Center, Full Screen Reels mode, and smart audio focus so scrolling doesn't pause music from other apps\n- New: Open comments on All comments by default, grid layout for app icons, redesigned tweak menu card, and hide survey cards in the new Reels viewer\n- Fixes: Restored 8 broken feed filters (Threads, People You May Know, suggested pages/groups, surveys, in-feed Stories, etc.)\n- Fixes: Fixed Facebook's Dark Mode toggle not sticking, Reels PiP crashes, empty/slow notification loads on launch, and Reel author names hidden behind the comment bar (#33)\n- Improvements: Faster app launch, full localization for all 354 strings, and Standard range enabled by default for HDR reels.",
 "useSpacing": true
 },
 {

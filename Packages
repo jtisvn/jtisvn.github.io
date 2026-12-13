@@ -197,17 +197,17 @@ Icon: https://jtisvn.github.io/sectionIcons/FacebookPlus.png
 
 Package: com.shajon.fbplus
 Architecture: iphoneos-arm64
-Version: 1.1.2
+Version: 1.1.3
 Section: Tweaks
 Maintainer: S. SHAJON
-Installed-Size: 1720
+Installed-Size: 2096
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.1.2-rootfull.deb
-Size: 723900
-MD5sum: 843e04aff12630b650251b3709fbc52d
-SHA1: 2340a0c799182a997867e66af03310928a6181e8
-SHA256: d55f0119cea760ea7e7a6d4d11578767b68d73ebb4cf98cc5f359b0adbef1282
-SHA512: d1dfbaf5001ee78c13ea7bf421fe8fbfc2e96f00a9895a77339e643535230ca4fd0200f84d519b3d1b83d5fea759e7161b268b08ab23830ab88746b8b1e64fc0
+Filename: ./debs/Facebook-Plus-v1.1.3-rootfull-Debug.deb
+Size: 830034
+MD5sum: 1c776a7a043f127857026e4f8bc4bc88
+SHA1: e6db3ab1b159568b334ca44c17a645f1c26848ee
+SHA256: ed022d7895c98718ceab190fa3738b175d31fd9443fd8dc790b7b35e2d8df68c
+SHA512: 61923f88577860c141cb5205d1a24cfa60b56489627c231e27b1cad767f583eb4efd02c69c82ed14ee547689c6369a3826eac1a6902ab1775bae94867959c4a1
 Description: Browse stories privately, confirm before liking, and quieten the feed.
 Tag: role::hacker
 Name: Facebook Plus
@@ -215,17 +215,17 @@ Author: S. SHAJON
 
 Package: com.shajon.fbplus
 Architecture: iphoneos-arm64e
-Version: 1.1.2
+Version: 1.1.3
 Section: Tweaks
 Maintainer: S. SHAJON
-Installed-Size: 1720
+Installed-Size: 2096
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.1.2-roothide.deb
-Size: 724032
-MD5sum: f8086b2e47412c758ce94b9a6c1a8065
-SHA1: b98c2d1813346a6ced9471b2ba6c607b92e931f0
-SHA256: 06d6812febb09ddd8e697ddb504a325d22acf521b9e5ae289889f5e2a4ec2a3a
-SHA512: 1612720a55dbdbcd4edf09e82046b9ea04ec549627fdafe0c9d6333295fbf4e734332f807b64a5ea65001e7eee92505eb15378bc974c1069130c2a1a3323b435
+Filename: ./debs/Facebook-Plus-v1.1.3-roothide-Debug.deb
+Size: 829864
+MD5sum: 3d445ad29278b45dfc0b5f3ce544e642
+SHA1: a3c3ea0e291772346ec799b5a3355ccbefb19ef3
+SHA256: 2b5ef25ea96743bedcf922259b43458b27c31f6fb3478ebee251e7b1ba32be11
+SHA512: e068714ee327a9b0ee446dcf90540ea77933b36c0203e73e3d8ae3166ab14f19804fad915f0a2faa2ffa716ca2027e65b7a7989473d2dc51ed79d63f05c25431
 Description: Browse stories privately, confirm before liking, and quieten the feed.
 Tag: role::hacker
 Name: Facebook Plus (Roothide)
@@ -236,17 +236,17 @@ Icon: https://jtisvn.github.io/sectionIcons/FacebookPlus.png
 
 Package: com.shajon.fbplus
 Architecture: iphoneos-arm64
-Version: 1.1.2
+Version: 1.1.3
 Section: Tweaks
 Maintainer: S. SHAJON
-Installed-Size: 1720
+Installed-Size: 2096
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.1.2-rootless.deb
-Size: 724284
-MD5sum: f33eb1ba8f1db7dc70b7e7d5bc3d28fa
-SHA1: d524756b44481e8ce886292c6ff0c073a3396547
-SHA256: 4127af6eb868796273b41e6429bdce60b7e59d5b580360ff62ccdb77ff2fe911
-SHA512: 791047386eee12a489afc5f26693144c51dbbc3e44ed8757a036e9843bad26bb26fadc20cfc306d04ae62f70834ffb868a8396b9eeea51c29c8ed890704ae3ce
+Filename: ./debs/Facebook-Plus-v1.1.3-rootless-Debug.deb
+Size: 831172
+MD5sum: 1625fc02d1e970599f407bededde2b18
+SHA1: 37af3deeb4d0b9e1377be2bfcb0b431e13787f3a
+SHA256: 828396c0904779797b8ed6eb9ca4e9531e85735423725bb6898f275774d33a10
+SHA512: 05d5ae438f5276997ff8bd333ebfed3bfbb27320613bbb6f04fb640d39f49c085aab61bd18fe484758884b7567017bd6947b69b45995671060e33be5154418fe
 Description: Browse stories privately, confirm before liking, and quieten the feed.
 Tag: role::hacker
 Name: Facebook Plus (Rootless)
@@ -21639,6 +21639,47 @@ Depiction: http://jtisvn.github.io/depiction/LunartimeBar.html
 SileoDepiction: https://jtisvn.github.io/sileodepictions/LunartimeBar.json
 Icon: https://jtisvn.github.io/sectionIcons/LunartimeBar.png
 
+Package: com.jtisvn.myrtle
+Architecture: iphoneos-arm64
+Version: 1.5.2
+Section: Tweaks
+Maintainer: mafu
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.myrtle
+Filename: ./debs/com.jtisvn.myrtle_1.5.2_iphoneos-arm64.deb
+Size: 6317920
+MD5sum: be08ff6dc522740684fc62de0a20a997
+SHA1: bd454112bc17e222b74f510d0c8e797df8834ac1
+SHA256: 78c8ead2a20221b72ab0c7c1707ce1c1548a0a876301a25ad2d51807b79bc57e
+SHA512: 04d4edb3bdab23b72ea7e13b0448aa27a449a5347f535ebbab7f6d9cbd03f3e5f6403d068f2098f17c10282e5b64c7d6d8170e28a1e538f4224dd76e0c719ea2
+Description: Kiểm soát tối ưu thiết bị của bạn thông qua đa nhiệm.
+Name: Myrtle (Rootless)
+Author: mafu
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Myrtle.json
+Depiction: http://jtisvn.github.io/depiction/Myrtle.html
+Icon: https://jtisvn.github.io/sectionIcons/Myrtle.png
+
+Package: com.jtisvn.myrtle
+Architecture: iphoneos-arm64e
+Version: 1.5.2
+Section: Tweaks
+Maintainer: mafu
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.myrtle
+Filename: ./debs/com.jtisvn.myrtle_1.5.2_iphoneos-arm64e.deb
+Size: 6315864
+MD5sum: 6ddcaace4a93162705cfc60fd833de63
+SHA1: 1b5a0297f91a0f0e7477a57d3666cd0691b9208b
+SHA256: e42f4e38a029965eb294809a7b677249049780a4f5ce9ff47d8ee5520aa4f300
+SHA512: 125288c9159aff50c86998fd83a09262bc516ee1a3cb707d1e5a6c249a1ffde5885d5a917600e7b61f5371373f3d5a983d0b843ac1174ab0801800a079708260
+Description: Kiểm soát tối ưu thiết bị của bạn thông qua đa nhiệm.
+Name: Myrtle (Roothide)
+Author: mafu
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Myrtle.json
+Depiction: http://jtisvn.github.io/depiction/Myrtle.html
+Icon: https://jtisvn.github.io/sectionIcons/Myrtle.png
+
 Package: com.jtisvn.neofredbird
 Architecture: iphoneos-arm64
 Version: 7.2.0-1+debug
@@ -23615,6 +23656,53 @@ MD5sum: cae49e2d702b7dc19eea17f021a5c1e5
 SHA1: b38b0972dcd44c211165681cc451b1e0b97592f3
 SHA256: f310e53da4cc241a3fd432b291b68e86c593cb2b49fb8390e48ea75bc8dee33a
 SHA512: ab25715e695dc08f3372f665930e1e21a34561a80e55dd1cbf973eb3a57fa89d9ef5a3631a955a39d7c605b6acc3caaf86351772d7e4df27bdef534008643ad0
+Homepage: https://jtisvn.github.io/
+Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
+ Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
+Name: NexusBoard (Roothide)
+Author: Kitsudo
+SileoDepiction: https://jtisvn.github.io/sileodepictions/NexusBoard.json
+Depiction: https://jtisvn.github.io/depictions/NexusBoard.html
+Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
+
+Package: com.kitsudo.nexusboard
+Architecture: iphoneos-arm64
+Version: 7.1-3
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 13172
+Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
+Filename: ./debs/com.kitsudo.nexusboard_7.1-3_iphoneos-arm64.deb
+Size: 4743544
+MD5sum: c41a87376af81b59edfb10a721495bff
+SHA1: 4944e536dfed47a3bbd6f38e9dc8587f608a5055
+SHA256: 21bd1fcc3bbb7de8063c81be512fcae3b66fb0fd49516266ac94d523a6943817
+SHA512: 73133f116557ae4e110c4661295caea219d8b7fd48932d8a03e112c5ef04b637979ba8b8b2d9aff3b1dde96af5e06cd5957bb62257daa8c6f4a5f62ddbddaac3
+Homepage: https://jtisvn.github.io/
+Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
+ Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
+Name: NexusBoard (Rootless)
+Author: Kitsudo
+SileoDepiction: https://jtisvn.github.io/sileodepictions/NexusBoard.json
+Depiction: https://jtisvn.github.io/depictions/NexusBoard.html
+Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
+
+Package: com.kitsudo.nexusboard
+Architecture: iphoneos-arm64e
+Version: 7.1-3
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 13172
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
+Filename: ./debs/com.kitsudo.nexusboard_7.1-3_iphoneos-arm64e.deb
+Size: 4738380
+MD5sum: 264089dcdb897eb57b781ec46a07e166
+SHA1: e316b89dd831fe8570cc4ad5aa4d1584df2d385e
+SHA256: db083a1890660adfaaf55cb82966c7988159e9c93ab0d69d53e64fddf998bfe8
+SHA512: 43fca25c26f2df78825a69d84dbae6eafb081ff55d0df14a37f800fa95bbf73ec979df6ad24012f0f5c72cba4a82fce3c825ead0d73fa12c0b13c70e40d71285
 Homepage: https://jtisvn.github.io/
 Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
  Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.

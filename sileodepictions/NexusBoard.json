@@ -149,7 +149,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "09/12/2026",
+"text": "11/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -167,7 +167,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.1-2",
+"text": "7.1-3",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -355,7 +355,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "December 09, 2026",
+"text": "December 11, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -373,7 +373,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.1-2",
+"text": "7.1-3",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -436,6 +436,11 @@
 "class": "DepictionStackView",
 "tabname": "Tiếng Việt",
 "views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 7.1-3\n- Thêm 11 nút để tùy chỉnh thanh công cụ Safari, gồm Tải xuống, Chuyển Riêng tư / Thường, Tìm kiếm web, Dán và tìm kiếm, Chuyển trang Máy tính / Di động, Nhóm tab kế tiếp và trước, Tiện ích mở rộng, hai tùy chọn xóa lịch sử và Công cụ nhanh. Vẫn chọn tối đa 7 nút.\n- Kiểm soát tab tự mở với ba chế độ Hỏi, Chặn và Cho phép. Quản lý tên miền được phép, tên miền bị chặn và URL bị chặn. Safari hiện thông báo khi tab bị chặn nếu bạn bật tùy chọn này.\n- Thêm phản hồi rung nhẹ khi nhấn phím trên bàn phím hệ thống.\n- Thêm tùy chọn âm thanh bàn phím với 3 mẫu có sẵn trong Cài đặt. Có thể thêm âm thanh từ Tệp, hỗ trợ CAF, WAV, AIFF và M4A dài tối đa 1 giây.\n- Sửa các lỗi tương thích có thể gây treo sau khi cài NexusBoard và respring trên một số thiết bị iOS 15.\n- Sửa lỗi mục VPN nháy đè lên hàng Wi-Fi khi mở Cài đặt có bật Sắp xếp cài đặt trên iOS 17",
+"useSpacing": true
+},
 {
 "class": "DepictionMarkdownView",
 "markdown": "### Phiên bản 7.1-2\n- Thêm tùy chỉnh độ dài Home Bar theo 5 mức, chuyển màu động, viền sao chổi, 13 bảng màu, 5 hướng chuyển và tùy chỉnh tốc độ hiệu ứng.\n- Thêm màu nhấn và danh sách đen theo ứng dụng. Cải thiện màu nút, thanh trượt, popup, Wi-Fi/Bluetooth và pin đang sạc.\n- Thêm mô-đun Chuông/Im lặng trong Trung tâm điều khiển. Khôi phục đúng vị trí mô-đun và sửa lỗi mất Tập trung khi dùng ControlCenter18.\n- Thêm tùy chọn lưu video Safari vào Tệp hoặc Ảnh. Cải thiện nhận diện nguồn, tải HLS, ghép hình tiếng và tiếp tục tải khi quay lại Safari.\n- Thêm tùy chỉnh thanh công cụ Safari. Cho phép chọn, ẩn và sắp xếp tối đa 7 nút.\n- Thêm Tab kiểu iPad trong Safari trên iPhone, với hàng tab dưới thanh địa chỉ, có biểu tượng trang và nút đóng.\n- Thêm kiểu rung cuộc gọi và sửa màu tên trong tab Gần đây. Màu cuộc gọi đến, đi và nhỡ được ưu tiên khi bật chung màu nhấn.\n- Thêm bảng chào mừng, nhật ký phiên bản và Nhật ký lỗi với sao chép, chia sẻ, xóa từng nhóm.",
@@ -967,6 +972,11 @@
 "class": "DepictionStackView",
 "tabname": "English",
 "views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 7.1-3\n- Added 11 buttons to customize the Safari toolbar, including Downloads, Private / Normal toggle, Web Search, Paste and Search, Desktop / Mobile site toggle, Next and Previous tab groups, Extensions, two history-clearing options, and Quick Tools. Still up to 7 buttons selectable.\n- Control auto-opening tabs with Ask, Block, and Allow modes. Manage allowed domains, blocked domains, and blocked URLs. Safari shows a notification when a tab is blocked if enabled.\n- Added subtle haptic feedback when pressing keys on the system keyboard.\n- Added keyboard sound options with 3 built-in presets in Settings. Supports importing audio from Files in CAF, WAV, AIFF, and M4A formats up to 1 second long.\n- Fixed compatibility issues that could cause hangs after installing NexusBoard and respringing on some iOS 15 devices.\n- Fixed the VPN row flickering over the Wi-Fi row when opening Settings with Settings organization enabled on iOS 17",
+"useSpacing": true
+},
 {
 "class": "DepictionMarkdownView",
 "markdown": "### Version 7.1-2\n- Added 5-level Home Bar length customization, dynamic color transitions, comet border, 13 color palettes, 5 transition directions, and animation speed controls.\n- Added accent colors and per-app blacklist. Improved button, slider, popup, Wi-Fi/Bluetooth, and charging battery colors.\n- Added Ringer/Silent module in Control Center. Restored accurate module positions and fixed Focus mode disappearing when using ControlCenter18.\n- Added option to save Safari videos to Files or Photos. Improved source detection, HLS downloading, audio-video muxing, and download resuming when returning to Safari.\n- Added Safari toolbar customization. Choose, hide, and reorder up to seven buttons.\n- Added iPad-style Safari tabs on iPhone, with a tab strip below the address bar, favicons, and close buttons.\n- Added call vibration patterns and fixed contact name colors in the Recents tab. Incoming, outgoing, and missed call colors now take priority when global accent color is enabled.\n- Added welcome sheet, version changelog, and Crash Logs with group copy, share, and delete actions.",
