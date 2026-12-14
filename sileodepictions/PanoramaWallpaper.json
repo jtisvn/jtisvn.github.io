@@ -1,0 +1,495 @@
+{
+"minVersion": "0.3",
+"headerImage": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/header.jpg",
+"tintColor": "#0A84FF",
+"tabs": [
+{
+"tabname": "Giới thiệu",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### Panorama Wallpaper\n\n**Đặt ảnh toàn cảnh (Panorama) 360° làm hình nền xoay theo chuyển động của bạn giống như trên các bản beta iOS 7.** Hỗ trợ 4 ảnh toàn cảnh 360° tích hợp sẵn hoặc chọn bất kỳ ảnh panorama nào từ thư viện Ảnh.\n\n> **Lưu ý:** Chọn hình nền trong **Cài đặt > Panorama Wallpaper** (trên iOS 15 cũng có thể chọn trong **Cài đặt > Hình nền**). Hình nền được phủ lên hình nền hiện có, nên trên iOS 16 đồng hồ, tiện ích và màn hình khóa của bạn vẫn giữ nguyên cách tùy chỉnh quen thuộc.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/screenshots/ios16-lock.jpg",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/screenshots/set.jpg",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/screenshots/library.jpg",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/screenshots/pane.jpg",
+"accessibilityText": "Screenshot 4"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 8
+},
+{
+"class": "DepictionImageView",
+"URL": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/sample.jpg",
+"width": 360,
+"height": 80,
+"cornerRadius": 12,
+"alignment": 1
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 8
+},
+{
+"markdown": "- **Tính năng nổi bật:**\n\n- **Kho ảnh toàn cảnh 360° tích hợp:** Gồm 4 khung cảnh 360° sẵn có (công viên mùa thu, dãy Alps, bình minh trên biển, Dải Ngân Hà từ Poly Haven CC0) hoặc chọn ảnh panorama tùy ý từ thư viện Ảnh.\n- **Áp dụng linh hoạt:** Đặt cho Màn hình khóa, Màn hình chính hoặc cả hai mà không làm ảnh hưởng đến đồng hồ và tiện ích trên iOS 16.\n- **Chuyển động chuẩn iOS 7 Beta:** Cơ chế chuyển động được chuyển thể từ mã nguồn PanoVR của iOS 7 beta với tốc độ phản hồi Nhanh hoặc kiểu iOS 7 cùng tùy chọn độ nghiêng.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Thông tin chi tiết",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Tác giả",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "bazik1337",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Thể loại",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Ngày cập nhật",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "14/12/2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Phiên bản",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.0.1",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Đã kiểm thử",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0.2, 16.2",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tương thích iOS",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0+ (Rootless)",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### Panorama Wallpaper\n\n**Set a 360° panorama as your wallpaper that turns with you, just like the iOS 7 betas did.** Features 4 built-in 360° panoramas or lets you choose any panorama from your Photos library.\n\n> **Note:** Pick one in **Settings > Panorama Wallpaper** (on iOS 15 also available in **Settings > Wallpaper**). It layers over your existing wallpaper, keeping your iOS 16 clock, widgets, and lock screen customizations intact.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/screenshots/ios16-lock.jpg",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/screenshots/set.jpg",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/screenshots/library.jpg",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/screenshots/pane.jpg",
+"accessibilityText": "Screenshot 4"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 8
+},
+{
+"class": "DepictionImageView",
+"URL": "https://repo.ba31k.com/depictions/com.bazik1337.panorama/sample.jpg",
+"width": 360,
+"height": 80,
+"cornerRadius": 12,
+"alignment": 1
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 8
+},
+{
+"markdown": "- **Key Features:**\n\n- **Built-in 360° Panorama Library:** Includes 4 built-in 360° scenes (autumn park, Alps, sunrise by the sea, and Milky Way by Poly Haven CC0) or any panorama from Photos.\n- **Flexible Placement:** Set for the Lock Screen, Home Screen, or both without altering your iOS 16 clock and widgets.\n- **iOS 7 Beta Motion Engine:** Motion ported from Apple's iOS 7 beta PanoVR code with Fast or iOS 7 response modes and optional tilt.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "bazik1337",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Updated",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "December 14, 2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.0.1",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tested",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0.2, 16.2",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 15.0+ (Rootless)",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Nhật ký thay đổi",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"markdown": "### Phiên bản 1.0.1\n- Loại bỏ giới hạn phiên bản iOS tối đa (đã kiểm thử trên iOS 15 và iOS 16).",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"markdown": "### Version 1.0.1\n- Removed the upper iOS version limit (tested on iOS 15 and 16).",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Nhóm Facebook",
+"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+],
+"class": "DepictionStackView"
+}
+],
+"class": "DepictionTabView"
+}

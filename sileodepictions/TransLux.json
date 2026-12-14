@@ -87,7 +87,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "25/1/2026",
+"text": "25/10/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -105,7 +105,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.1.0",
+"text": "1.6",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -159,7 +159,7 @@
 "views":[
 {
 "class":"DepictionMarkdownView",
-"markdown":"### Phiên bản 1.1.0\n\n- Tích hợp Snapper 3.\n- Hỗ trợ OCR.\n- Tự động dịch ngay lập tức khi giao diện TransLux hiện lên.\n- Thêm nút tắt/bật trong cài đặt (Mặc định tắt)."
+"markdown":"### Phiên bản 1.6\n- Thêm tính năng dịch trực tiếp cho các ứng dụng như App Store, Telegram, Discord, X, Sileo và Saily.\n- Thêm công cụ AI Baidu cho tính năng viết lại văn bản.\n- Thêm các tùy chỉnh giao diện mới cho khung hiển thị dịch thuật."
 },
 {
 "class":"DepictionLabelView",
