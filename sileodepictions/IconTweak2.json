@@ -1,0 +1,518 @@
+{
+"minVersion": "0.3",
+"headerImage": "https://media.havoc.app/6919dfed2eba311408931226",
+"tintColor": "#0A84FF",
+"tabs": [
+{
+"tabname": "Giới thiệu",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### IconTweak\n\n**Vuốt biểu tượng ứng dụng trên Màn hình chính để mở menu điều khiển và nhiều tiện ích mạnh mẽ.** Hỗ trợ đổi tên ứng dụng, tùy chỉnh huy hiệu, mở nhanh Filza, sao lưu/khôi phục/xóa sạch dữ liệu ứng dụng và nhiều thao tác khác.\n\n> **Lưu ý:** Hỗ trợ iOS 15.0 - 26.0.1 trên các môi trường Rootful, Rootless và RootHide. Dữ liệu sao lưu lưu tại thư mục `(/var/jb)/var/mobile/Documents/IconTweak/`, và các ứng dụng cùng nhà phát triển có thể chia sẻ App Group hoặc Keychain (như các ứng dụng Google).",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://media.havoc.app/6a81292a7bf9e2f37dc48395",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://media.havoc.app/691e9346174b1c77f3400337",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://media.havoc.app/6919e8be2eba311408934f7e",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://media.havoc.app/6919e8c42eba311408934fa0",
+"accessibilityText": "Screenshot 4" },
+{
+"url": "https://media.havoc.app/6919e8ce2eba311408934fb9",
+"accessibilityText": "Screenshot 5"
+},
+{
+"url": "https://media.havoc.app/691e9368174b1c77f34003ad",
+"accessibilityText": "Screenshot 6"
+},
+{
+"url": "https://media.havoc.app/691e9371174b1c77f3400411",
+"accessibilityText": "Screenshot 7"
+},
+{
+"url": "https://media.havoc.app/691e96f5174b1c77f34015f5",
+"accessibilityText": "Screenshot 8"
+},
+{
+"url": "https://media.havoc.app/6919e8d82eba311408934fe7",
+"accessibilityText": "Screenshot 9"
+},
+{
+"url": "https://media.havoc.app/6919e8e52eba311408935021",
+"accessibilityText": "Screenshot 10"
+},
+{
+"url": "https://media.havoc.app/691e9437174b1c77f3400755",
+"accessibilityText": "Screenshot 11"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Tính năng nổi bật:**\n\n- **Truy cập menu linh hoạt:** Mở menu nhanh bằng cách vuốt biểu tượng ứng dụng trên Màn hình chính, dùng menu Force Touch hoặc chế độ chỉnh sửa biểu tượng.\n- **Quản lý Filza, Tên & Huy hiệu:** Mở nhanh thư mục App / Data / App Group trong Filza, đổi tên ứng dụng, đặt huy hiệu tùy chỉnh hoặc xóa huy hiệu, tắt thông báo tạm thời hoặc vĩnh viễn và mở ứng dụng.\n- **Sao lưu, Khôi phục & Xóa dữ liệu:** Lưu nhiều bản sao lưu dạng `.tar` (gồm cả App Group và Keychain), khôi phục hoặc xóa từng bản theo ngày/phiên bản, dọn bộ nhớ đệm và `tmp`, hoặc xóa sạch dữ liệu ứng dụng (giữ nguyên iCloud Keychain và quyền thông báo).\n- **Thông tin kỹ thuật & Tiện ích:** Sao chép Bundle ID, sao chép URL Schemes, xem và chia sẻ Entitlements của ứng dụng, kèm hỗ trợ video giới thiệu trực quan.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Thông tin chi tiết",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Tác giả",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "ichitaso",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Thể loại",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Ngày cập nhật",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "01/11/2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Phiên bản",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.1.0",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Kích thước",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "109 KB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tương thích iOS",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0 - 26.0.1",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### IconTweak\n\n**Swipe icons on the Home Screen to show a control menu and more!** Lets you rename apps, set custom badges, open paths in Filza, backup/restore/wipe app data, inspect entitlements, and more.\n\n> **Note:** Supports iOS 15.0 - 26.0.1 on rootful, rootless, and roothide. Backups are saved under `(/var/jb)/var/mobile/Documents/IconTweak/`, and apps from the same developer may share App Groups or keychain items (such as Google apps).",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://media.havoc.app/6a81292a7bf9e2f37dc48395",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://media.havoc.app/691e9346174b1c77f3400337",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://media.havoc.app/6919e8be2eba311408934f7e",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://media.havoc.app/6919e8c42eba311408934fa0",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://media.havoc.app/6919e8ce2eba311408934fb9",
+"accessibilityText": "Screenshot 5"
+},
+{
+"url": "https://media.havoc.app/691e9368174b1c77f34003ad",
+"accessibilityText": "Screenshot 6"
+},
+{
+"url": "https://media.havoc.app/691e9371174b1c77f3400411",
+"accessibilityText": "Screenshot 7"
+},
+{
+"url": "https://media.havoc.app/691e96f5174b1c77f34015f5",
+"accessibilityText": "Screenshot 8"
+},
+{
+"url": "https://media.havoc.app/6919e8d82eba311408934fe7",
+"accessibilityText": "Screenshot 9"
+},
+{
+"url": "https://media.havoc.app/6919e8e52eba311408935021",
+"accessibilityText": "Screenshot 10"
+},
+{
+"url": "https://media.havoc.app/691e9437174b1c77f3400755",
+"accessibilityText": "Screenshot 11"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Key Features:**\n\n- **Flexible Menu Triggers:** Show the control menu by swiping a Home Screen icon, using Force Touch, or using icon editing mode.\n- **Filza, Rename & Badges:** Open App, Data, or App Group paths in Filza, rename apps, set or clear badges, mute notifications temporarily or permanently, and open apps.\n- **Backup, Restore & Wipe:** Keep multiple `.tar` backups per app (including App Groups and keychain items), choose backups to restore or delete, clear caches and `tmp`, or wipe app data while keeping iCloud Keychain and notification permissions.\n- **App Info & Utilities:** Copy Bundle IDs and URL schemes, view and share app entitlements, and check out the demonstration video.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "ichitaso",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Updated",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "November 1, 2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.1.0",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Size",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "109 KB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0 - 26.0.1",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Nhật ký thay đổi",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 1.1.0\n- Thêm tính năng Sao lưu / Khôi phục / Xóa sạch dữ liệu ứng dụng (hỗ trợ iOS 15 - 26) dưới dạng từng tệp `.tar` riêng biệt, cho phép giữ nhiều bản sao lưu theo ngày/phiên bản để khôi phục hoặc xóa.\n- Bản sao lưu bao gồm cả App Group và Keychain (mật khẩu, khóa, chứng chỉ và mục Keychain của App Group); thao tác xóa sạch dọn cả dữ liệu tiện ích mở rộng (widget, thông báo, chia sẻ) nhưng giữ nguyên iCloud Keychain.\n- Hiển thị thông báo khi không thể xử lý Keychain (ví dụ khi thiết bị đang khóa).",
+"useSpacing": true
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 1.1.0\n- Added Backup / Restore / Wipe App Data supporting iOS 15 - 26, saving each backup as a single `.tar` file with multiple backups per app selectable by date and app version.\n- Backups include App Group containers and keychain items, while wipe also clears app extension data without affecting iCloud Keychain.\n- Shows a message when keychain items cannot be processed (such as while the device is locked).",
+"useSpacing": true
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Nhóm Facebook",
+"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+],
+"class": "DepictionStackView"
+}
+],
+"class": "DepictionTabView"
+}
