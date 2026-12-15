@@ -149,7 +149,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "11/12/2026",
+"text": "15/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -167,7 +167,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.1-3",
+"text": "7.1-4",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -180,7 +180,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "4.0 MB",
+"text": "4.5 MB",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -355,7 +355,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "December 11, 2026",
+"text": "December 15, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -373,7 +373,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.1-3",
+"text": "7.1-4",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -386,7 +386,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "4.0 MB",
+"text": "4.5 MB",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -438,17 +438,22 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 7.1-3\n- Thêm 11 nút để tùy chỉnh thanh công cụ Safari, gồm Tải xuống, Chuyển Riêng tư / Thường, Tìm kiếm web, Dán và tìm kiếm, Chuyển trang Máy tính / Di động, Nhóm tab kế tiếp và trước, Tiện ích mở rộng, hai tùy chọn xóa lịch sử và Công cụ nhanh. Vẫn chọn tối đa 7 nút.\n- Kiểm soát tab tự mở với ba chế độ Hỏi, Chặn và Cho phép. Quản lý tên miền được phép, tên miền bị chặn và URL bị chặn. Safari hiện thông báo khi tab bị chặn nếu bạn bật tùy chọn này.\n- Thêm phản hồi rung nhẹ khi nhấn phím trên bàn phím hệ thống.\n- Thêm tùy chọn âm thanh bàn phím với 3 mẫu có sẵn trong Cài đặt. Có thể thêm âm thanh từ Tệp, hỗ trợ CAF, WAV, AIFF và M4A dài tối đa 1 giây.\n- Sửa các lỗi tương thích có thể gây treo sau khi cài NexusBoard và respring trên một số thiết bị iOS 15.\n- Sửa lỗi mục VPN nháy đè lên hàng Wi-Fi khi mở Cài đặt có bật Sắp xếp cài đặt trên iOS 17",
+"markdown": "### Phiên bản 7.1-4\n- Thêm ghi âm cuộc gọi với KNBRecorder\n- Thêm tùy chọn lưu DEB từ Sileo/Zebra\n- Thêm 4 kiểu làm mờ nền Cài đặt\n- Thêm tùy chọn ẩn thanh trạng thái trên Màn hình khóa\n- Sửa lỗi tắt âm thông báo khi nghe nhạc và video trên iOS 17",
 "useSpacing": true
 },
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 7.1-2\n- Thêm tùy chỉnh độ dài Home Bar theo 5 mức, chuyển màu động, viền sao chổi, 13 bảng màu, 5 hướng chuyển và tùy chỉnh tốc độ hiệu ứng.\n- Thêm màu nhấn và danh sách đen theo ứng dụng. Cải thiện màu nút, thanh trượt, popup, Wi-Fi/Bluetooth và pin đang sạc.\n- Thêm mô-đun Chuông/Im lặng trong Trung tâm điều khiển. Khôi phục đúng vị trí mô-đun và sửa lỗi mất Tập trung khi dùng ControlCenter18.\n- Thêm tùy chọn lưu video Safari vào Tệp hoặc Ảnh. Cải thiện nhận diện nguồn, tải HLS, ghép hình tiếng và tiếp tục tải khi quay lại Safari.\n- Thêm tùy chỉnh thanh công cụ Safari. Cho phép chọn, ẩn và sắp xếp tối đa 7 nút.\n- Thêm Tab kiểu iPad trong Safari trên iPhone, với hàng tab dưới thanh địa chỉ, có biểu tượng trang và nút đóng.\n- Thêm kiểu rung cuộc gọi và sửa màu tên trong tab Gần đây. Màu cuộc gọi đến, đi và nhỡ được ưu tiên khi bật chung màu nhấn.\n- Thêm bảng chào mừng, nhật ký phiên bản và Nhật ký lỗi với sao chép, chia sẻ, xóa từng nhóm.",
+"markdown": "### Phiên bản 7.1-3\n- Thêm 11 nút tùy chỉnh cho thanh công cụ Safari\n- Thêm SafariBlocker để hỏi, chặn hoặc cho phép tab tự mở\n- Thêm rung khi gõ phím\n- Thêm 3 mẫu âm thanh bàn phím\n- Thêm âm thanh từ Tệp (CAF, WAV, AIFF, M4A, tối đa 1 giây)\n- Sửa lỗi treo máy sau khi respring trên một số thiết bị iOS 15\n- Sửa lỗi mục VPN đè lên Wi-Fi khi sắp xếp Cài đặt trên iOS 17.",
 "useSpacing": true
 },
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 7.1-1\n- Thêm tìm kiếm cuộc gọi gần đây trên iOS 15 - 17 và bảng chọn SIM có ảnh riêng trong ứng dụng Điện thoại\n- Thêm hỗ trợ phông chữ màu cho đồng hồ và ngày tháng trên Màn hình khóa và Trung tâm thông báo\n- Thêm hiệu ứng thanh trượt nảy kiểu iOS 17 cho iOS 16 trên Trung tâm điều khiển\n- Thêm bìa album xoay, nốt nhạc bay, hiệu ứng 7 màu và tùy chỉnh viền Media trên Màn hình khóa\n- Thêm hiệu ứng app bo tròn, thu nhỏ vào giữa đảo DynamicSeth khi vuốt về Màn hình chính\n- Mở rộng tính năng xóa vĩnh viễn trong Ảnh cho iOS 17 - 18.6\n- Sửa lỗi viền mô-đun và Uptime trong Trung tâm điều khiển khi dùng chung tweak ControlCenter18\n- Sửa lỗi Dock hai hàng và lỗi vào Safe Mode khi tăng số app gần đây trong Dock iPad\n- Cải thiện màu công tắc, bàn phím OLED chạy trên mọi app và sửa lỗi văng Cài đặt khi mở bộ chọn màu.",
+"markdown": "### Phiên bản 7.1-2\n- Thêm 5 mức độ dài và hiệu ứng màu cho Home Bar\n- Thêm màu nhấn và tùy chọn loại trừ ứng dụng\n- Thêm mô-đun Chuông/Im lặng trong Trung tâm điều khiển\n- Sửa lỗi lệch vị trí mô-đun và mất mục Tập trung với ControlCenter18\n- Thêm lưu video Safari vào Tệp hoặc Ảnh\n- Cải thiện tải video HLS và tiếp tục tải trong Safari\n- Thêm tùy chỉnh tối đa 7 nút trên thanh công cụ Safari\n- Thêm thanh tab kiểu iPad cho Safari trên iPhone\n- Thêm kiểu rung khi gọi điện\n- Sửa lỗi màu tên trong danh sách cuộc gọi gần đây\n- Thêm bảng chào mừng, nhật ký phiên bản và nhật ký chẩn đoán.",
+"useSpacing": true
+},
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 7.1-1\n- Thêm tìm kiếm cuộc gọi gần đây trên iOS 15–17\n- Thêm ảnh riêng cho từng SIM trong bảng chọn SIM\n- Thêm phông chữ màu cho đồng hồ và ngày tháng\n- Thêm hiệu ứng nảy kiểu iOS 17 cho thanh trượt trên iOS 16\n- Thêm bìa album xoay, nốt nhạc bay và viền màu trên Màn hình khóa\n- Thêm hiệu ứng thu nhỏ ứng dụng vào DynamicSeth\n- Thêm hỗ trợ xóa ảnh vĩnh viễn trên iOS 17–18.6\n- Sửa lỗi viền mô-đun và Uptime khi dùng ControlCenter18\n- Sửa lỗi Dock hai hàng và lỗi vào Safe Mode khi tăng số ứng dụng gần đây\n- Cải thiện màu công tắc và hỗ trợ bàn phím OLED trong mọi ứng dụng\n- Sửa lỗi văng Cài đặt khi mở bộ chọn màu.",
 "useSpacing": true
 },
 {
@@ -972,6 +977,11 @@
 "class": "DepictionStackView",
 "tabname": "English",
 "views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 7.1-4\n- Added call recording with KNBRecorder\n- Added option to save DEB packages from Sileo/Zebra\n- Added 4 background blur styles for Settings\n- Added option to hide the status bar on the Lock Screen\n- Fixed notification sound muting while listening to music and videos on iOS 17",
+"useSpacing": true
+},
 {
 "class": "DepictionMarkdownView",
 "markdown": "### Version 7.1-3\n- Added 11 buttons to customize the Safari toolbar, including Downloads, Private / Normal toggle, Web Search, Paste and Search, Desktop / Mobile site toggle, Next and Previous tab groups, Extensions, two history-clearing options, and Quick Tools. Still up to 7 buttons selectable.\n- Control auto-opening tabs with Ask, Block, and Allow modes. Manage allowed domains, blocked domains, and blocked URLs. Safari shows a notification when a tab is blocked if enabled.\n- Added subtle haptic feedback when pressing keys on the system keyboard.\n- Added keyboard sound options with 3 built-in presets in Settings. Supports importing audio from Files in CAF, WAV, AIFF, and M4A formats up to 1 second long.\n- Fixed compatibility issues that could cause hangs after installing NexusBoard and respringing on some iOS 15 devices.\n- Fixed the VPN row flickering over the Wi-Fi row when opening Settings with Settings organization enabled on iOS 17",

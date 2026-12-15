@@ -7,5 +7,5 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: JTISVN Repo • A Repository for iOS Jailbreak Tweaks
 MD5Sum:
- 961b2df714d9e6e9acdd395d4674b27e 1513516 Packages
- 65138c264ed106c2b98276654413bb92 343710 Packages.bz2
+ 60bba3a9d96a2d65b36a9adb263e5987 1513644 Packages
+ 65daaf75de3b5231c605526ac1efdcbc 343853 Packages.bz2

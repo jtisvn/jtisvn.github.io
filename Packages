@@ -21146,6 +21146,49 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/Homescreen18.json
 Depiction: https://jtisvn.github.io/depictions/Homescreen18.html
 Icon: https://jtisvn.github.io/sectionIcons/Homescreen18.png
 
+Package: com.jtisvn.icontweak2
+Architecture: iphoneos-arm64
+Version: 1.1.0k
+Section: Tweaks
+Maintainer: ichitaso
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, tar, gzip, ldid
+Conflicts: com.ichitaso.badgecleaner2, xyz.cypwn.badgecleaner2, com.flex2areo.apptools, xyz.cypwn.apptools, com.rpetrich.iconrenamer, xyz.cypwn.iconrenamer, org.ioshack.icontool, xyz.cypwn.icontool, com.ichitaso.icontweak, xyz.cypwn.icontweak, com.fouadraheb.appdata, xyz.cypwn.appdata, com.ichitaso.icontweak2
+Replaces: com.ichitaso.icontweak2
+Filename: ./debs/com.jtisvn.icontweak2_1.1.0k_iphoneos-arm64.deb
+Size: 114524
+MD5sum: 267096a37d5ca04969b51f76bc670393
+SHA1: 0de3d7cdc045512c8580605a05f561cd1d08585e
+SHA256: 2b273b5d836f8f861fda4a25c427f94117fd84fefe0046d92ee70ee2663e2296
+SHA512: 1c13ca2621ebb03b90e7b50160e6b58de99e990d86596f2aa9557a131d237aab1e185ca7c819f1072b48804e998fa806e7f676d407ce7ef12a4448032ef6acca
+Description: Vuốt các biểu tượng để hiển thị menu điều khiển và nhiều tính năng khác!
+Name: IconTweak2 (Rootless)
+Author: ichitaso
+SileoDepiction: https://jtisvn.github.io/sileodepictions/IconTweak2.json
+Depiction: http://jtisvn.github.io/depiction/IconTweak2.html
+Icon: https://jtisvn.github.io/sectionIcons/IconTweak2.png
+
+Package: com.jtisvn.icontweak2
+Architecture: iphoneos-arm64e
+Version: 1.1.0k
+Section: Tweaks
+Maintainer: ichitaso
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, tar, gzip, ldid
+Conflicts: com.ichitaso.badgecleaner2, xyz.cypwn.badgecleaner2, com.flex2areo.apptools, xyz.cypwn.apptools, com.rpetrich.iconrenamer, xyz.cypwn.iconrenamer, org.ioshack.icontool, xyz.cypwn.icontool, com.ichitaso.icontweak, xyz.cypwn.icontweak, com.fouadraheb.appdata, xyz.cypwn.appdata, com.ichitaso.icontweak2
+Replaces: com.ichitaso.icontweak2
+Filename: ./debs/com.jtisvn.icontweak2_1.1.0k_iphoneos-arm64e.deb
+Size: 114500
+MD5sum: b95def998807a5060d9e9ce77e3bf411
+SHA1: c8425001abe1e1e9e451c74df33b609547aeb0c4
+SHA256: 4759fdb05e13b8b5037d06463548a2c3c46a8576341754d7d9a6f7276a56aae2
+SHA512: 79afdb188c715c5a99a348c183ae8304d4bac4ef3247d756ee32279a68432823706a0c76f81acca34df04acd039337e608ae1148647badde752b58fce72b5890
+Description: Vuốt các biểu tượng để hiển thị menu điều khiển và nhiều tính năng khác!
+Name: IconTweak2 (Roothide)
+Author: ichitaso
+SileoDepiction: https://jtisvn.github.io/sileodepictions/IconTweak2.json
+Depiction: http://jtisvn.github.io/depiction/IconTweak2.html
+Icon: https://jtisvn.github.io/sectionIcons/IconTweak2.png
+
 Package: com.jtisvn.infinitemedia
 Architecture: iphoneos-arm64
 Version: 1.0.1
@@ -23663,18 +23706,19 @@ Icon: https://k37ios.pages.dev/assets/LockButtonCall.png
 
 Package: com.kitsudo.nexusboard
 Architecture: iphoneos-arm64
-Version: 7.1-2
+Version: 7.1-4
 Section: Tweaks
 Maintainer: Kitsudo
-Installed-Size: 12956
-Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
-Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
-Filename: ./debs/com.kitsudo.nexusboard_7.1-2_iphoneos-arm64.deb
-Size: 4685580
-MD5sum: 4cd13afc2e2864db9566cdacbd437ced
-SHA1: 9d981c054831e250c47b0377b28f3886a4fda977
-SHA256: 8a641b528d60f27ff206d87c619c5386234aaaab7e12f5695eb503483311e374
-SHA512: 95b26f8f063a27b3a7332b3b15b5779c826bd92563f96a382512de52df142c97c8d1b8c5b59368e13c2d90dd98492324b1ee33f9078e8eed906a65059cd3a128
+Installed-Size: 14980
+Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport, uikittools
+Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april, com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
+Replaces: com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
+Filename: ./debs/com.kitsudo.nexusboard_7.1-4_iphoneos-arm64.deb
+Size: 5112236
+MD5sum: 60099ba1193e607724e33d0c15178a7f
+SHA1: 59a8a9651aaa54b9e52f77c721334497f9d71ca1
+SHA256: f443228025432a03da96f3879d90c170875bafeb373745bf6f2ea8b7b0d3da94
+SHA512: f6b7def920b4f24634a71875966681eb15c07de9a300ffd291956bacadb6cb8131ead6897a2915cd671258ed6eeebb2bb1a0e3b5649cc017b538f1aca85eed22
 Homepage: https://jtisvn.github.io/
 Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
  Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
@@ -23686,66 +23730,20 @@ Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
 
 Package: com.kitsudo.nexusboard
 Architecture: iphoneos-arm64e
-Version: 7.1-2
+Version: 7.1-4
 Section: Tweaks
 Maintainer: Kitsudo
-Installed-Size: 12956
+Installed-Size: 14980
 Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
-Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
-Filename: ./debs/com.kitsudo.nexusboard_7.1-2_iphoneos-arm64e.deb
-Size: 4664108
-MD5sum: cae49e2d702b7dc19eea17f021a5c1e5
-SHA1: b38b0972dcd44c211165681cc451b1e0b97592f3
-SHA256: f310e53da4cc241a3fd432b291b68e86c593cb2b49fb8390e48ea75bc8dee33a
-SHA512: ab25715e695dc08f3372f665930e1e21a34561a80e55dd1cbf973eb3a57fa89d9ef5a3631a955a39d7c605b6acc3caaf86351772d7e4df27bdef534008643ad0
-Homepage: https://jtisvn.github.io/
-Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
- Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
-Name: NexusBoard (Roothide)
-Author: Kitsudo
-SileoDepiction: https://jtisvn.github.io/sileodepictions/NexusBoard.json
-Depiction: https://jtisvn.github.io/depictions/NexusBoard.html
-Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
-
-Package: com.kitsudo.nexusboard
-Architecture: iphoneos-arm64
-Version: 7.1-3
-Section: Tweaks
-Maintainer: Kitsudo
-Installed-Size: 13172
-Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
-Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
-Filename: ./debs/com.kitsudo.nexusboard_7.1-3_iphoneos-arm64.deb
-Size: 4743544
-MD5sum: c41a87376af81b59edfb10a721495bff
-SHA1: 4944e536dfed47a3bbd6f38e9dc8587f608a5055
-SHA256: 21bd1fcc3bbb7de8063c81be512fcae3b66fb0fd49516266ac94d523a6943817
-SHA512: 73133f116557ae4e110c4661295caea219d8b7fd48932d8a03e112c5ef04b637979ba8b8b2d9aff3b1dde96af5e06cd5957bb62257daa8c6f4a5f62ddbddaac3
-Homepage: https://jtisvn.github.io/
-Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
- Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
-Name: NexusBoard (Rootless)
-Author: Kitsudo
-SileoDepiction: https://jtisvn.github.io/sileodepictions/NexusBoard.json
-Depiction: https://jtisvn.github.io/depictions/NexusBoard.html
-Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
-
-Package: com.kitsudo.nexusboard
-Architecture: iphoneos-arm64e
-Version: 7.1-3
-Section: Tweaks
-Maintainer: Kitsudo
-Installed-Size: 13172
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport
-Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april
-Filename: ./debs/com.kitsudo.nexusboard_7.1-3_iphoneos-arm64e.deb
-Size: 4738380
-MD5sum: 264089dcdb897eb57b781ec46a07e166
-SHA1: e316b89dd831fe8570cc4ad5aa4d1584df2d385e
-SHA256: db083a1890660adfaaf55cb82966c7988159e9c93ab0d69d53e64fddf998bfe8
-SHA512: 43fca25c26f2df78825a69d84dbae6eafb081ff55d0df14a37f800fa95bbf73ec979df6ad24012f0f5c72cba4a82fce3c825ead0d73fa12c0b13c70e40d71285
+Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport, uikittools
+Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april, com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
+Replaces: com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
+Filename: ./debs/com.kitsudo.nexusboard_7.1-4_iphoneos-arm64e.deb
+Size: 5105216
+MD5sum: e4311dd924f0b3c43a8e4ff40a315ba3
+SHA1: 2153406f486c92fa5172f252a5c80e8fe3738a57
+SHA256: 6d31dcd1fa9525f06fde86e5e64a554759ada64fd30eab6cda3c3fbec5f41106
+SHA512: d1f66148f52946eae705c7deb09f86d14c6d761948c342569c025bd2f6733063a274ddffa4e13075441afe63a25694b043e572f2cc66d1ef0b16e5d83bf61910
 Homepage: https://jtisvn.github.io/
 Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
  Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
