@@ -1,0 +1,463 @@
+{
+"minVersion": "0.3",
+"headerImage": "https://k37ios.pages.dev/banner/DebsNB.png",
+"tintColor": "#7053E3",
+"tabs": [
+{
+"tabname": "Giới thiệu",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### DebsNB\n\nLưu tệp DEB từ Sileo và Zebra để chia sẻ hoặc cài lại đúng phiên bản bạn cần.\n\n> **Lưu ý:** Khi cài mới, các công tắc đều tắt. Vào Cài đặt → DebsNB và chọn “Bật DebsNB” để bắt đầu.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/DebsNB/1.png",
+"accessibilityText": "Minh họa cách bật DebsNB, tự động lưu DEB và chọn số phiên bản giữ lại."
+},
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/DebsNB/2.png",
+"accessibilityText": "Minh họa cách tải một phiên bản, sao chép URL hoặc xem gói phụ thuộc."
+},
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/DebsNB/3.png",
+"accessibilityText": "Minh họa nút Sửa để chọn và xóa nhiều tệp trong kho DEB."
+},
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/DebsNB/4.png",
+"accessibilityText": "Minh họa cách chọn Sileo hoặc Zebra để cài lại phiên bản đã lưu."
+}
+],
+"itemCornerRadius": 8,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Tính năng nổi bật:**\n\n- **Tự động lưu DEB:** Bật “Tự động lưu DEB” để giữ bản sao mỗi khi tải gói. Nếu tắt, bạn có thể chọn tải tệp, sao chép URL khi có liên kết hoặc bỏ qua.\n- **Tải bù:** Bật tải bù để tìm đúng phiên bản vừa cài trong bộ nhớ đệm hoặc nguồn APT nếu chưa lưu được tệp.\n- **Giữ nhiều phiên bản:** Chọn số phiên bản muốn giữ cho mỗi gói. Bạn có thể sao lưu bản cũ trước khi cập nhật nếu tệp còn trong bộ nhớ đệm.\n- **Tải Deb từ Sileo:** Bật tùy chọn vuốt trái, sau đó vuốt trái trên gói trong Sileo và chạm “Tải Deb” để chọn phiên bản hoặc xem gói phụ thuộc.\n- **Kho DEB đã lưu:** Vào “Tệp DEB đã lưu” để tìm, chia sẻ hoặc xóa nhiều tệp. Chạm một tệp → “Cài lại phiên bản này” rồi xác nhận trong Sileo hoặc Zebra.\n- **Vị trí lưu:** Mở thư mục `/var/mobile/Documents/DebsNB/` trong Filza để xem các tệp đã lưu.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Thông tin chi tiết",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Tác giả",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Kitsudo",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Thể loại",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Ngày cập nhật",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15/12/2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Phiên bản",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.0.0",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Kích thước",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "223 KB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tương thích iOS",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0+ (Rootless)",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### DebsNB\n\nSave DEB files from Sileo and Zebra to share them or reinstall exactly the version you need.\n\n> **Note:** After a fresh install, all switches are off. Go to Settings → DebsNB and choose “Enable DebsNB” to get started.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/DebsNB/1.png",
+"accessibilityText": "Shows how to enable DebsNB, auto-save DEB files and choose how many versions to keep."
+},
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/DebsNB/2.png",
+"accessibilityText": "Shows how to download a version, copy the URL or view dependencies."
+},
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/DebsNB/3.png",
+"accessibilityText": "Shows the Edit button to select and delete multiple files in the DEB library."
+},
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/DebsNB/4.png",
+"accessibilityText": "Shows how to choose Sileo or Zebra to reinstall a saved version."
+}
+],
+"itemCornerRadius": 8,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Key Features:**\n\n- **Auto-save DEBs:** Turn on “Auto-save DEB” to keep a copy every time a package is downloaded. If it is off, you can choose to download the file, copy the URL when a link is available, or skip.\n- **Fallback download:** Turn on fallback download to find the version you just installed in the cache or in the APT sources if the file could not be saved.\n- **Keep multiple versions:** Choose how many versions to keep for each package. You can back up the old version before updating if the file is still in the cache.\n- **Download Deb from Sileo:** Turn on the swipe-left option, then swipe left on a package in Sileo and tap “Download Deb” to choose a version or view dependencies.\n- **Saved DEB library:** Open “Saved DEB files” to search, share or delete multiple files. Tap a file → “Reinstall this version” and confirm in Sileo or Zebra.\n- **Storage location:** Open `/var/mobile/Documents/DebsNB/` in Filza to see the saved files.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Kitsudo",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Updated",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "December 15, 2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.0.0",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Size",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "223 KB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 15.0+ (Rootless)",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Nhật ký thay đổi",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"markdown": "### Phiên bản 1.0.0\n- Phát hành lần đầu.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"markdown": "### Version 1.0.0\n- Initial release.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Nhóm Facebook",
+"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+],
+"class": "DepictionStackView"
+}
+],
+"class": "DepictionTabView"
+}
