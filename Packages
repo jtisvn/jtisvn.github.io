@@ -23453,6 +23453,53 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/ClockTimeFont.json
 Depiction: http://jtisvn.github.io/depiction/ClockTimeFont.html
 Icon: https://jtisvn.github.io/sectionIcons/ClockTimeFont.png
 
+Package: com.kitsudo.debsnb
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 1348
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.kitsudo.knbdebsave
+Replaces: com.kitsudo.knbdebsave
+Filename: ./debs/com.kitsudo.debsnb_1.0.0_iphoneos-arm64.deb
+Size: 222700
+MD5sum: 79f5c8b54b2f5d5fcd0c0594054acf4d
+SHA1: 87a7580b9bc38c0b0bb31cdfd8b80828762e79f9
+SHA256: 6f3aef9105c5190d38047387038846e835b3104c2dabc02923a33c3a8e89d496
+SHA512: 2ccd271d35c16e3bf2e04b4d0ca7c58d9bb45075108325a4fa832fef527369d358a1b1ba46900c86649cd02d4546f7f0444cbc51f10a2d8fe4f6d75edaf0e2cb
+Homepage: https://k37ios.pages.dev
+Description: Lưu tệp DEB hoặc sao chép URL khi tải gói bằng Sileo và Zebra.
+Name: DebsNB (Rootless)
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/DebsNB.html
+SileoDepiction: https://jtisvn.github.io/sileodepictions/DebsNB.json
+Icon: https://k37ios.pages.dev/assets/DebsNB.png
+
+Package: com.kitsudo.debsnb
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 1348
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.kitsudo.knbdebsave
+Replaces: com.kitsudo.knbdebsave
+Filename: ./debs/com.kitsudo.debsnb_1.0.0_iphoneos-arm64e.deb
+Size: 221964
+MD5sum: 0aeb235bce4ff9ff39293b2ef558e78b
+SHA1: e568624d646a112fbc335b314d07dd46e160c1b6
+SHA256: d5c10938b6a165d2e67b636210b2ad70eabe88981d6426e86d2c0215d8fa884e
+SHA512: 3cba63ef96e90bdd1d190608cbac85dd6e22953ffdc3abd051046c14082117a26cfcb285526119ff92b7444adc5caf7a7f31ce432a8723e6086d7f713ebc970b
+Homepage: https://k37ios.pages.dev
+Description: Lưu tệp DEB hoặc sao chép URL khi tải gói bằng Sileo và Zebra.
+Name: DebsNB (Roothide)
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/DebsNB.html
+SileoDepiction: https://jtisvn.github.io/sileodepictions/DebsNB.json
+Icon: https://k37ios.pages.dev/assets/DebsNB.png
+
 Package: com.kitsudo.fixstatusbarrdar
 Architecture: iphoneos-arm
 Version: 1.0.0
