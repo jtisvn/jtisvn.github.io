@@ -23753,19 +23753,19 @@ Icon: https://k37ios.pages.dev/assets/LockButtonCall.png
 
 Package: com.kitsudo.nexusboard
 Architecture: iphoneos-arm64
-Version: 7.1-4
+Version: 7.1-5
 Section: Tweaks
 Maintainer: Kitsudo
-Installed-Size: 14980
+Installed-Size: 16556
 Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport, uikittools
 Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april, com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
 Replaces: com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
-Filename: ./debs/com.kitsudo.nexusboard_7.1-4_iphoneos-arm64.deb
-Size: 5112236
-MD5sum: 60099ba1193e607724e33d0c15178a7f
-SHA1: 59a8a9651aaa54b9e52f77c721334497f9d71ca1
-SHA256: f443228025432a03da96f3879d90c170875bafeb373745bf6f2ea8b7b0d3da94
-SHA512: f6b7def920b4f24634a71875966681eb15c07de9a300ffd291956bacadb6cb8131ead6897a2915cd671258ed6eeebb2bb1a0e3b5649cc017b538f1aca85eed22
+Filename: ./debs/com.kitsudo.nexusboard_7.1-5_iphoneos-arm64.deb
+Size: 5387736
+MD5sum: ac43ce2d3ed687fb5dc0f28e7928ea90
+SHA1: 4d2fc7e62a8ad7f9f966a4aa2f1faed3bccb8bdd
+SHA256: ecd1444d350eac8dadbdc18bb27d374c010cbca4ef970a5c0a9f78ca65b4a1d3
+SHA512: 369265c8a04aa91a113e88767c8b5f880c949530a17f0632044d307f8c81a0486ecef29e5f29b59705497385d7ed056c4a1cfb0617c2dfb14f023bbad5fdc20f
 Homepage: https://jtisvn.github.io/
 Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
  Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
@@ -23777,20 +23777,20 @@ Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
 
 Package: com.kitsudo.nexusboard
 Architecture: iphoneos-arm64e
-Version: 7.1-4
+Version: 7.1-5
 Section: Tweaks
 Maintainer: Kitsudo
-Installed-Size: 14980
+Installed-Size: 16556
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport, uikittools
 Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april, com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
 Replaces: com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
-Filename: ./debs/com.kitsudo.nexusboard_7.1-4_iphoneos-arm64e.deb
-Size: 5105216
-MD5sum: e4311dd924f0b3c43a8e4ff40a315ba3
-SHA1: 2153406f486c92fa5172f252a5c80e8fe3738a57
-SHA256: 6d31dcd1fa9525f06fde86e5e64a554759ada64fd30eab6cda3c3fbec5f41106
-SHA512: d1f66148f52946eae705c7deb09f86d14c6d761948c342569c025bd2f6733063a274ddffa4e13075441afe63a25694b043e572f2cc66d1ef0b16e5d83bf61910
+Filename: ./debs/com.kitsudo.nexusboard_7.1-5_iphoneos-arm64e.deb
+Size: 5380512
+MD5sum: fd58c304cb2e807ecc019d8e95ca8d8a
+SHA1: 7ccf772905a644f28c369bdc7a13b5787d2a0d59
+SHA256: 359464ac0bc52da77663539c2079b4921d2e545097a6746eaabb14e9b5d32fb1
+SHA512: e39d2d26ff68c266c22d65edbae1df58cbe21a899759283baffbad7a8bae68ecdc06ed6405452608da59a35d07291c848d14a1e062d4475201a3c50caff5c7e5
 Homepage: https://jtisvn.github.io/
 Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
  Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
