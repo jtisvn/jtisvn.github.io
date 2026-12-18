@@ -4,13 +4,9 @@
     "itemCornerRadius": 10,
     "banners": [
         {
-            "title": "VIETNAM NUMBER 1",
-            "package": "com.kitsudo.vietnam37",
-            "url": "https://jtisvn.github.io/coverimage/vietnam37.png"},
-{
             "title": "NexusBoard",
             "package": "com.kitsudo.nexusboard",
-            "url": "https://jtisvn.github.io/coverimage/NexusBoard.png"},
+            "url": "https://jtisvn.github.io/coverimage/NexusBoard2.png"},
 {
            "title": "CarBridge",
             "package": "com.leftyfl1p.carbridge13",

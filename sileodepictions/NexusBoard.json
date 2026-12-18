@@ -169,7 +169,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "15/12/2026",
+"text": "19/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -187,7 +187,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.1-4",
+"text": "7.1-5",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -200,7 +200,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "4.5 MB",
+"text": "5,0 MB",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -395,7 +395,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "December 15, 2026",
+"text": "December 19, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -413,7 +413,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.1-4",
+"text": "7.1-5",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -426,7 +426,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "4.5 MB",
+"text": "5,0 MB",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -476,6 +476,11 @@
 "class": "DepictionStackView",
 "tabname": "Tiếng Việt",
 "views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 7.1-5\n- Sửa lỗi một số tính năng không hoạt động trên iOS 17.\n- Cải thiện tính năng ẩn trang Hôm nay khi vuốt nhanh giữa các trang.\n- Sửa lỗi chữ trên thanh trạng thái chồng lên thông báo và Dynamic Island.\n- Giảm độ trễ khi ẩn và hiện thông tin trên thanh trạng thái lúc mở và đóng Trung tâm điều khiển.\n- Bổ sung bản dịch còn thiếu và thêm tiếng Nhật, Hàn, Đức, Tây Ban Nha, Indonesia và Nga.\n- Thêm tùy chọn ẩn biểu tượng Tập trung trên thanh trạng thái mà không tắt chế độ Tập trung.\n- Thêm mức sử dụng CPU và dung lượng RAM trống trên thanh trạng thái.\n- Thêm mục Giao diện hiển thị để chỉnh riêng màu nền, màu chữ, độ trong suốt và bo góc cho lịch, tốc độ mạng, thông số pin, thời tiết và CPU & RAM.\n- Tùy chỉnh chiều rộng, chiều cao hoặc tự động điều chỉnh kích thước.\n- Thêm tùy chọn tìm vị trí hiện tại hoặc tìm thành phố. Có thể hiện địa điểm kèm nhiệt độ, tình trạng thời tiết hoặc cả hai, và ẩn dấu phân cách.\n- Thêm tùy chọn tắt hiệu ứng biểu tượng bay vào Màn hình chính.\n- Tối ưu lưu và khôi phục bố cục ứng dụng, giữ nguyên bản sao lưu cũ.\n- Thêm tùy chọn ẩn thanh cuộn dọc trong Cài đặt.\n- Thêm danh sách ứng dụng loại trừ khi đóng tất cả ứng dụng.\n- Thêm 4 chế độ khi tắt xem trước ảnh chụp màn hình gồm Hoàn toàn, Giữ tiếng, Rung nhẹ và Nháy sáng.\n- Tự động bật Không làm phiền khi bắt đầu ghi màn hình và tắt khi kết thúc nếu NexusBoard đã bật chế độ này.\n- Khi thiết bị đang khóa, thông báo mới không làm sáng màn hình. Âm thanh và rung vẫn theo cài đặt hiện có.",
+"useSpacing": true
+},
 {
 "class": "DepictionMarkdownView",
 "markdown": "### Phiên bản 7.1-4\n- Thêm ghi âm cuộc gọi với KNBRecorder\n- Thêm tùy chọn lưu DEB từ Sileo/Zebra\n- Thêm 4 kiểu làm mờ nền Cài đặt\n- Thêm tùy chọn ẩn thanh trạng thái trên Màn hình khóa\n- Sửa lỗi tắt âm thông báo khi nghe nhạc và video trên iOS 17",
@@ -1019,12 +1024,17 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
+"markdown": "### Version 7.1-5\n- Fixed some features not working on iOS 17.\n- Improved hiding the Today View when swiping quickly between pages.\n- Fixed status bar text overlapping notifications and Dynamic Island.\n- Reduced delay when hiding and showing status bar info while opening and closing Control Center.\n- Filled in missing translations and added Japanese, Korean, German, Spanish, Indonesian, and Russian.\n- Added an option to hide the Focus icon on the status bar without turning off Focus mode.\n- Added CPU usage and free RAM on the status bar.\n- Added a Display Appearance section to customize background color, text color, opacity, and corner radius for calendar, network speed, battery stats, weather, and CPU & RAM.\n- Customize width, height, or auto-sizing.\n- Added options to detect current location or search for a city, show location with temperature, weather condition, or both, and hide separators.\n- Added an option to disable the icon-fly-in animation on the Home Screen.\n- Optimized app layout backup and restore while keeping existing backups.\n- Added an option to hide vertical scroll bars in Settings.\n- Added an app exclusion list for Close All Apps.\n- Added 4 modes when disabling screenshot previews: Full, Keep Sound, Haptic, and Flash.\n- Automatically enable Do Not Disturb when screen recording starts and disable it when finished if enabled in NexusBoard.\n- Prevent new notifications from waking the screen while locked; sound and haptics still follow current settings.",
+"useSpacing": true
+},
+{
+"class": "DepictionMarkdownView",
 "markdown": "### Version 7.1-4\n- Added call recording with KNBRecorder\n- Added option to save DEB packages from Sileo/Zebra\n- Added 4 background blur styles for Settings\n- Added option to hide the status bar on the Lock Screen\n- Fixed notification sound muting while listening to music and videos on iOS 17",
 "useSpacing": true
 },
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Version 7.1-3\n- Added 11 buttons to customize the Safari toolbar, including Downloads, Private / Normal toggle, Web Search, Paste and Search, Desktop / Mobile site toggle, Next and Previous tab groups, Extensions, two history-clearing options, and Quick Tools. Still up to 7 buttons selectable.\n- Control auto-opening tabs with Ask, Block, and Allow modes. Manage allowed domains, blocked domains, and blocked URLs. Safari shows a notification when a tab is blocked if enabled.\n- Added subtle haptic feedback when pressing keys on the system keyboard.\n- Added keyboard sound options with 3 built-in presets in Settings. Supports importing audio from Files in CAF, WAV, AIFF, and M4A formats up to 1 second long.\n- Fixed compatibility issues that could cause hangs after installing NexusBoard and respringing on some iOS 15 devices.\n- Fixed the VPN row flickering over the Wi-Fi row when opening Settings with Settings organization enabled on iOS 17",
+"markdown": "### Version 7.1-3\n- Added 11 buttons to customize the Safari toolbar, including Downloads, Private / Normal toggle, Web Search, Paste and Search, Desktop / Mobile site toggle, Next and Previous tab groups, Extensions, two history-clearing options, and Quick Tools. Still up to 7 buttons selectable.\n- Control auto-opening tabs with Ask, Block, and Allow modes. Manage allowed domains, blocked domains, and blocked URLs. Safari shows a notification when a tab is blocked if enabled.\n- Added subtle haptic feedback when pressing keys on the system keyboard.\n- Added keyboard sound options with 3 built-in presets in Settings. Supports importing audio from Files in CAF, WAV, AIFF, and M4A formats up to 1 second long.\n- Fixed compatibility issues that could cause hangs after installing NexusBoard and respringing on some iOS 15 devices.\n- Fixed the VPN row flickering over the Wi-Fi row when opening Settings with Settings organization enabled on iOS 17.",
 "useSpacing": true
 },
 {
