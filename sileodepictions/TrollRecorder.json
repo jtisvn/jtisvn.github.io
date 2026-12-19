@@ -1,40 +1,62 @@
 {
-"minVersion":"0.4",
-"headerImage":"https://jtisvn.github.io/coverimage/jtisvnrepo.png",
-"tintColor":"#6666FF",
-"tabs":[
+"minVersion": "0.3",
+"headerImage": "https://jtisvn.github.io/coverimage/jtisvnrepo.png",
+"tintColor": "#6666FF",
+"tabs": [
 {
-"tabname":"Giới thiệu",
-"views":[
+"tabname": "Giới thiệu",
+"views": [
 {
-"class":"DepictionScreenshotsView",
-"screenshots":[
+"class": "DepictionTabView",
+"tabs": [
 {
-"url":"https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/1.png",
-"accessibilityText":"Screenshot"
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
 },
 {
-"url":"https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/2.png",
-"accessibilityText":"Screenshot"
+"class": "DepictionSpacerView",
+"spacing": 10
 },
 {
-"url":"https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/3.png",
-"accessibilityText":"Screenshot"
+"markdown": "### TrollRecorder JB\n\n**Phiên bản jailbreak của TrollRecorder, giải pháp ghi âm toàn diện cho iOS.** Hỗ trợ ghi âm cuộc gọi điện thoại/FaceTime, ghi chú giọng nói, âm thanh hệ thống, phụ đề trực tiếp và trình chỉnh sửa ngay trong ứng dụng.\n\n> **Lưu ý trước khi sử dụng:** Tương thích iOS 15 - 26 (Dopamine, Dopamine RootHide, Relaxin RootHide, NathanLR, palera1n). Không cài song song bản TrollStore và bản jailbreak để tránh xung đột. Trên iPhone X trở xuống, các bản ghi quá dài có thể gặp lỗi mã hóa do phần cứng.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
 },
 {
-"url":"https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/4.png",
-"accessibilityText":"Screenshot"
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/1.png",
+"accessibilityText": "Screenshot 1"
 },
 {
-"url":"https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/5.png",
-"accessibilityText":"Screenshot"
+"url": "https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/2.png",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/3.png",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/4.png",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/5.png",
+"accessibilityText": "Screenshot 5"
 }
 ],
-"itemCornerRadius":0,
-"itemSize":"{185,400}"
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
 },
 {
-"markdown":"TrollRecorder\n\n- Tiện ích ghi âm cuộc gọi cho các ứng dụng của bạn.",
+"markdown": "- **Tính năng nổi bật:**\n\n- **Ghi âm đa năng & Phụ đề trực tiếp:** Tự động ghi âm cuộc gọi điện thoại và FaceTime, ghi chú giọng nói chất lượng cao, thu âm thanh hệ thống và hiển thị phụ đề trực tiếp theo thời gian thực.\n- **Chỉnh sửa, Quản lý & Bảo mật:** Cắt tỉa âm thanh ngay trong ứng dụng, tìm kiếm/sắp xếp dễ dàng và khóa bảo vệ bằng xác thực sinh trắc học.\n- **Đồng bộ & Phím tắt (iOS 16+):** Đồng bộ Google Drive, Dropbox, OneDrive cùng bộ thao tác và trình kích hoạt Phím tắt toàn diện.\n- **Tính năng Pro / Giấy phép trả phí:** Tự động khởi chạy sau khi khởi động lại/jailbreak, danh sách trắng/đen theo ứng dụng, sao lưu iCloud, Hover-ball Plus, ghi siêu dữ liệu vị trí và tùy chọn hậu kỳ.",
 "useSpacing": false,
 "class": "DepictionMarkdownView"
 },
@@ -95,7 +117,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "4/9/2025",
+"text": "04/09/2025",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -126,7 +148,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "17,3 MB",
+"text": "17.3 MB",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -153,58 +175,297 @@
 "class": "DepictionSpacerView"
 },
 {
-"class":"DepictionLabelView",
-"text":"Copyright © 2025 - 2030 by JTISVN",
-"textColor":"#999999",
-"fontSize":"10.0",
-"alignment":1
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### TrollRecorder JB\n\n**The jailbreak edition of TrollRecorder, an all-in-one recording solution for iOS.** Supports automatic phone and FaceTime call recording, voice memos, system audio, live transcripts, and in-app editing.\n\n> **Read before installing:** Supports iOS 15 - 26 (Dopamine, Dopamine RootHide, Relaxin RootHide, NathanLR, palera1n). Do not keep TrollStore and jailbreak builds installed together. On iPhone X and older, very long recordings may fail to encode due to hardware limits.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/1.png",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/2.png",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/3.png",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/4.png",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/TrollRecorder/Screenshots/5.png",
+"accessibilityText": "Screenshot 5"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Key Features:**\n\n- **Versatile Recording & Live Transcripts:** Automatically record phone and FaceTime calls, capture high-quality voice memos, record system audio, and view real-time transcripts.\n- **Editing, Management & Privacy:** Trim recordings in-app, organize and search easily, and protect access with biometric authentication.\n- **Cloud Sync & Shortcuts (iOS 16+):** Sync with Google Drive, Dropbox, and OneDrive, plus comprehensive Shortcuts actions and triggers.\n- **Pro / Paid License Features:** Auto-start after reboot/jailbreak, per-app whitelist/blacklist, iCloud backup, Hover-ball Plus, location metadata, and post-processing options.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Lessica",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Updated",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "September 4, 2025",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "2.10",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Size",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "17.3 MB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 15.0 - 18.3",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
 }
 ],
 "class": "DepictionStackView"
 },
 {
-"tabname":"Nhật ký thay đổi",
-"views":[
+"tabname": "Nhật ký thay đổi",
+"views": [
 {
-"class":"DepictionMarkdownView",
-"markdown":"### Phiên bản 2.10\n\n- Thêm ngôn nggữ Tiếng Việt\n\n- Hỗ trợ Rootless & Roothide Jailbreak"
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 2.10\n- Thêm ngôn ngữ Tiếng Việt\n- Hỗ trợ Rootless và RootHide Jailbreak.",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 2.10\n- Added Vietnamese localization\n- Added Rootless and RootHide jailbreak support.",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
 }
 ],
-"class":"DepictionStackView"
+"class": "DepictionStackView"
 },
 {
-"tabname":"Liên hệ Hỗ trợ",
-"views":[
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
 {
-"class":"DepictionTableButtonView",
-"title": "Paypal",
-"action": "https://paypal.me/HiuKitsudo"
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
 },
 {
-"class":"DepictionTableButtonView",
-"title": "Ủng hộ tôi một ly cà phê",
-"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
 },
 {
-"class":"DepictionTableButtonView",
-"title": "Nhóm Telegram",
-"action": "https://t.me/jailbreaktrolliossupport"
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
 },
 {
-"class":"DepictionTableButtonView",
+"class": "DepictionTableButtonView",
+"openExternal": true,
 "title": "Nhóm Facebook",
 "action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
 },
 {
-"class":"DepictionLabelView",
-"text":"Copyright © 2025 by JTISVN",
-"textColor":"#999999",
-"fontSize":"10.0",
-"alignment":1
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
 }
 ],
-"class":"DepictionStackView"
+"class": "DepictionStackView"
 }
 ],
-"class":"DepictionTabView"
+"class": "DepictionTabView"
 }
