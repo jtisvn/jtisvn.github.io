@@ -169,7 +169,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "19/12/2026",
+"text": "20/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -187,7 +187,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.1-5",
+"text": "7.2",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -395,7 +395,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "December 19, 2026",
+"text": "December 20, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -413,7 +413,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.1-5",
+"text": "7.2",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -476,6 +476,11 @@
 "class": "DepictionStackView",
 "tabname": "Tiếng Việt",
 "views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 7.2\n- Thêm ẩn riêng tab Tìm kiếm, tab Cho bạn, Người & Địa điểm, album tự tạo và thanh Năm / Tháng / Ngày.\n- Thêm nút Chọn tất cả khi chọn ảnh và video trong Thư viện.\n- Thêm tùy chọn tắt vuốt lên xem thông tin ảnh. Vẫn có thể chạm nút ⓘ để xem.\n- Thêm xác thực bằng Face ID, Touch ID hoặc mật mã khi mở ứng dụng Ảnh hoặc quay lại từ nền.\n- Thêm tắt tiếng khi quay video trong Camera.\n- Thêm Chặn mở và Cho phép mở vào menu khi nhấn giữ ứng dụng hoặc thư mục trên Màn hình chính.",
+"useSpacing": true
+},
 {
 "class": "DepictionMarkdownView",
 "markdown": "### Phiên bản 7.1-5\n- Sửa lỗi một số tính năng không hoạt động trên iOS 17.\n- Cải thiện tính năng ẩn trang Hôm nay khi vuốt nhanh giữa các trang.\n- Sửa lỗi chữ trên thanh trạng thái chồng lên thông báo và Dynamic Island.\n- Giảm độ trễ khi ẩn và hiện thông tin trên thanh trạng thái lúc mở và đóng Trung tâm điều khiển.\n- Bổ sung bản dịch còn thiếu và thêm tiếng Nhật, Hàn, Đức, Tây Ban Nha, Indonesia và Nga.\n- Thêm tùy chọn ẩn biểu tượng Tập trung trên thanh trạng thái mà không tắt chế độ Tập trung.\n- Thêm mức sử dụng CPU và dung lượng RAM trống trên thanh trạng thái.\n- Thêm mục Giao diện hiển thị để chỉnh riêng màu nền, màu chữ, độ trong suốt và bo góc cho lịch, tốc độ mạng, thông số pin, thời tiết và CPU & RAM.\n- Tùy chỉnh chiều rộng, chiều cao hoặc tự động điều chỉnh kích thước.\n- Thêm tùy chọn tìm vị trí hiện tại hoặc tìm thành phố. Có thể hiện địa điểm kèm nhiệt độ, tình trạng thời tiết hoặc cả hai, và ẩn dấu phân cách.\n- Thêm tùy chọn tắt hiệu ứng biểu tượng bay vào Màn hình chính.\n- Tối ưu lưu và khôi phục bố cục ứng dụng, giữ nguyên bản sao lưu cũ.\n- Thêm tùy chọn ẩn thanh cuộn dọc trong Cài đặt.\n- Thêm danh sách ứng dụng loại trừ khi đóng tất cả ứng dụng.\n- Thêm 4 chế độ khi tắt xem trước ảnh chụp màn hình gồm Hoàn toàn, Giữ tiếng, Rung nhẹ và Nháy sáng.\n- Tự động bật Không làm phiền khi bắt đầu ghi màn hình và tắt khi kết thúc nếu NexusBoard đã bật chế độ này.\n- Khi thiết bị đang khóa, thông báo mới không làm sáng màn hình. Âm thanh và rung vẫn theo cài đặt hiện có.",
@@ -1022,6 +1027,11 @@
 "class": "DepictionStackView",
 "tabname": "English",
 "views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 7.2\n- Added options to individually hide the Search tab, For You tab, People & Places, custom albums, and the Years / Months / Days bar.\n- Added a Select All button when selecting photos and videos in the Library.\n- Added an option to disable swiping up to view photo info. You can still tap the ⓘ button to view it.\n- Added Face ID, Touch ID, or passcode authentication when opening the Photos app or returning from the background.\n- Added an option to mute audio when recording video in the Camera app.\n- Added Block Opening and Allow Opening options to the menu when long-pressing an app or folder on the Home Screen.",
+"useSpacing": true
+},
 {
 "class": "DepictionMarkdownView",
 "markdown": "### Version 7.1-5\n- Fixed some features not working on iOS 17.\n- Improved hiding the Today View when swiping quickly between pages.\n- Fixed status bar text overlapping notifications and Dynamic Island.\n- Reduced delay when hiding and showing status bar info while opening and closing Control Center.\n- Filled in missing translations and added Japanese, Korean, German, Spanish, Indonesian, and Russian.\n- Added an option to hide the Focus icon on the status bar without turning off Focus mode.\n- Added CPU usage and free RAM on the status bar.\n- Added a Display Appearance section to customize background color, text color, opacity, and corner radius for calendar, network speed, battery stats, weather, and CPU & RAM.\n- Customize width, height, or auto-sizing.\n- Added options to detect current location or search for a city, show location with temperature, weather condition, or both, and hide separators.\n- Added an option to disable the icon-fly-in animation on the Home Screen.\n- Optimized app layout backup and restore while keeping existing backups.\n- Added an option to hide vertical scroll bars in Settings.\n- Added an app exclusion list for Close All Apps.\n- Added 4 modes when disabling screenshot previews: Full, Keep Sound, Haptic, and Flash.\n- Automatically enable Do Not Disturb when screen recording starts and disable it when finished if enabled in NexusBoard.\n- Prevent new notifications from waking the screen while locked; sound and haptics still follow current settings.",

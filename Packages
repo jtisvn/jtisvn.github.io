@@ -21342,6 +21342,48 @@ Depiction: http://jtisvn.github.io/depiction/InfiniteMedia.html
 SileoDepiction:  https://k37ios.pages.dev/info/sileodepictions/InfiniteMedia.json
 Icon: https://k37ios.pages.dev/assets/InfiniteMedia.png
 
+Package: com.jtisvn.infinitemedia
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Section: Tweaks
+Maintainer: JTISVN Repo
+Installed-Size: 664
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.jtisvn.infinitemedia_1.0.4_iphoneos-arm64.deb
+Size: 108932
+MD5sum: 459cca34e61af321c044984e5e9dbf49
+SHA1: 2540715dc4219ae484b46d394f107616610bdc9e
+SHA256: b215ad1d618d21121167c6ca75468665f241376f3db986309286d032f71efb8c
+SHA512: 56d56945f95b58f9c53212b42cf6f982a058a107e39c407860616a85dd056ab7ac3b24bfdbe12e12e45617633b20cdbb2d62d744b920ad606c946f6f48e5a1f8
+Homepage: https://jtisvn.github.io
+Description: Nâng cao trải nghiệm thư vuện Ảnh & Camera.
+Name: InfiniteMedia (Rootless)
+Author: Kitsudo
+Depiction: http://jtisvn.github.io/depiction/InfiniteMedia.html
+SileoDepiction: https://k37ios.pages.dev/info/sileodepictions/InfiniteMedia.json
+Icon: https://k37ios.pages.dev/assets/InfiniteMedia.png
+
+Package: com.jtisvn.infinitemedia
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Section: Tweaks
+Maintainer: JTISVN Repo
+Installed-Size: 664
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.jtisvn.infinitemedia_1.0.4_iphoneos-arm64e.deb
+Size: 107212
+MD5sum: b0574d15b4050a58855573ba08b11437
+SHA1: 463b8b4919e1030271f88b1a0cc893b4a5759883
+SHA256: 2681999163b65342bf6ffd6007c7998e698bdfd349de42e3a11c1ae8c0c9c726
+SHA512: 8ef1005ea6b48a34d28fc0fcbb0feda7e04b17dd280f435d8051adae9d77f4674fe0d60660572d5d978b97016eca60e028770e3406b04411b1c0e2b33a24f4f9
+Homepage: https://jtisvn.github.io
+Description: Nâng cao trải nghiệm thư vuện Ảnh & Camera.
+Name: InfiniteMedia (Roothide)
+Author: Kitsudo
+Depiction: http://jtisvn.github.io/depiction/InfiniteMedia.html
+SileoDepiction:  https://k37ios.pages.dev/info/sileodepictions/InfiniteMedia.json
+Icon: https://k37ios.pages.dev/assets/InfiniteMedia.png
+
 Package: com.jtisvn.iphoneduoicon
 Architecture: iphoneos-arm64e
 Version: 1.1.7
@@ -23777,19 +23819,19 @@ Icon: https://k37ios.pages.dev/assets/LockButtonCall.png
 
 Package: com.kitsudo.nexusboard
 Architecture: iphoneos-arm64
-Version: 7.1-5
+Version: 7.2
 Section: Tweaks
 Maintainer: Kitsudo
-Installed-Size: 16556
+Installed-Size: 16944
 Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport, uikittools
 Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april, com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
 Replaces: com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
-Filename: ./debs/com.kitsudo.nexusboard_7.1-5_iphoneos-arm64.deb
-Size: 5387736
-MD5sum: ac43ce2d3ed687fb5dc0f28e7928ea90
-SHA1: 4d2fc7e62a8ad7f9f966a4aa2f1faed3bccb8bdd
-SHA256: ecd1444d350eac8dadbdc18bb27d374c010cbca4ef970a5c0a9f78ca65b4a1d3
-SHA512: 369265c8a04aa91a113e88767c8b5f880c949530a17f0632044d307f8c81a0486ecef29e5f29b59705497385d7ed056c4a1cfb0617c2dfb14f023bbad5fdc20f
+Filename: ./debs/com.kitsudo.nexusboard_7.2_iphoneos-arm64.deb
+Size: 5428492
+MD5sum: 9c836ddd14f7858c6a1458d4045ea535
+SHA1: 8ea1d76255ef4af2ce0b385918e22cdaea699833
+SHA256: 519c842685e0ab2bd8546db646fbd390e02762dc1d99d3d3d43732e8a8f34b89
+SHA512: 422f00abd596f0894d9615f284c098b578bc4acb12636f8d73bd8fc2d0d460dc3632b624d3b0c06089c6a9828b446fce8f0385ec2dd3918ccfcf956eb4ca5c25
 Homepage: https://jtisvn.github.io/
 Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
  Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
@@ -23801,20 +23843,20 @@ Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
 
 Package: com.kitsudo.nexusboard
 Architecture: iphoneos-arm64e
-Version: 7.1-5
+Version: 7.2
 Section: Tweaks
 Maintainer: Kitsudo
-Installed-Size: 16556
+Installed-Size: 16944
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport, uikittools
 Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april, com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
 Replaces: com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
-Filename: ./debs/com.kitsudo.nexusboard_7.1-5_iphoneos-arm64e.deb
-Size: 5380512
-MD5sum: fd58c304cb2e807ecc019d8e95ca8d8a
-SHA1: 7ccf772905a644f28c369bdc7a13b5787d2a0d59
-SHA256: 359464ac0bc52da77663539c2079b4921d2e545097a6746eaabb14e9b5d32fb1
-SHA512: e39d2d26ff68c266c22d65edbae1df58cbe21a899759283baffbad7a8bae68ecdc06ed6405452608da59a35d07291c848d14a1e062d4475201a3c50caff5c7e5
+Filename: ./debs/com.kitsudo.nexusboard_7.2_iphoneos-arm64e.deb
+Size: 5417776
+MD5sum: 6a42a2513e96633c61bb20a1b026098f
+SHA1: 319b92eb408eed280a71c8dd2b19241856a9ffb2
+SHA256: 07117d36d9e81e5a9b98b6bee24690830fea092a4ab043db385e463f45271762
+SHA512: ea2db9e70e32dc57f79ba8965b7079c12342dbdf06d60db8b6605261b5f73f09e35a954781e8f924c7e85c5bf07476b5ca4a55ff49436f375c24127b0f5f5fb3
 Homepage: https://jtisvn.github.io/
 Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
  Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
