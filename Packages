@@ -22605,6 +22605,47 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/SolidGlass27.json
 Depiction: https://jtisvn.github.io/depictions/SolidGlass27.html
 Icon: https://jtisvn.github.io/sectionIcons/SolidGlass27.png
 
+Package: com.jtisvn.solo
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: OaksTheAwesome
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.oakstheawesome.solo
+Filename: ./debs/com.jtisvn.solo_1.0.2_iphoneos-arm64.deb
+Size: 425732
+MD5sum: 32ce659b23d4833c4f073ee4b493b8de
+SHA1: 6b6fe073074c3c8e0cf90487da0cca2e2c850157
+SHA256: 1d1548e6b7a068797b827f8a974a310fb6cabc5ccbeb9ee2ff5a1011448e7a99
+SHA512: a2b3aa807cde659da8fbe51773d4ad57d8f19835d95861cf1b7fa832f98c834dc78b77af28f42b9e0d3595c25ed7bfea0e42b855779ce7e75b0f16333c310d7a
+Description: Tùy chỉnh giao diện người dùng lấy cảm hứng từ iPhone Duo.
+Name: Solo (Rootless)
+Author: OaksTheAwesome
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Solo.json
+Depiction: http://jtisvn.github.io/depiction/Solo.html
+Icon: https://jtisvn.github.io/sectionIcons/Solo.png
+
+Package: com.jtisvn.solo
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: OaksTheAwesome
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.oakstheawesome.solo
+Filename: ./debs/com.jtisvn.solo_1.0.2_iphoneos-arm64e.deb
+Size: 417284
+MD5sum: 73d627c905c64c602fcc6ebbec0feb21
+SHA1: 154af125855f75b248cac59b7018c94094f86e27
+SHA256: 960094ab896784fab3e432e9cdb001591c339bfe5e733e11ea3275061ad12c4c
+SHA512: 08d4ed098efc57fd5cff4b56889b65a46b20386c2d67613d3ab37767eedf71d425b932f641edc7be941c9bd2bde037deea7f559276264b4325f6045f09ebb34a
+Description: Tùy chỉnh giao diện người dùng lấy cảm hứng từ iPhone Duo.
+Name: Solo (Roothide)
+Author: OaksTheAwesome
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Solo.json
+Depiction: http://jtisvn.github.io/depiction/Solo.html
+Icon: https://jtisvn.github.io/sectionIcons/Solo.png
+
 Package: com.jtisvn.switchicon
 Architecture: iphoneos-arm64
 Version: 5.2.0-131
@@ -33248,41 +33289,43 @@ Author: Ethan Whited
 
 Package: xyz.cypwn.trapp
 Architecture: iphoneos-arm64
-Version: 4.8-3683k
+Version: 4.8.2-3712k
 Section: Applications
 Maintainer: CyPwn
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
 Conflicts: wiki.qaq.trapp.jb
-Filename: ./debs/xyz.cypwn.trapp_4.8-3683k_iphoneos-arm64.deb
-Size: 15422612
-MD5sum: 0d607c56baaa26e04cea3b680d889398
-SHA1: feb81a1ad7b0d267f6bdb8b2b935894357d5a3e6
-SHA256: dba0446d9eb83cae61902829c928d123199e09f413d6c379d6e946df0cd1dbeb
-SHA512: 9aa8618233968ed20976923364ecfaa4926c483f9e181c07dc5f01b5f8f9f5d215076a114ae1ca57f248467f7e46dfc3034a2240fe47b0eaea8bb439874c5446
+Filename: ./debs/xyz.cypwn.trapp_4.8.2-3712k_iphoneos-arm64.deb
+Size: 15449524
+MD5sum: f9aab8bc35e526c7898939b9a307eb90
+SHA1: 3ba29bacc71c17d9a64f5ff392e4559b0ebfebb5
+SHA256: 798602d942dcccf23bc0700f1f63be0a0c907704287a7ddf1629978353421da7
+SHA512: 762dd8ec33118c379fb9edd2e94ade9abd189f1880b1fbb9771480ef649516efc8abcb3d8f291e69192a48ef5e44ef41f65bc2c800c02a90f8e274d56715f489
 Description: Record your phone calls like never before.
-Icon: https://jtisvn.github.io/sectionIcons/TrollRecorder.png
 SileoDepiction: https://jtisvn.github.io/sileodepictions/TrollRecorder.json
-Name: TrollRecorder JB (Rootless)
+Depiction: http://jtisvn.github.io/depiction/TrollRecorder.html
+Icon: https://jtisvn.github.io/sectionIcons/TrollRecorder.png
+Name: TrollRecorder JB (Rootless)
 Author: Lessica
 
 Package: xyz.cypwn.trapp
 Architecture: iphoneos-arm64e
-Version: 4.8-3683k
+Version: 4.8.2-3712k
 Section: Applications
 Maintainer: CyPwn
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
 Conflicts: wiki.qaq.trapp.jb
-Filename: ./debs/xyz.cypwn.trapp_4.8-3683k_iphoneos-arm64e.deb
-Size: 15426516
-MD5sum: f62b1dbfd24320c1c7d9fae08ee95be3
-SHA1: 7e4a4ae2d250c1cee0745f4bd15b2a3163aac43b
-SHA256: 4c4542a45e8d50d22e4802dc6c799ad8d69ff63db306272c767a85af9b1b3b97
-SHA512: 3e36cd2adb5f63b785bf14cc0d0a8cbb3fca8e9c8a21966ffc8a6269eea6a0ce92d253c5189ecc62a7774db507336ec555a1426060b10f4f157a7b2ae999f805
+Filename: ./debs/xyz.cypwn.trapp_4.8.2-3712k_iphoneos-arm64e.deb
+Size: 15448812
+MD5sum: 2b703190be351d2ea328a0b2ba94d08f
+SHA1: 7d23519bb6381b1b28848093aef322db68d37c7c
+SHA256: a886fd9ad2f16551b642b66a2429270bd93159ceca39f6741abb67c6e7ad1c31
+SHA512: 9ca41fd52c9316492af5c0f8f1cae2491190391e158a07c1c9108c7ea6a5b7d3eb47c18c1d4604389fc8cacf35394565577ce1ab6323f69fba981ecef8922063
 Description: Record your phone calls like never before.
-Icon: https://jtisvn.github.io/sectionIcons/TrollRecorder.png
 SileoDepiction: https://jtisvn.github.io/sileodepictions/TrollRecorder.json
-Name: TrollRecorder JB (Roothide)
+Depiction: http://jtisvn.github.io/depiction/TrollRecorder.html
+Icon: https://jtisvn.github.io/sectionIcons/TrollRecorder.png
+Name: TrollRecorder JB (Roothide)
 Author: Lessica
 
 Package: xyz.cypwn.xinam1ne
