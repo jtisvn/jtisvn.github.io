@@ -1,6 +1,6 @@
 {
 "minVersion": "0.3",
-"headerImage": "https://k37ios.pages.dev/banner/banner.png",
+"headerImage": "https://k37ios.pages.dev/banner/InfiniteMedia.png",
 "tintColor": "#FFFF00",
 "tabs": [
 {
@@ -117,7 +117,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "27/07/2026",
+"text": "20/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -135,7 +135,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.3",
+"text": "1.0.4",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -161,7 +161,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "15.x - 16.x",
+"text": "15.x - 17.x",
 "fontWeight": "semibold",
 "fontSize": 17,
 "usePadding": false

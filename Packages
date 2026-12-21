@@ -21347,20 +21347,20 @@ Architecture: iphoneos-arm64
 Version: 1.0.4
 Section: Tweaks
 Maintainer: JTISVN Repo
-Installed-Size: 664
+Installed-Size: 1232
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: ./debs/com.jtisvn.infinitemedia_1.0.4_iphoneos-arm64.deb
-Size: 108932
-MD5sum: 459cca34e61af321c044984e5e9dbf49
-SHA1: 2540715dc4219ae484b46d394f107616610bdc9e
-SHA256: b215ad1d618d21121167c6ca75468665f241376f3db986309286d032f71efb8c
-SHA512: 56d56945f95b58f9c53212b42cf6f982a058a107e39c407860616a85dd056ab7ac3b24bfdbe12e12e45617633b20cdbb2d62d744b920ad606c946f6f48e5a1f8
+Size: 509144
+MD5sum: a502ffafb2ba8d3336a4ba698b02c5dd
+SHA1: 7b6339285b8b15058288de7aa0cc7b3581ce904a
+SHA256: f24b319f821d0d3078215942b8146197d6339e093387a877d95dcbda91da64e2
+SHA512: 12ef4bfbfab63c78d736fc15cb88b795ab998b9a93d0feeaa402aaebbac3519a26eec7545c74cebc15ebcf3a78dc7ed4d4ffd06f4b6ac9a6fad0ed0e2601355c
 Homepage: https://jtisvn.github.io
-Description: Nâng cao trải nghiệm thư vuện Ảnh & Camera.
+Description: Tùy chỉnh Thư viện Ảnh, Camera và tính năng chụp màn hình.
 Name: InfiniteMedia (Rootless)
 Author: Kitsudo
 Depiction: http://jtisvn.github.io/depiction/InfiniteMedia.html
-SileoDepiction: https://k37ios.pages.dev/info/sileodepictions/InfiniteMedia.json
+SileoDepiction:  https://k37ios.pages.dev/info/sileodepictions/InfiniteMedia.json
 Icon: https://k37ios.pages.dev/assets/InfiniteMedia.png
 
 Package: com.jtisvn.infinitemedia
@@ -21368,16 +21368,16 @@ Architecture: iphoneos-arm64e
 Version: 1.0.4
 Section: Tweaks
 Maintainer: JTISVN Repo
-Installed-Size: 664
+Installed-Size: 1200
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: ./debs/com.jtisvn.infinitemedia_1.0.4_iphoneos-arm64e.deb
-Size: 107212
-MD5sum: b0574d15b4050a58855573ba08b11437
-SHA1: 463b8b4919e1030271f88b1a0cc893b4a5759883
-SHA256: 2681999163b65342bf6ffd6007c7998e698bdfd349de42e3a11c1ae8c0c9c726
-SHA512: 8ef1005ea6b48a34d28fc0fcbb0feda7e04b17dd280f435d8051adae9d77f4674fe0d60660572d5d978b97016eca60e028770e3406b04411b1c0e2b33a24f4f9
+Size: 507624
+MD5sum: 9789d377c6d798e4676f8a26d04b4376
+SHA1: b52a291e19ad21ad479f43139499933af30f4d2a
+SHA256: 3936fe99f6bd96b648543a63f3edc5eeef3215198b7be27e1f59d9ddd7500045
+SHA512: 3e05d2862fb58b92fca4e4f79c01e28b4b0c49656cbad7baf22bf694089a4c907e660dba268cbb8979355bad69ffe6dc8d659a533fa0f06c98a8eb420b5a4f55
 Homepage: https://jtisvn.github.io
-Description: Nâng cao trải nghiệm thư vuện Ảnh & Camera.
+Description: Tùy chỉnh Thư viện Ảnh, Camera và tính năng chụp màn hình.
 Name: InfiniteMedia (Roothide)
 Author: Kitsudo
 Depiction: http://jtisvn.github.io/depiction/InfiniteMedia.html
