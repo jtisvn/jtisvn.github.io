@@ -169,7 +169,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "20/12/2026",
+"text": "22/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -187,7 +187,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.2",
+"text": "7.3",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -395,7 +395,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "December 20, 2026",
+"text": "December 22, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -413,7 +413,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.2",
+"text": "7.3",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -476,6 +476,11 @@
 "class": "DepictionStackView",
 "tabname": "Tiếng Việt",
 "views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 7.3\n- Thêm tùy chọn dọn bộ nhớ đệm cho từng ứng dụng qua 3D Touch và dọn hàng loạt qua tác vụ\n- Thêm tùy chỉnh cử chỉ với nhiều tác vụ khác nhau.",
+"useSpacing": true
+},
 {
 "class": "DepictionMarkdownView",
 "markdown": "### Phiên bản 7.2\n- Thêm ẩn riêng tab Tìm kiếm, tab Cho bạn, Người & Địa điểm, album tự tạo và thanh Năm / Tháng / Ngày.\n- Thêm nút Chọn tất cả khi chọn ảnh và video trong Thư viện.\n- Thêm tùy chọn tắt vuốt lên xem thông tin ảnh. Vẫn có thể chạm nút ⓘ để xem.\n- Thêm xác thực bằng Face ID, Touch ID hoặc mật mã khi mở ứng dụng Ảnh hoặc quay lại từ nền.\n- Thêm tắt tiếng khi quay video trong Camera.\n- Thêm Chặn mở và Cho phép mở vào menu khi nhấn giữ ứng dụng hoặc thư mục trên Màn hình chính.",
@@ -1027,6 +1032,11 @@
 "class": "DepictionStackView",
 "tabname": "English",
 "views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 7.3\n- Added per-app cache clearing via 3D Touch and batch clearing through actions\n- Added gesture customization with multiple actions.",
+"useSpacing": true
+},
 {
 "class": "DepictionMarkdownView",
 "markdown": "### Version 7.2\n- Added options to individually hide the Search tab, For You tab, People & Places, custom albums, and the Years / Months / Days bar.\n- Added a Select All button when selecting photos and videos in the Library.\n- Added an option to disable swiping up to view photo info. You can still tap the ⓘ button to view it.\n- Added Face ID, Touch ID, or passcode authentication when opening the Photos app or returning from the background.\n- Added an option to mute audio when recording video in the Camera app.\n- Added Block Opening and Allow Opening options to the menu when long-pressing an app or folder on the Home Screen.",

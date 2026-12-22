@@ -154,60 +154,18 @@ Author: Evelyn
 Icon: https://ellekit.space/logos/logo.png
 
 Package: com.shajon.fbplus
-Architecture: iphoneos-arm64e
-Version: 1.1.1
-Section: Tweaks
-Maintainer: S. SHAJON
-Installed-Size: 1684
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.1.1-roothide.deb
-Size: 711712
-MD5sum: f0b3c92eda184c33ce55db3677927f4e
-SHA1: 3a7be820b1ebdb7e7107af5af54c3fdaa7d63b09
-SHA256: 69d3a757586585fe1f9f885677a52d407342346c3b776a8fbef48e9c76edc802
-SHA512: 71f1f387229e5cd9987829f84ad12e10f9bb0920019e9c0c9d5597749c32453aeab7ac09bc378a9482a8d0254e71b7920310325dc45076e1203c42d9fbc95f7c
-Description: Browse stories privately, confirm before liking, and quieten the feed.
-Tag: role::hacker
-Name: Facebook Plus (Roothide)
-Author: S. SHAJON
-SileoDepiction: https://jtisvn.github.io/sileodepictions/FacebookPlus.json
-Depiction: http://jtisvn.github.io/depiction/FacebookPlus.html
-Icon: https://jtisvn.github.io/sectionIcons/FacebookPlus.png
-
-Package: com.shajon.fbplus
 Architecture: iphoneos-arm64
-Version: 1.1.1
+Version: 1.1.4
 Section: Tweaks
 Maintainer: S. SHAJON
-Installed-Size: 1684
+Installed-Size: 2152
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.1.1-rootless.deb
-Size: 711336
-MD5sum: 73ee031dcfa869d1a3da467bf94476df
-SHA1: 9048379aa84732e6b45994cbf91a5652c3771cde
-SHA256: f12ad88422f9482c22b5ab002b9509b3062ca5db997aab10f6c129b7272ffab4
-SHA512: 98ee7c1f7a8c163f66912434c589895831b3efe3d29a0bdb5fee14669d232e1f75aabc53ae4e9ea848bb2efc20fdf11d3a9a25d927c8d071de5e2ffa4f5b4611
-Description: Browse stories privately, confirm before liking, and quieten the feed.
-Tag: role::hacker
-Name: Facebook Plus (Rootless)
-Author: S. SHAJON
-SileoDepiction: https://jtisvn.github.io/sileodepictions/FacebookPlus.json
-Depiction: http://jtisvn.github.io/depiction/FacebookPlus.html
-Icon: https://jtisvn.github.io/sectionIcons/FacebookPlus.png
-
-Package: com.shajon.fbplus
-Architecture: iphoneos-arm64
-Version: 1.1.3
-Section: Tweaks
-Maintainer: S. SHAJON
-Installed-Size: 2096
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.1.3-rootfull-Debug.deb
-Size: 830034
-MD5sum: 1c776a7a043f127857026e4f8bc4bc88
-SHA1: e6db3ab1b159568b334ca44c17a645f1c26848ee
-SHA256: ed022d7895c98718ceab190fa3738b175d31fd9443fd8dc790b7b35e2d8df68c
-SHA512: 61923f88577860c141cb5205d1a24cfa60b56489627c231e27b1cad767f583eb4efd02c69c82ed14ee547689c6369a3826eac1a6902ab1775bae94867959c4a1
+Filename: ./debs/Facebook-Plus-v1.1.4-rootfull.deb
+Size: 840378
+MD5sum: 4030d40f5e80dcb4daaf5b31029fa6ea
+SHA1: 4256c0e4d053ed9f01e91fb2700e684b7bd69227
+SHA256: 5f3a6205db6e0626062a9cff758966ab20bf1a421594d42b7681a4839c2afa60
+SHA512: 8898f204203e7ea2dc86d8f61e993dfb4a5d8aa291330cf2f367216d579c5140e63c95fee8e350b5487b501fe9572276c6d564ed795c50c253eff65d6722f3da
 Description: Browse stories privately, confirm before liking, and quieten the feed.
 Tag: role::hacker
 Name: Facebook Plus
@@ -215,17 +173,17 @@ Author: S. SHAJON
 
 Package: com.shajon.fbplus
 Architecture: iphoneos-arm64e
-Version: 1.1.3
+Version: 1.1.4
 Section: Tweaks
 Maintainer: S. SHAJON
-Installed-Size: 2096
+Installed-Size: 2152
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.1.3-roothide-Debug.deb
-Size: 829864
-MD5sum: 3d445ad29278b45dfc0b5f3ce544e642
-SHA1: a3c3ea0e291772346ec799b5a3355ccbefb19ef3
-SHA256: 2b5ef25ea96743bedcf922259b43458b27c31f6fb3478ebee251e7b1ba32be11
-SHA512: e068714ee327a9b0ee446dcf90540ea77933b36c0203e73e3d8ae3166ab14f19804fad915f0a2faa2ffa716ca2027e65b7a7989473d2dc51ed79d63f05c25431
+Filename: ./debs/Facebook-Plus-v1.1.4-roothide.deb
+Size: 840100
+MD5sum: 920802c9f0177404e312e92a5b797747
+SHA1: 09f50b98b57fec5364ab162e3fec3227b261bc89
+SHA256: d5dd30b76c893a495575bcc0fbbe4a0984b6680846d1788c97794fa29741b17b
+SHA512: 524db8c3fb26a8bd86d5456d5a45e1398b410fe02a41c854d29e247b3618d3c567b4ac85ebc80fe964d52efa64c5d4d87ed4f93ebd5fc18fd552e0c0cebe202f
 Description: Browse stories privately, confirm before liking, and quieten the feed.
 Tag: role::hacker
 Name: Facebook Plus (Roothide)
@@ -236,17 +194,17 @@ Icon: https://jtisvn.github.io/sectionIcons/FacebookPlus.png
 
 Package: com.shajon.fbplus
 Architecture: iphoneos-arm64
-Version: 1.1.3
+Version: 1.1.4
 Section: Tweaks
 Maintainer: S. SHAJON
-Installed-Size: 2096
+Installed-Size: 2152
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/Facebook-Plus-v1.1.3-rootless-Debug.deb
-Size: 831172
-MD5sum: 1625fc02d1e970599f407bededde2b18
-SHA1: 37af3deeb4d0b9e1377be2bfcb0b431e13787f3a
-SHA256: 828396c0904779797b8ed6eb9ca4e9531e85735423725bb6898f275774d33a10
-SHA512: 05d5ae438f5276997ff8bd333ebfed3bfbb27320613bbb6f04fb640d39f49c085aab61bd18fe484758884b7567017bd6947b69b45995671060e33be5154418fe
+Filename: ./debs/Facebook-Plus-v1.1.4-rootless.deb
+Size: 840048
+MD5sum: 6592b154d3f43763d840bbdf6538e843
+SHA1: 13a30d3b802a86537c391e7a41ae1d8edf562c39
+SHA256: 4ff33ec3a8b2270003969513309d59dc9f3fd31896ca691a1b129abf97fb6ba9
+SHA512: b1578f620d0fa5d3ea9af5f66a7866e306f096ed790d3be6ce8ef5581c22dc228ff7915659b6095aaf7224abf71cba1e9c39f581e3675dd49d6f202a5e6697cc
 Description: Browse stories privately, confirm before liking, and quieten the feed.
 Tag: role::hacker
 Name: Facebook Plus (Rootless)
@@ -308,6 +266,48 @@ SHA512: 1e5de6aeb2fe97bd9b6e9730778aa97e73f54ca81d16caf61fd2b7c3550ed3200af92695
 Description: Support for legacy arm64e ABI in iOS 15.0+
 Name: Legacy arm64e Support
 Author: Nightwind
+
+Package: com.shajon.msgplus
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: Tweaks
+Maintainer: S. SHAJON
+Installed-Size: 808
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/Messenger-Plus-v1.0.3-roothide.deb
+Size: 273224
+MD5sum: a5f14c9142b3521dc7fe15885647ce91
+SHA1: f2814942ace4e6c12c74a7149388c21b236431f9
+SHA256: c38f41ed9d1392c22d9484e0bddda3cab89f2e641491f50ffe70025c42138be6
+SHA512: 3126773b69700a1e991197f3b8ab5d0ce0d46bd8f056b81565c0eb6b05ff263ffe393bd1f4ee86fb02dc9fcef4a90ac1cdb97a8667e65391233605a9a9eb83ea
+Description: Unlock view-once media, download photos & videos, go anonymous in stories, and reshape Messenger's chrome.
+Tag: role::hacker
+Name: Messenger Plus (Roothide)
+Author: S. SHAJON
+SileoDepiction: https://jtisvn.github.io/sileodepictions/MessengerPlus.json
+Depiction: http://jtisvn.github.io/depiction/MessengerPlus.html
+Icon: https://jtisvn.github.io/sectionIcons/MessengerPlus.png
+
+Package: com.shajon.msgplus
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Section: Tweaks
+Maintainer: S. SHAJON
+Installed-Size: 808
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/Messenger-Plus-v1.0.3-rootless.deb
+Size: 273160
+MD5sum: 4d3356e1a36e150973181d678c863135
+SHA1: f302ab51e5384b7db24b850323e8c6d637d5e271
+SHA256: 47c3f292edb1e6253ba08ca5d1376d748e70eff56921a509c6771cef3cb3d521
+SHA512: 36a67a661f6b52227daaadedb6b964364f358e061efa0e903a92c2fd14e1be3d464384cea60b97d4d18629a6bdc81953c91acd48c2a6ab986a7c164a859dedb8
+Description: Unlock view-once media, download photos & videos, go anonymous in stories, and reshape Messenger's chrome.
+Tag: role::hacker
+Name: Messenger Plus (Rootless)
+Author: S. SHAJON
+SileoDepiction: https://jtisvn.github.io/sileodepictions/MessengerPlus.json
+Depiction: http://jtisvn.github.io/depiction/MessengerPlus.html
+Icon: https://jtisvn.github.io/sectionIcons/MessengerPlus.png
 
 Package: com.jtis.modern6
 Architecture: all
@@ -23860,19 +23860,19 @@ Icon: https://k37ios.pages.dev/assets/LockButtonCall.png
 
 Package: com.kitsudo.nexusboard
 Architecture: iphoneos-arm64
-Version: 7.2
+Version: 7.3
 Section: Tweaks
 Maintainer: Kitsudo
-Installed-Size: 16944
+Installed-Size: 17500
 Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport, uikittools
 Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april, com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
 Replaces: com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
-Filename: ./debs/com.kitsudo.nexusboard_7.2_iphoneos-arm64.deb
-Size: 5428492
-MD5sum: 9c836ddd14f7858c6a1458d4045ea535
-SHA1: 8ea1d76255ef4af2ce0b385918e22cdaea699833
-SHA256: 519c842685e0ab2bd8546db646fbd390e02762dc1d99d3d3d43732e8a8f34b89
-SHA512: 422f00abd596f0894d9615f284c098b578bc4acb12636f8d73bd8fc2d0d460dc3632b624d3b0c06089c6a9828b446fce8f0385ec2dd3918ccfcf956eb4ca5c25
+Filename: ./debs/com.kitsudo.nexusboard_7.3_iphoneos-arm64.deb
+Size: 5538268
+MD5sum: 1be27d0bcfb0fe550222fabdf596c52b
+SHA1: 1b70f8a6e7c386f9f9d7859fccd5ec57d3c88a2e
+SHA256: d8131c8c3cfd4a59fa384de7fef2bd8c03a3ef14042b80bd604691177e9bafae
+SHA512: 588a0c6903e5f5fcb482e30f05445f0023981eedc8f038a43e886d9a2288059b0a6d078a984b6e6820b9c211ebe6ee725a2230d1820273bd24a0e7883ada3f14
 Homepage: https://jtisvn.github.io/
 Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
  Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.
@@ -23884,20 +23884,20 @@ Icon: https://jtisvn.github.io/sectionIcons/NexusBoard.png
 
 Package: com.kitsudo.nexusboard
 Architecture: iphoneos-arm64e
-Version: 7.2
+Version: 7.3
 Section: Tweaks
 Maintainer: Kitsudo
-Installed-Size: 16944
+Installed-Size: 17500
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis, firmware (>= 15.0), com.opa334.ccsupport, uikittools
 Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe, com.jtisvn.lunartimebar, com.den.locktouchx, com.bvn.lunartime, com.bvn.ghostboard.rl, com.bvn.ghostboard, com.bvn.infobattery, com.bvn.infobattery-r2, me.luki.april, com.jtis.april, com.bienvannhat.april, com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
 Replaces: com.kitsudo.knbrecorder, com.kitsudo.nexuscalltest, com.kitsudo.debsnb, com.kitsudo.knbdebsave
-Filename: ./debs/com.kitsudo.nexusboard_7.2_iphoneos-arm64e.deb
-Size: 5417776
-MD5sum: 6a42a2513e96633c61bb20a1b026098f
-SHA1: 319b92eb408eed280a71c8dd2b19241856a9ffb2
-SHA256: 07117d36d9e81e5a9b98b6bee24690830fea092a4ab043db385e463f45271762
-SHA512: ea2db9e70e32dc57f79ba8965b7079c12342dbdf06d60db8b6605261b5f73f09e35a954781e8f924c7e85c5bf07476b5ca4a55ff49436f375c24127b0f5f5fb3
+Filename: ./debs/com.kitsudo.nexusboard_7.3_iphoneos-arm64e.deb
+Size: 5532344
+MD5sum: 8ba2a40fb994ded3f4db7d2e42ef8dea
+SHA1: 0ddd6c08b11a984e4a5cf6634054345587ec7994
+SHA256: 5b25b9a52b2536c914aad58b9740554eb33223155496ada8040e7cf14f019173
+SHA512: 113b67ea35374b93ebbbf01a6a43ff32d6757dc75d700a1294220f46b3df5f6c888a0df3c8404f426dea8faf3877ed61a1625e65b37161b69d16b5368b8d617f
 Homepage: https://jtisvn.github.io/
 Description: An all-in-one iOS customization tweak for the Lock Screen, Home Screen, Control Center, and more.
  Tweak tùy chỉnh giao diện iOS tất cả trong một cho Màn hình khóa, Màn hình chính, Trung tâm điều khiển và nhiều mục khác.

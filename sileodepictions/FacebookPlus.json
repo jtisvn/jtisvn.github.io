@@ -109,7 +109,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "11/12/2026",
+"text": "22/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -127,7 +127,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.1.3",
+"text": "1.1.4",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -275,7 +275,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "December 11, 2026",
+"text": "December 22, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -293,7 +293,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.1.3",
+"text": "1.1.4",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -358,7 +358,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 1.1.3\n- Mới: Hiển thị đầy đủ nội dung thông báo trên bản cài sideload thay vì thông báo chung chung\n- Mới: Sắp xếp thông báo mới nhất lên đầu, hiển thị toàn bộ danh sách (bỏ nút Xem thông báo trước đó) và thêm trang chẩn đoán lỗi thông báo\n- Mới: Hỗ trợ Hình trong hình (PiP) cho Reels, giữ video phát khi mở Trung tâm điều khiển, chế độ Reels toàn màn hình và quản lý âm thanh không làm ngắt nhạc nền từ app khác\n- Mới: Mặc định mở Tất cả bình luận, giao diện chọn icon dạng lưới, làm mới thẻ menu tweak và ẩn khảo sát trên trình phát Reels mới\n- Sửa lỗi: Khôi phục 8 bộ lọc bảng tin bị vô hiệu hóa (Threads, gợi ý kết bạn, trang/nhóm gợi ý, khảo sát, Stories giữa bảng tin...)\n- Sửa lỗi: Khắc phục lỗi Dark Mode gốc của Facebook không lưu trạng thái, lỗi crash khi dùng PiP Reels, lỗi trang thông báo bị trống/chậm khi mở app và lỗi thanh bình luận che tên tác giả Reel (#33)\n- Cải tiến: Tăng tốc độ mở app, hoàn thiện dịch thuật 354 chuỗi ngôn ngữ và bật mặc định dải sáng chuẩn cho video HDR.",
+"markdown": "### Phiên bản mới\n- Reels: Toàn màn hình lấp đầy màn hình, chạm ẩn giao diện trình phát, giữ nguyên vị trí tab Reels và xóa thẻ khảo sát trên Reel.\n- Quyền riêng tư: Chặn telemetry (mặc định), không gửi lịch sử xem Reels (mặc định) và ẩn trạng thái chụp/quay màn hình.\n- Bảng tin: Xóa bài gợi ý hoạt động đúng (mặc định), ẩn bài AI, giữ vị trí cuộn, ẩn bài đã xem trong phiên, không tự làm mới khi quay lại và chặn quảng cáo trong video.\n- Sửa lỗi: Reel chạy nền không chiếm Dynamic Island, hết nháy thanh tab khi vuốt Reel, nút Ẩn hoạt động ngay, hết lỗi trống bảng tin khi mở đầu, mở Tất cả bình luận an toàn hơn, gộp 2 thông báo thành 1 và cảnh báo sai bundle ID.\n- Cải tiến: Bản debug có hậu tố -debug để tránh cài nhầm, nhật ký lỗi bản release chi tiết hơn nhưng vẫn bảo mật nội dung thông báo và tài khoản.",
 "useSpacing": true
 },
 {
@@ -380,7 +380,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Version 1.1.3\n- New: Notifications arrive with full text on sideloaded builds instead of generic placeholder banners\n- New: Sort notifications newest-first, unfold the full list (removing the \"See previous notifications\" button), and add a notifications diagnostics page\n- New: Picture-in-Picture for Reels, keep Reels playing when pulling down Control Center, Full Screen Reels mode, and smart audio focus so scrolling doesn't pause music from other apps\n- New: Open comments on All comments by default, grid layout for app icons, redesigned tweak menu card, and hide survey cards in the new Reels viewer\n- Fixes: Restored 8 broken feed filters (Threads, People You May Know, suggested pages/groups, surveys, in-feed Stories, etc.)\n- Fixes: Fixed Facebook's Dark Mode toggle not sticking, Reels PiP crashes, empty/slow notification loads on launch, and Reel author names hidden behind the comment bar (#33)\n- Improvements: Faster app launch, full localization for all 354 strings, and Standard range enabled by default for HDR reels.",
+"markdown": "### Version new\n- Reels: Full-screen fills the display, single tap hides player chrome, keeps Reels tab position, and removes the Reel survey card.\n- Privacy: Block telemetry (on by default), Do Not Send Watch History (on by default), and hide screenshot/screen recording detection.\n- Feed: Remove Recommendations works properly (on by default), Hide AI Posts, Keep Your Place, Hide Posts You Have Seen in session, Do Not Refresh On Return, and block in-video ads.\n- Fixes: Background Reels no longer take over Dynamic Island, tab bar stops flashing in Full Screen Reels, Hide works on the current Reel, no empty feed on first open, safer All comments default, one notification instead of two, and wrong-identifier warning.\n- Improvements: Debug builds end with -debug to prevent accidental installs, and release crash/diagnostic reports are more useful while keeping notification text and account details private.",
 "useSpacing": true
 },
 {
