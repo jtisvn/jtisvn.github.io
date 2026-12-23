@@ -117,7 +117,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "04/09/2025",
+"text": "21/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -135,7 +135,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "2.10",
+"text": "4.8.2-3712",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -291,7 +291,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "September 4, 2025",
+"text": "December 21, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -309,7 +309,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "2.10",
+"text": "4.8.2-3712",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -373,13 +373,13 @@
 "tabname": "Tiếng Việt",
 "views": [
 {
-"class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 2.10\n- Thêm ngôn ngữ Tiếng Việt\n- Hỗ trợ Rootless và RootHide Jailbreak.",
-"useSpacing": true
+"markdown": "### Phiên bản 4.8.2-3712\n- Thêm bản địa hóa tiếng Bồ Đào Nha châu Âu (pt-PT).\n- Sửa lỗi âm thanh đang phát trên tai nghe Bluetooth hoặc AirPlay bị chuyển sang loa trong khi bắt đầu ghi âm thoại.\n- Sửa lỗi Camera mở từ Màn hình khóa quay về Màn hình khóa khi bật \"Go Home When Unlocked\".\n- Sửa lỗi bản ghi đang thực hiện bị cắt khi SpringBoard khởi động lại; bản ghi nay được dừng và lưu lại, kèm thông báo \"Recording Interrupted\".",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
 },
 {
-"class": "DepictionSpacerView",
-"spacing": 15
+"spacing": 15,
+"class": "DepictionSpacerView"
 },
 {
 "class": "DepictionLabelView",
@@ -395,13 +395,13 @@
 "tabname": "English",
 "views": [
 {
-"class": "DepictionMarkdownView",
-"markdown": "### Version 2.10\n- Added Vietnamese localization\n- Added Rootless and RootHide jailbreak support.",
-"useSpacing": true
+"markdown": "### Version 4.8.2-3712\n- Added European Portuguese (pt-PT) localization.\n- Fixed audio playing on Bluetooth headphones or AirPlay switching to the receiver when a voice memo recording starts.\n- Fixed Camera opened from the lock screen returning to the lock screen when \"Go Home When Unlocked\" is on.\n- Fixed recordings in progress being cut off when SpringBoard restarts; the recording is now stopped and saved, and a \"Recording Interrupted\" notification is shown.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
 },
 {
-"class": "DepictionSpacerView",
-"spacing": 15
+"spacing": 15,
+"class": "DepictionSpacerView"
 },
 {
 "class": "DepictionLabelView",
