@@ -3,7 +3,7 @@ import bz2
 import collections
 import hashlib
 import json
-from pathlib import Path, PurePosixPath
+from pathlib import Path
 import re
 import shutil
 import subprocess
@@ -12,13 +12,18 @@ from urllib.parse import quote, unquote
 
 SOURCE_URL = 'https://jtisvn.github.io/'
 RAW_URL = 'https://raw.githubusercontent.com/jtisvn/jtisvn.github.io/'
-HEAVY_DIRECTORIES = ('debs/', 'infodeb/')
 DESCRIPTION_EXTENSIONS = ('.html', '. html', '.htm', '.json', '.css', '.js')
 TEXT_EXTENSIONS = DESCRIPTION_EXTENSIONS + ('.md',)
 LEGACY_DESCRIPTION = 'https://jtisvn/jtisvn.github.io/infodeb/DLEasy/index.html'
 CORRECT_DESCRIPTION = SOURCE_URL + 'infodeb/DLEasy/index.html'
 OLD_DEPICTION_PREFIX = RAW_URL + 'master/sileodepictions/'
 MAX_PAGES_BYTES = 1_000_000_000
+# Keep room for the index, archive overhead and future growth. Set the
+# per-file limit to zero to restore the original all-Raw download policy.
+PAGES_RESERVE_BYTES = 60_000_000
+PAGES_MAX_DEB_BYTES = 5_000_000
+# The reported RootHide and Rootless builds of 26Home are larger than 5 MB.
+PAGES_PRIORITY_IDS = {'com.ngkhoi.26home'}
 
 # Full public URLs and relative links in JSON, HTML, and CSS. External hosts are left alone.
 ASSET_LINK = re.compile(
@@ -29,6 +34,37 @@ ASSET_LINK = re.compile(
 
 def git(source, *args):
     return subprocess.check_output(['git', '-c', f'safe.directory={source}', '-C', str(source), *args])
+
+
+def publish_small_debs(source, output, metadata, priority=()):
+    """Serve small packages next to Packages. Return relative APT paths."""
+    used = sum(p.stat().st_size for p in output.rglob('*') if p.is_file())
+    remaining = MAX_PAGES_BYTES - PAGES_RESERVE_BYTES - used
+    local = {}
+    for name in sorted(metadata, key=lambda path: (path not in priority, metadata[path][0], path)):
+        size, sha256 = metadata[name]
+        if not PAGES_MAX_DEB_BYTES or size > remaining:
+            continue
+        if size > PAGES_MAX_DEB_BYTES and name not in priority:
+            continue
+        original = source / name
+        if original.is_symlink() or not original.is_file():
+            raise ValueError(f'Expected a regular package file: {name}')
+        if size <= 0 or original.stat().st_size != size:
+            raise ValueError(f'Package size mismatch: {name}')
+        content = original.read_bytes()
+        if hashlib.sha256(content).hexdigest() != sha256:
+            raise ValueError(f'Package SHA256 mismatch: {name}')
+        # URL.appendingPathComponent escapes an already encoded filename
+        # again. Give unusual filenames a URL-safe alias in the artifact.
+        relative = name if re.fullmatch(r'debs/[A-Za-z0-9_~-][A-Za-z0-9._~-]*\.deb', name) else f'debs/by-hash/{sha256}.deb'
+        target = output / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if not target.exists():
+            target.write_bytes(content)
+            remaining -= size
+        local[name] = relative
+    return local
 
 
 def prepare_site(source, output, revision):
@@ -56,7 +92,8 @@ def prepare_site(source, output, revision):
     missing = collections.defaultdict(set)
     rewritten = collections.Counter()
     corrections = collections.Counter()
-    package_paths = []
+    package_paths = {}
+    priority = set()
     package_path_fixes = {}
 
     packages = git(source, 'show', f'{revision}:Packages').decode('utf-8', 'surrogateescape')
@@ -82,35 +119,31 @@ def prepare_site(source, output, revision):
     def relocate(path):
         return offsite + quote(path, safe='/')
 
-    def move_package(match):
-        requested = match[1].removeprefix('./')
+    def package_name(requested):
+        requested = requested.removeprefix('./')
         name = tracked_name(requested)
         if not name or not name.startswith('debs/'):
-            raise ValueError(f'Package index references a file absent from the commit: {match[1]}')
+            raise ValueError(f'Package index references a file absent from the commit: {requested}')
         if name != unquote(requested):
             package_path_fixes[requested] = name
-        package_paths.append(name)
-        return 'Filename: ' + relocate(name)
+        return name
 
     corrections['DLEasy depiction URLs repaired'] = packages.count(LEGACY_DESCRIPTION)
     packages = packages.replace(LEGACY_DESCRIPTION, CORRECT_DESCRIPTION)
-    packages = re.sub(r'(?m)^Filename: ([^\r\n]+)', move_package, packages)
-    if not package_paths or len(set(package_paths)) != len(package_paths):
-        raise ValueError('Missing or duplicate DEB paths in Packages.')
+    for stanza in re.split(r'\r?\n\r?\n', packages.strip()):
+        fields = re.findall(r'(?m)^(Package|Filename|Size|SHA256): ([^\r\n]+)', stanza)
+        if len(fields) != 4 or len(dict(fields)) != 4:
+            raise ValueError(f'Expected one Package, Filename, Size and SHA256 for {stanza.splitlines()[0]}')
+        info = dict(fields)
+        name = package_name(info['Filename'])
+        if name in package_paths:
+            raise ValueError(f'Duplicate DEB path: {name}')
+        package_paths[name] = (int(info['Size']), info['SHA256'])
+        if info['Package'] in PAGES_PRIORITY_IDS:
+            priority.add(name)
     disk_debs = {path for path in tracked if path.startswith('debs/') and path.endswith('.deb')}
-    if set(package_paths) != disk_debs:
+    if not package_paths or set(package_paths) != disk_debs:
         raise ValueError('The package index does not cover every tracked .deb.')
-
-    index = packages.encode('utf-8', 'surrogateescape')
-    indexes = {'Packages': index, 'Packages.bz2': bz2.compress(index, compresslevel=9)}
-    for name, content in indexes.items():
-        (output / name).write_bytes(content)
-    release = git(source, 'show', f'{revision}:Release').decode('utf-8').split('MD5Sum:', 1)[0].rstrip() + '\n'
-    for heading, algo in [('MD5Sum', 'md5'), ('SHA256', 'sha256')]:
-        release += heading + ':\n'
-        for name, content in indexes.items():
-            release += f' {hashlib.new(algo, content).hexdigest()} {len(content)} {name}\n'
-    (output / 'Release').write_text(release, encoding='utf-8')
 
     new_asset_links = set()
     for path in sorted(tracked):
@@ -144,6 +177,23 @@ def prepare_site(source, output, revision):
         text = ASSET_LINK.sub(move_asset, text)
         target.write_bytes(text.encode('utf-8', 'surrogateescape'))
 
+    local = publish_small_debs(source, output, package_paths, priority)
+
+    def move_package(match):
+        path = package_name(match[1])
+        return 'Filename: ' + (local[path] if path in local else relocate(path))
+
+    packages = re.sub(r'(?m)^Filename: ([^\r\n]+)', move_package, packages)
+    index = packages.encode('utf-8', 'surrogateescape')
+    indexes = {'Packages': index, 'Packages.bz2': bz2.compress(index, compresslevel=9)}
+    for name, content in indexes.items():
+        (output / name).write_bytes(content)
+    release = git(source, 'show', f'{revision}:Release').decode('utf-8').split('MD5Sum:', 1)[0].rstrip() + '\n'
+    for heading, algo in [('MD5Sum', 'md5'), ('SHA256', 'sha256')]:
+        release += heading + ':\n'
+        for name, content in indexes.items():
+            release += f' {hashlib.new(algo, content).hexdigest()} {len(content)} {name}\n'
+    (output / 'Release').write_bytes(release.encode('utf-8'))
     (output / '.nojekyll').touch()
     site_bytes = sum(path.stat().st_size for path in output.rglob('*') if path.is_file())
     if site_bytes >= MAX_PAGES_BYTES:
@@ -151,7 +201,9 @@ def prepare_site(source, output, revision):
     return {
         'source_commit': revision,
         'sileo_source_url': SOURCE_URL,
-        'download_prefix': offsite,
+        'raw_download_prefix': offsite,
+        'packages_on_pages': len(local),
+        'packages_on_raw': len(package_paths) - len(local),
         'pages_bytes': site_bytes,
         'package_count': len(package_paths),
         'linked_media_files': len(new_asset_links),
