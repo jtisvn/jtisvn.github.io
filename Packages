@@ -24266,6 +24266,52 @@ Name: TrollStore gói Việt Hoá
 Author: Kitsudo
 Icon: https://jtisvn.github.io/sectionIcons/goiviethoa.png
 
+Package: com.kitsudo.voxora
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 912
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, uikittools
+Recommends: com.opa334.ccsupport
+Conflicts: com.bvn.ghostboard.rl, com.bvn.ghostboard
+Filename: ./debs/com.kitsudo.voxora_1.0.0_iphoneos-arm64.deb
+Size: 103972
+MD5sum: 30b377bdc23459b0505495f749f5e1e5
+SHA1: a3c773c52f61e97e638bcae78a4623385b7586c3
+SHA256: fb577a5531f77fd5d3ed2d7a0570ab14ff4e39a5750a90d0245bd8b1865dac22
+SHA512: ea72eeae124cc420581b2d1396f1cde51a2ce6c41a123371fb513f3c0bdc12e43474a26618e88ed6c468191031654b16003a08892bdb608e3559cb5e423da400
+Homepage: https://k37ios.pages.dev
+Description: Live pitch effects, a floating mixer and system voices in Settings.
+Name: Voxora (Rootless)
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/Voxora.html
+SileoDepiction: https://k37ios.pages.dev/info/sileodepictions/Voxora.json
+Icon: https://k37ios.pages.dev/assets/Voxora.png
+
+Package: com.kitsudo.voxora
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Kitsudo
+Installed-Size: 912
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, uikittools
+Recommends: com.opa334.ccsupport
+Conflicts: com.bvn.ghostboard.rl, com.bvn.ghostboard
+Filename: ./debs/com.kitsudo.voxora_1.0.0_iphoneos-arm64e.deb
+Size: 103892
+MD5sum: bf6318f9df91bae2bc6e9b5430dffa0a
+SHA1: 2bedffbb7d260aa3e820cbd7a012b936c701bb82
+SHA256: 78d0196af63d7eca7b5e2a2086989763a4ed1d0558429c79aaa3b629756dfc56
+SHA512: 768b8412e1980ff466e0b857bbca3668eda3816e6d592296d3c90cfae8e0a62345b832d860059be40e5aee1a2905e823e0f2222008d6fc1e6a0d15c23704a6c8
+Homepage: https://k37ios.pages.dev
+Description: Live pitch effects, a floating mixer and system voices in Settings.
+Name: Voxora (Roothide)
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/Voxora.html
+SileoDepiction: https://k37ios.pages.dev/info/sileodepictions/Voxora.json
+Icon: https://k37ios.pages.dev/assets/Voxora.png
+
 Package: com.langkhach.revenuecat
 Architecture: iphoneos-arm64e
 Version: 0.0.1
@@ -26618,6 +26664,51 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/5Row.json
 Depiction: https://jtisvn.github.io/depictions/5Row.html
 Icon: https://pitroytech.github.io/repo/icons/5row.png
 
+Package: com.pitroytech.playnomore
+Architecture: iphoneos-arm64
+Version: 1.12.5
+Section: Tweaks
+Maintainer: PitroyTech
+Provides: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Replaces: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Filename: ./debs/com.pitroytech.playnomore_1.12.5_iphoneos-arm64.deb
+Size: 424120
+MD5sum: 330cd72fe98026faccb4550eed090efd
+SHA1: 7e2d1a4104ff5651756bd2b409498283ae3c9844
+SHA256: 4282243874bdb6aa8b6444c37417613d74b7a0bbb8d2b0ecac5357fe435094f0
+SHA512: 7e42c56c8a68b3d24e9db9c523fbd451c4c68269aa878d2657fbbec97bd220e0cb4bf118f5a2e8541072be0106a806c94360683f4faf5bad9f2bdcdeb5f7fd53
+Description: Watch videos without distractions — Auto-Hide UI (preserving progress bar), Smart 1080p Video Saver, Reduce & Hide Ads, Calm Start, Stop-After-Play & Smart Text Selection for Facebook, YouTube, TikTok, Instagram & X.
+Name: PlayNoMore (Rootless)
+Author: PitroyTech
+SileoDepiction: https://jtisvn.github.io/sileodepictions/PitroyTech.json
+Depiction: http://jtisvn.github.io/depiction/PitroyTech.html
+Icon: https://jtisvn.github.io/sectionIcons/PitroyTech.png
+
+Package: com.pitroytech.playnomore
+Architecture: iphoneos-arm64e
+Version: 1.12.5
+Section: Tweaks
+Maintainer: PitroyTech
+Provides: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Replaces: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Filename: ./debs/com.pitroytech.playnomore_1.12.5_iphoneos-arm64e.deb
+Size: 424836
+MD5sum: 90a58ee84ef026ca2abf38304d83f269
+SHA1: 28c6b7273f7e43b3ca219ac0cffb9a32b456e26f
+SHA256: 9dfc84cee68c85161a4fe4b02788b22d362248ee92dd32aa23371152a5d727c1
+SHA512: 0d768a2b545d4ec6da63477a8c68c0bbd9fcc28ea7720b9dc14394f81520491b1428536ae0f8acc1a6ea7ff09b3f9b3729dc9dd9f4419f6191e199b4a58c64b4
+Description: Watch videos without distractions — Auto-Hide UI (preserving progress bar), Smart 1080p Video Saver, Reduce & Hide Ads, Calm Start, Stop-After-Play & Smart Text Selection for Facebook, YouTube, TikTok, Instagram & X.
+Name: PlayNoMore (Roothide)
+Author: PitroyTech
+SileoDepiction: https://jtisvn.github.io/sileodepictions/PitroyTech.json
+Depiction: http://jtisvn.github.io/depiction/PitroyTech.html
+Icon: https://jtisvn.github.io/sectionIcons/PitroyTech.png
+
 Package: com.pixelomer.shijima-ios
 Architecture: iphoneos-arm64e
 Version: 1.3.2-drmfree
@@ -28768,6 +28859,25 @@ Name: Filza File Manager 64-bit
 Author: TIGI Software
 
 Package: com.tigisoftware.filza64bit
+Architecture: iphoneos-arm64
+Version: 5.0.1-8
+Section: Utilities
+Maintainer: TIGI Software
+Installed-Size: 32536
+Depends: firmware (>= 15.0)
+Recommends: zip, tar
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Filename: ./debs/com.tigisoftware.filza64bit_5.0.1-8_iphoneos-arm64.deb
+Size: 12424072
+MD5sum: b221e1a5ec441a4256420d46b23e2a9b
+SHA1: 59a4609e656a5f2e39e798b06c2c063df5713654
+SHA256: 04c9fbf7583902268251c91bc1d247f19fec5a66f7b4737144e2934a4bb62f26
+SHA512: f7c6267702a0afdf55d25fb6580466c462a6b9886e984bf37c0c52a499ec590535683fa20ed3a82060ed514f647d45b2819fb25b76aaeffbb44d89c104c5a1e8
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
+Name: Filza File Manager 64-bit
+Author: TIGI Software
+
+Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64e
 Version: 5.0.1-8
 Section: Utilities
@@ -30491,45 +30601,45 @@ icon: https://huayuarc.github.io/icon/AmbientBadge.png
 
 Package: iya.banana.duoicon
 Architecture: iphoneos-arm64
-Version: 0.1.6
+Version: 0.1.8
 Section: Tweaks
 Maintainer: Banana
-Installed-Size: 1692
+Installed-Size: 1816
 Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
 Conflicts: com.82flex.singlevpn
-Filename: ./debs/iya.banana.duoicon_0.1.6_iphoneos-arm64.deb
-Size: 300588
-MD5sum: b0860eb9ea6c775d7b4cdb69ecdb6ead
-SHA1: 3754f4361064c308fd371334640f89b9f8a49984
-SHA256: 6b373f8986babe766a2667d08cd1341b3a99116922e2123919a725a7d5b6530e
-SHA512: a054d0c01b41a0b06a3e247562a4e039d37e4b0ee909721a83f1467fe42f8a6b4241a5daf3f8cada50cc812602ad126d2174a8c61ea7a06ac51984a64eb48092
-Description: Biểu tượng trạng thái Orbit và Capsule ở bên phải kèm hoạt ảnh hiển thị gốc.
+Filename: ./debs/iya.banana.duoicon_0.1.8_iphoneos-arm64.deb
+Size: 323016
+MD5sum: ac7983ef7ae547137f7ca3f819abf424
+SHA1: d48f1094e1ca39153293ba89e222b4dffa4deba6
+SHA256: 2e8453781c0295185f8085c53fd0bf0c2fac85a2c9c67797479037281c467a2c
+SHA512: 0fdf55cf27a1e4cc7ccafb619fb41b06615cc7dfedd9ca53812a5feedbf013b40895f01a2daa8cf88c03e53be2fa8a69eb76664eb171514066c5c71ede9b127f
+Description: Right-side Orbit and Capsule status icons with native reveal animations.
 Name: Lunora DuoIcon (Rootless)
 Author: Banana
 SileoDepiction: https://jtisvn.github.io/sileodepictions/LunoraDuoIcon.json
-Depiction: https://jtisvn.github.io/depictions/LunoraDuoIcon.html
+Depiction: http://jtisvn.github.io/depiction/LunoraDuoIcon.html
 Icon: https://jtisvn.github.io/sectionIcons/Lunora.png
 
 Package: iya.banana.duoicon
 Architecture: iphoneos-arm64e
-Version: 0.1.6
+Version: 0.1.8
 Section: Tweaks
 Maintainer: Banana
-Installed-Size: 1692
+Installed-Size: 1816
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
 Conflicts: com.82flex.singlevpn
-Filename: ./debs/iya.banana.duoicon_0.1.6_iphoneos-arm64e.deb
-Size: 297612
-MD5sum: 69da4a5e5bc1caaa0008d466e239e0df
-SHA1: 7fece4f92d549fbd00e420f69d1c70e157634007
-SHA256: 41d4c8f9adf9a434a85e730fda3ec4ee86bb0b5540fdf4223743d049dacb3344
-SHA512: 85b0cd89016c467b4f1f93114314b8d50426c389a836839eea369aa1f3c7a1261f596a992a1f7a6aabec5088d8ee684615dcde4edb79714e72f5b976a7d2ea88
-Description: Biểu tượng trạng thái Orbit và Capsule ở bên phải kèm hoạt ảnh hiển thị gốc.
+Filename: ./debs/iya.banana.duoicon_0.1.8_iphoneos-arm64e.deb
+Size: 321804
+MD5sum: 2446faebc1b2ee8f79156fd8c4864612
+SHA1: d19e8d64d7055e33191f3a61c54da5fd0081f654
+SHA256: eef1726bccebc0998092d18aacea58a623fc66a2bd6ee6f65cac103814cd5d1e
+SHA512: ed329212057ec5c91752b5b5b9e5696f99331b42fcb50c977d054ee2e024ec61a417c72c4216d34a0b9d1b630155f1a879912106fa58f38cd94f2f7b54af0ef5
+Description: Right-side Orbit and Capsule status icons with native reveal animations.
 Name: Lunora DuoIcon (Roothide)
 Author: Banana
 SileoDepiction: https://jtisvn.github.io/sileodepictions/LunoraDuoIcon.json
-Depiction: https://jtisvn.github.io/depictions/LunoraDuoIcon.html
+Depiction: http://jtisvn.github.io/depiction/LunoraDuoIcon.html
 Icon: https://jtisvn.github.io/sectionIcons/Lunora.png
 
 Package: iya.banana.dynamicnotch

@@ -105,7 +105,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "26/10/2026",
+"text": "25/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -123,7 +123,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "0.1.6",
+"text": "0.1.8",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -267,7 +267,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "October 26, 2026",
+"text": "December 25, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -285,7 +285,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "0.1.6",
+"text": "0.1.8",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -349,7 +349,7 @@
 "tabname": "Tiếng Việt",
 "views": [
 {
-"markdown": "### Phiên bản 0.1.6\n- Thêm vị trí phần trăm pin ở bên phải cho Orbit, cùng với Trái và Trên.\n- Sửa lỗi Orbit bị giật gần cuối hoạt ảnh mở khóa, giữ nguyên cài đặt tỷ lệ và độ lệch.\n- Cải thiện tương thích nhấn giữ pin và thêm tính năng xuất chẩn đoán một chạm trong Cài đặt.",
+"markdown": "### Phiên bản 0.1.8\n- Thêm các công tắc ẩn thanh trạng thái riêng biệt (mặc định tắt) cho Màn hình chính, Màn hình khóa và Trung tâm điều khiển.\n- Các màn hình được chọn sẽ ẩn đồng thời Orbit/Capsule và thanh trạng thái hệ thống; hành vi trong ứng dụng không đổi và tắt DuoIcon sẽ khôi phục hiển thị hệ thống.",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },
@@ -371,7 +371,7 @@
 "tabname": "English",
 "views": [
 {
-"markdown": "### Version 0.1.6\n- Added a right-side battery percentage position for Orbit, alongside Left and Top.\n- Fixed Orbit position jumps near the end of the unlock return animation while preserving scale and offset settings.\n- Improved battery long-press compatibility and added one-tap diagnostic export in Settings.",
+"markdown": "### Version 0.1.8\n- Added separate, default-off status bar hiding switches for the Home Screen, Lock Screen and Control Center.\n- Selected screens hide Orbit/Capsule and the system status bar together. In-app behavior is unchanged, and disabling DuoIcon restores system visibility.",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },

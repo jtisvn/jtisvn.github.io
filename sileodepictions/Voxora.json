@@ -1,0 +1,455 @@
+{
+"minVersion": "0.3",
+"headerImage": "https://k37ios.pages.dev/banner/Voxora.png",
+"tintColor": "#5E53C6",
+"tabs": [
+{
+"tabname": "Giới thiệu",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### Voxora\n\nChạm vào nút sóng âm ngay trên màn hình cuộc gọi để đổi giọng, chỉnh cao độ hoặc tạm tắt hiệu ứng.\n\n> **Lưu ý:** Sau lần cài đầu tiên, hãy thực hiện Userspace Reboot rồi bật công tắc chính và **Nút nổi khi gọi**. Khả năng đổi giọng và đọc lại phụ thuộc vào thiết bị và ứng dụng gọi.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/Voxora/1.png",
+"accessibilityText": "Bảng nổi trong cuộc gọi với nút Chọn giọng, năm mức cao độ và công tắc Siri."
+},
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/Voxora/2.png",
+"accessibilityText": "Danh sách tám hiệu ứng giọng nói với Nữ dịu đang được chọn ở mức 1,62×."
+},
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/Voxora/3.png",
+"accessibilityText": "Mục Cao độ trong Cài đặt với thanh trượt Chỉnh tay ở mức 1,75×."
+}
+],
+"itemCornerRadius": 8,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Tính năng nổi bật:**\n\n- **Đổi giọng trực tiếp:** 8 hiệu ứng giọng nói (Trầm sâu, Trầm ấm, Nguyên bản, Trong cao, Sóc nhỏ, Nữ ấm, Nữ dịu, Nữ sáng), 5 mức cao độ sẵn, thanh trượt **0,10× - 3,00×** và nút nổi kéo thả hoặc ghim đầu/cuối màn hình.\n- **Đọc lại bằng giọng iOS:** Bật **Sử dụng giọng Siri** và **Kích hoạt** trong **Cài đặt → Voxora → Giọng Siri**, hỗ trợ **Nhập lời để phát**, **Bắt đầu đọc lại** ngoại tuyến (giữ trang mở, tùy chọn hiện lời nhận dạng) và đổi giọng ngay trên bảng nổi.\n- **Điều khiển nhanh:** Nhấn đồng thời hai phím âm lượng để bật/tắt ngoài cuộc gọi hoặc cài **CCSupport** để thêm nút Voxora vào Trung tâm điều khiển.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Thông tin chi tiết",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Tác giả",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Kitsudo",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Thể loại",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Ngôn ngữ",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tiếng Việt, Anh",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Phiên bản",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.0.0",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Kích thước",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "105 KB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tương thích iOS",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0+",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### Voxora\n\nTap the sound-wave button right on the call screen to change your voice, adjust the pitch, or temporarily turn the effect off.\n\n> **Note:** After the first install, perform a Userspace Reboot, then turn on the main switch and **Floating button during calls**. Voice changing and read-back depend on your device and the calling app.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/Voxora/1.png",
+"accessibilityText": "Floating panel during a call with the Choose voice button, five pitch levels and the Siri switch."
+},
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/Voxora/2.png",
+"accessibilityText": "List of eight voice effects with Soft Female selected at 1.62×."
+},
+{
+"url": "https://k37ios.pages.dev/info/Screenshots/Voxora/3.png",
+"accessibilityText": "The Pitch section in Settings with the manual slider at 1.75×."
+}
+],
+"itemCornerRadius": 8,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Key Features:**\n\n- **Live voice changing:** 8 voice effects (Deep Bass, Warm Bass, Original, Clear High, Chipmunk, Warm Female, Soft Female, Bright Female), 5 preset pitch levels, a **0.10× - 3.00×** slider, and a floating button you can drag or pin to the top/bottom of the screen.\n- **Read-back with iOS voices:** Turn on **Use Siri voice** and **Activate** in **Settings → Voxora → Siri Voice**. Supports **Type text to play**, offline **Start read-back** (keep the page open, optionally show the recognized text), and changing voices right on the floating panel.\n- **Quick controls:** Press both volume buttons at the same time to toggle outside of calls, or install **CCSupport** to add a Voxora button to Control Center.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Kitsudo",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Language",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Vietnamese, English",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.0.0",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Size",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "105 KB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 15.0+",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Nhật ký thay đổi",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"markdown": "### Phiên bản 1.0.0\n- Phát hành lần đầu.\n- Thêm 8 hiệu ứng giọng nói và thanh trượt chỉnh cao độ.\n- Chọn hiệu ứng hoặc giọng iOS ngay trên bảng nổi khi gọi.\n- Hỗ trợ nhập lời để phát và đọc lại lời nói trên thiết bị tương thích.\n- Bật hoặc tắt hiệu ứng bằng phím âm lượng và Trung tâm điều khiển.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"markdown": "### Version 1.0.0\n- Initial release.\n- Added 8 voice effects and a pitch adjustment slider.\n- Choose an effect or iOS voice right on the floating panel during calls.\n- Supports typing text to play and reading speech back on compatible devices.\n- Turn the effect on or off with the volume buttons and Control Center.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Nhóm Facebook",
+"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+],
+"class": "DepictionStackView"
+}
+],
+"class": "DepictionTabView"
+}

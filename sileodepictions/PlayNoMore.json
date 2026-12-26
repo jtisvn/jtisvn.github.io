@@ -1,0 +1,487 @@
+{
+"minVersion": "0.3",
+"headerImage": "https://media.havoc.app/6b244d765339eb04fc7575b2",
+"tintColor": "#0A84FF",
+"tabs": [
+{
+"tabname": "Giới thiệu",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### PlayNoMore\n\n**Làm sạch màn hình tự động khi xem video ngắn trên Facebook, YouTube, TikTok, Instagram và X.** Nút bấm, chú thích và lớp phủ mờ dần khi phát, chỉ giữ lại thanh tiến trình và hiện lại khi tạm dừng.\n\n> **Lưu ý:** Đã kiểm thử với Facebook 589.0.0, YouTube 21.47.6, TikTok 47.9.0, Instagram 457.1.0 và X 12.49; nếu lỗi sau khi cập nhật ứng dụng, hãy gửi phiên bản ứng dụng qua email hỗ trợ (`pitroytechcode@gmail.com`).",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://media.havoc.app/6b131a51944fb63a11c3faaf",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://media.havoc.app/6b131a49944fb63a11c3fa8d",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://media.havoc.app/6b1314b6944fb63a11c3e479",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://media.havoc.app/6b131570944fb63a11c3e783",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://media.havoc.app/6b131463aa9813908680e162",
+"accessibilityText": "Screenshot 5"
+},
+{
+"url": "https://media.havoc.app/6b13148e944fb63a11c3e3e7",
+"accessibilityText": "Screenshot 6"
+},
+{
+"url": "https://media.havoc.app/6b13147d944fb63a11c3e39d",
+"accessibilityText": "Screenshot 7"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Tính năng nổi bật:**\n\n- **Khi đang xem:** Màn hình gọn gàng kèm thanh tiến trình, dừng lặp sau 1 lượt phát, chặn hoặc giảm quảng cáo trên cả 5 ứng dụng, tải nhanh video ngắn với chất lượng cao nhất.\n- **Công cụ bổ sung:** Sao chép văn bản từ bài đăng hoặc bình luận Facebook; TikTok không tự phát khi mở, tùy chọn mở tab Shop, ẩn xu thưởng và tùy chọn gọi AI.\n- **Kích hoạt & Quyền riêng tư:** Kích hoạt 1 lần trong Cài đặt > PlayNoMore bằng tài khoản Havoc, sau đó dùng ngoại tuyến; không gửi dữ liệu từ trong 5 ứng dụng và máy chủ chỉ lưu ID thiết bị đã băm.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Thông tin chi tiết",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Tác giả",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "pitroytech",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Thể loại",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Ngày cập nhật",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "04/12/2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Phiên bản",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.12.5",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Kích thước",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "422 KB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tương thích iOS",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0 - 26.0.1",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### PlayNoMore\n\n**Automatically clean up the screen when watching short videos on Facebook, YouTube, TikTok, Instagram, and X.** Buttons, captions, and overlays fade away during playback, keeping only the progress bar, and return when paused.\n\n> **Note:** Tested with Facebook 589.0.0, YouTube 21.47.6, TikTok 47.9.0, Instagram 457.1.0, and X 12.49; if something breaks after an app update, email the app version to support (`pitroytechcode@gmail.com`).",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://media.havoc.app/6b131a51944fb63a11c3faaf",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://media.havoc.app/6b131a49944fb63a11c3fa8d",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://media.havoc.app/6b1314b6944fb63a11c3e479",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://media.havoc.app/6b131570944fb63a11c3e783",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://media.havoc.app/6b131463aa9813908680e162",
+"accessibilityText": "Screenshot 5"
+},
+{
+"url": "https://media.havoc.app/6b13148e944fb63a11c3e3e7",
+"accessibilityText": "Screenshot 6"
+},
+{
+"url": "https://media.havoc.app/6b13147d944fb63a11c3e39d",
+"accessibilityText": "Screenshot 7"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Key Features:**\n\n- **While Watching:** A clean screen with a progress bar, stop looping after 1 play, block or reduce ads across all 5 apps, and quickly download short videos in the highest quality.\n- **Extra Tools:** Copy text from Facebook posts or comments; TikTok no longer autoplays on launch, with options to open the Shop tab, hide reward coins, and trigger AI.\n- **Activation & Privacy:** Activate once in Settings > PlayNoMore with your Havoc account, then use it offline; no data is sent from within the 5 apps, and the server only stores a hashed device ID.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "pitroytech",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Updated",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "December 4, 2026",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.12.5",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Size",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "422 KB",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 15.0 - 26.0.1",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Nhật ký thay đổi",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 1.12.5\n- Phát hành lần đầu\n- Cập nhật cho YouTube mới nhất, tương thích cả giao diện Shorts mới và cũ (kể cả trên cùng phiên bản như 21.47.6)\n- Đã kiểm thử với Facebook 589.0.0, YouTube 21.47.6, TikTok 47.9.0, Instagram 457.1.0 và X 12.49.",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 1.12.5\n- Initial release\n- Updated for the latest YouTube, compatible with both the new and old Shorts interfaces (even on the same version such as 21.47.6)\n- Tested with Facebook 589.0.0, YouTube 21.47.6, TikTok 47.9.0, Instagram 457.1.0, and X 12.49.",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Nhóm Facebook",
+"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+],
+"class": "DepictionStackView"
+}
+],
+"class": "DepictionTabView"
+}
