@@ -1,0 +1,471 @@
+{
+"minVersion": "0.3",
+"headerImage": "https://repo.ba31k.com/depictions/com.bazik1337.notchisland/header.jpg",
+"tintColor": "#0A84FF",
+"tabs": [
+{
+"tabname": "Giới thiệu",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### NotchIsland\n\n**Hiệu ứng chuyển ứng dụng đang phát thành đảo trên các dòng iPhone có tai thỏ giống iOS 16.** Vuốt về màn hình chính để thẻ bay vào đảo với ảnh bìa bên trái và sóng âm bên phải.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionVideoView",
+"URL": "https://repo.ba31k.com/depictions/com.bazik1337.notchisland/demo.mp4",
+"poster": "https://repo.ba31k.com/depictions/com.bazik1337.notchisland/screenshots/expanded.jpg",
+"width": 200,
+"height": 433,
+"cornerRadius": 24,
+"alignment": 1,
+"autoplay": true,
+"loop": true,
+"showPlaybackControls": false
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.notchisland/screenshots/compact.jpg",
+"accessibilityText": "Đảo thu gọn trong tai thỏ với ảnh bìa và sóng âm"
+},
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.notchisland/screenshots/expanded.jpg",
+"accessibilityText": "Trình phát mở rộng: thanh tua, lùi bài, tạm dừng, qua bài và AirPlay"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Tính năng nổi bật:**\n\n- **Thao tác trực quan:** Chạm vào đảo để mở lại ứng dụng hoặc giữ để mở trình phát đầy đủ với thanh tua, lùi bài, tạm dừng, qua bài và AirPlay.\n- **Vị trí linh hoạt:** Hoạt động ngay trong tai thỏ hoặc dạng đảo nổi bên dưới; tùy chỉnh chiều cao, bên đặt, độ dài và kích thước trong Cài đặt > NotchIsland.\n- **Chuyển động mượt mà:** Đảo nhỏ giữ nguyên dáng ở mọi khung hình, hỗ trợ đưa thẻ vào đảo nổi đặt sát góc hoặc cạnh tai thỏ.\n- **Tương thích:** Đã kiểm thử trên iOS 15.0.2 (Rootless).",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Thông tin chi tiết",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Tác giả",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "bazik1337",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Thể loại",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Đã kiểm thử",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0.2",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Phiên bản",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "0.1.4",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Môi trường",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Rootless",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tương thích iOS",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### NotchIsland\n\n**Turns the playing app into an island on notched iPhones, iOS 16 style.** Swipe home and the app card flies into the island, with the cover art on the left and a waveform on the right.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionVideoView",
+"URL": "https://repo.ba31k.com/depictions/com.bazik1337.notchisland/demo.mp4",
+"poster": "https://repo.ba31k.com/depictions/com.bazik1337.notchisland/screenshots/expanded.jpg",
+"width": 200,
+"height": 433,
+"cornerRadius": 24,
+"alignment": 1,
+"autoplay": true,
+"loop": true,
+"showPlaybackControls": false
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.notchisland/screenshots/compact.jpg",
+"accessibilityText": "The compact island in the notch with the cover and waveform"
+},
+{
+"url": "https://repo.ba31k.com/depictions/com.bazik1337.notchisland/screenshots/expanded.jpg",
+"accessibilityText": "The expanded player: scrubber, back, pause, forward and AirPlay"
+}
+],
+"itemCornerRadius": 12,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Key Features:**\n\n- **Intuitive Controls:** Tap the island to reopen the app, or long-press to open the full player with scrubber, back, pause, forward, and AirPlay.\n- **Flexible Placement:** Works inside the notch or as a floating island below it; customize height, side, length, and size in Settings > NotchIsland.\n- **Smooth Motion:** The small island keeps its shape on every frame and supports flying the card into a floating island placed against the corner or the notch edge.\n- **Compatibility:** Tested on iOS 15.0.2 (Rootless).",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "bazik1337",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tested on",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0.2",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "0.1.4",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Environment",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Rootless",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 15.0",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Nhật ký thay đổi",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 0.1.4\n- Thẻ bay vào đảo nhỏ theo quỹ đạo cong từ tốc độ vuốt, không bị nghiêng, chạm nhanh hơn và độ lắc lớn hơn\n- Đảo nhỏ giữ nguyên hình dạng ở mọi khung hình, nhận thẻ mượt và ổn định khi đóng mở nhanh\n- Đảo ngắn giữ dạng viên thuốc khi bay, không còn dư ảnh sau khi mở lại ứng dụng\n- Đảo nổi hỗ trợ kéo sát góc màn hình, nằm cạnh tai thỏ ở vị trí đồng hồ, thu nhỏ tới dạng tròn.",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 0.1.4\n- The card flies into the small island along a curved path based on swipe speed, without tilting, with faster taps and a bigger wobble\n- The small island keeps its shape on every frame, receives the card smoothly, and stays stable when opened and closed quickly\n- The short island keeps its pill shape while flying, with no ghost image after reopening the app\n- The floating island can be dragged to the screen corner, sits beside the notch at the clock position, and shrinks down to a round form.",
+"useSpacing": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 15
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Nhóm Facebook",
+"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+],
+"class": "DepictionStackView"
+}
+],
+"class": "DepictionTabView"
+}

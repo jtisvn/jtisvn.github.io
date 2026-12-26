@@ -1921,6 +1921,49 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/iOS27Animations.json
 Depiction: http://jtisvn.github.io/depiction/iOS27Animations.html
 Icon: https://jtisvn.github.io/sectionIcons/iOS27Animations.png
 
+Package: com.bazik1337.notchisland
+Architecture: iphoneos-arm64
+Version: 0.1.4
+Section: Tweaks
+Maintainer: bazik1337 <https://t.me/bazik1337>
+Installed-Size: 760
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 16.0)
+Filename: ./debs/com.bazik1337.notchisland_0.1.4_iphoneos-arm64.deb
+Size: 119756
+MD5sum: aacea186de3a1c1ed4d41845f850a2a1
+SHA1: 850c13b1d1cf3d25159aaf334442864fb3e6e4e7
+SHA256: f512abd5e1bee058f91d65156aad40e9f8a7e3a55dba21819ccc7e8c655a8983
+SHA512: 2e522c3f10febe380bac3c97f3a61bba3a895aaf71151fa91971eb3509be9ebd604f667a8b63e805804b99bdbc65a78a3894b04ddbb77894b161fb30ed7d54b3
+Homepage: https://t.me/ba31k_tweaks
+Description: https://t.me/ba31k_tweaks
+Name: NotchIsland (Rootless)
+Author: bazik1337 <https://t.me/bazik1337>
+SileoDepiction: https://jtisvn.github.io/sileodepictions/NotchIsland.json
+Depiction: http://jtisvn.github.io/depiction/NotchIsland.html
+Icon: https://jtisvn.github.io/sectionIcons/NotchIsland.png
+
+Package: com.bazik1337.notchisland
+Architecture: iphoneos-arm64e
+Version: 0.1.4
+Section: Tweaks
+Maintainer: bazik1337 <https://t.me/bazik1337>
+Installed-Size: 760
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 16.0)
+Filename: ./debs/com.bazik1337.notchisland_0.1.4_iphoneos-arm64e.deb
+Size: 119868
+MD5sum: c7a28d1c4e2b69bf197c2bec12770762
+SHA1: 0d6e4d9af07269525c5ad6abaf8caf77020a907a
+SHA256: a0520a87a7f71dceb0c38e6a8ce57b4c0a455681764c846ac9e00523720413d0
+SHA512: 9c25c82d06169a6f6c231023de992cc33ee9b80eb9ebc40ca713ef714f9893665668d054c631029e9eb49673f52cdac5e5718a23978775e7afe970ae918e83d5
+Homepage: https://t.me/ba31k_tweaks
+Description: https://t.me/ba31k_tweaks
+Name: NotchIsland (Roothide)
+Author: bazik1337 <https://t.me/bazik1337>
+SileoDepiction: https://jtisvn.github.io/sileodepictions/NotchIsland.json
+Depiction: http://jtisvn.github.io/depiction/NotchIsland.html
+Icon: https://jtisvn.github.io/sectionIcons/NotchIsland.png
+
 Package: com.bazik1337.panorama
 Architecture: iphoneos-arm64
 Version: 1.0.1
