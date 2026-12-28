@@ -233,6 +233,48 @@ Tag: role::developer
 Name: FoxFort Tools
 Author: FoxfortMobile
 
+Package: com.kitsudo.fk3vn
+Architecture: iphoneos-arm64e
+Version: 1.20.0
+Section: Tweaks
+Maintainer: Kitsudo <https://t.me/Kitsudo>
+Installed-Size: 6880
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/K37Face-1.20.0-RootHide.deb
+Size: 3626460
+MD5sum: 4734b631ef682b4e3ac526f0d62e4b8a
+SHA1: 424c52d1ea5dc9d434804b9ffb972457e9cbd67c
+SHA256: ba92475506cab2f9be033041d0f84d601e7f579d8a2bae887edb15d6543ecc2f
+SHA512: 93fc4396dcc473e222d07bb4469a7d557abc9fc05219523c9ddc7a3fd64a9379ba559553d393c29f8ddd3e3136b170513509b7d0a3890f00dbf883808a520157
+Homepage: https://github.com/HiuKitsudo/K37Face
+Description: Advanced customization for Facebook with a wide range of useful features. Press and hold the tab bar or Facebook logo to open the menu. Supports the latest version of Facebook.
+Name: K37Face (Roothide)
+Author: Kitsudo
+SileoDepiction: https://jtisvn.github.io/sileodepictions/K37Face.json
+Depiction: http://jtisvn.github.io/depiction/K37Face.html
+Icon: https://jtisvn.github.io/sectionIcons/K37Face.png
+
+Package: com.kitsudo.fk3vn
+Architecture: iphoneos-arm64
+Version: 1.20.0
+Section: Tweaks
+Maintainer: Kitsudo <https://t.me/Kitsudo>
+Installed-Size: 6896
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/K37Face-1.20.0-Rootless.deb
+Size: 3627996
+MD5sum: 2e9ed9078716c9892cdde6938557132e
+SHA1: e6287e0683924ee96fd2087a12d2c1dccfb8160e
+SHA256: 18f95d248906bd1e736c1683bdc912ec3303e175661a64d1609c6937db5c2493
+SHA512: f4bf2de6b2fb1de7ef350dabe564a1bc3bcbd8f31186e61924071e74123b6fd6274829497f4617fc8d948dc7c6a76e311f470fa7b00169a9fed73b8a68a9cf61
+Homepage: https://github.com/HiuKitsudo/K37Face
+Description: Advanced customization for Facebook with a wide range of useful features. Press and hold the tab bar or Facebook logo to open the menu. Supports the latest version of Facebook.
+Name: K37Face (Rootless)
+Author: Kitsudo
+SileoDepiction: https://jtisvn.github.io/sileodepictions/K37Face.json
+Depiction: http://jtisvn.github.io/depiction/K37Face.html
+Icon: https://jtisvn.github.io/sectionIcons/K37Face.png
+
 Package: oldabi
 Architecture: iphoneos-arm64e
 Version: 2.0
