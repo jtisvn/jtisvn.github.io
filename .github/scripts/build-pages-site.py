@@ -18,12 +18,15 @@ LEGACY_DESCRIPTION = 'https://jtisvn/jtisvn.github.io/infodeb/DLEasy/index.html'
 CORRECT_DESCRIPTION = SOURCE_URL + 'infodeb/DLEasy/index.html'
 OLD_DEPICTION_PREFIX = RAW_URL + 'master/sileodepictions/'
 MAX_PAGES_BYTES = 1_000_000_000
-# Keep room for the index, archive overhead and future growth. Set the
-# per-file limit to zero to restore the original all-Raw download policy.
-PAGES_RESERVE_BYTES = 60_000_000
+# Keep room for the index and deployment overhead, even after adding large pins.
+PAGES_RESERVE_BYTES = 50_000_000
 PAGES_MAX_DEB_BYTES = 5_000_000
-# The reported RootHide and Rootless builds of 26Home are larger than 5 MB.
-PAGES_PRIORITY_IDS = {'com.ngkhoi.26home'}
+# Pin by package ID, never by a version suffix or a filename. Some arm64e
+# SnowBoard builds have "rootless" in the version and exceed the size cap.
+PAGES_PRIORITY_IDS = {
+    'com.spark.snowboard', 'com.ngkhoi.26home', 'preferenceloader',
+    'com.pitroytech.5row', 'com.huayuarc.cputhermal', 'im.mjh.doleo',
+}
 
 # Full public URLs and relative links in JSON, HTML, and CSS. External hosts are left alone.
 ASSET_LINK = re.compile(
@@ -36,32 +39,63 @@ def git(source, *args):
     return subprocess.check_output(['git', '-c', f'safe.directory={source}', '-C', str(source), *args])
 
 
+def verify_deb(path, size, sha256, sha512):
+    """Check every indexed package, including those delivered off-site."""
+    if path.is_symlink() or not path.is_file():
+        raise ValueError(f'Expected a regular package file: {path}')
+    if size <= 0 or path.stat().st_size != size:
+        raise ValueError(f'Package size mismatch: {path}')
+    if not re.fullmatch('[0-9a-f]{64}', sha256):
+        raise ValueError(f'Invalid SHA256: {path}')
+    hashes = {'SHA256': (hashlib.sha256(), sha256)}
+    if sha512 is not None:
+        hashes['SHA512'] = (hashlib.sha512(), sha512)
+    with path.open('rb') as stream:
+        # A regenerated index can have valid checksums for a truncated file.
+        if stream.read(8) != b'!<arch>\n':
+            raise ValueError(f'Invalid DEB signature: {path}')
+        for expected in (b'debian-binary', b'control.tar', b'data.tar'):
+            header = stream.read(60)
+            member = header[:16].strip().rstrip(b'/')
+            compressed = expected.endswith(b'.tar') and member.startswith(expected + b'.')
+            if len(header) != 60 or header[-2:] != b'\x60\n' or not (member == expected or compressed):
+                raise ValueError(f'Invalid DEB member {expected!r}: {path}')
+            length = int(header[48:58])
+            end = stream.tell() + length + length % 2
+            if length <= 0 or end > size:
+                raise ValueError(f'Truncated DEB: {path}')
+            if expected == b'debian-binary' and (length != 4 or stream.read(4) != b'2.0\n'):
+                raise ValueError(f'Invalid debian-binary: {path}')
+            stream.seek(end)
+        stream.seek(0)
+        while chunk := stream.read(1024 * 1024):
+            for digest, _ in hashes.values():
+                digest.update(chunk)
+    for key, (digest, expected) in hashes.items():
+        if digest.hexdigest() != expected:
+            raise ValueError(f'Package {key} mismatch: {path}')
+
+
 def publish_small_debs(source, output, metadata, priority=()):
-    """Serve small packages next to Packages. Return relative APT paths."""
+    """Serve pinned packages first, then fit small packages into the remaining space."""
     used = sum(p.stat().st_size for p in output.rglob('*') if p.is_file())
     remaining = MAX_PAGES_BYTES - PAGES_RESERVE_BYTES - used
     local = {}
     for name in sorted(metadata, key=lambda path: (path not in priority, metadata[path][0], path)):
-        size, sha256 = metadata[name]
-        if not PAGES_MAX_DEB_BYTES or size > remaining:
-            continue
-        if size > PAGES_MAX_DEB_BYTES and name not in priority:
-            continue
         original = source / name
-        if original.is_symlink() or not original.is_file():
-            raise ValueError(f'Expected a regular package file: {name}')
-        if size <= 0 or original.stat().st_size != size:
-            raise ValueError(f'Package size mismatch: {name}')
-        content = original.read_bytes()
-        if hashlib.sha256(content).hexdigest() != sha256:
-            raise ValueError(f'Package SHA256 mismatch: {name}')
+        size, sha256, sha512 = metadata[name]
+        verify_deb(original, size, sha256, sha512)
+        if name in priority and size > remaining:
+            raise ValueError(f'Pinned package cannot fit on Pages: {name} ({remaining} bytes left)')
+        if name not in priority and size > min(PAGES_MAX_DEB_BYTES, remaining):
+            continue
         # URL.appendingPathComponent escapes an already encoded filename
         # again. Give unusual filenames a URL-safe alias in the artifact.
         relative = name if re.fullmatch(r'debs/[A-Za-z0-9_~-][A-Za-z0-9._~-]*\.deb', name) else f'debs/by-hash/{sha256}.deb'
         target = output / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         if not target.exists():
-            target.write_bytes(content)
+            shutil.copyfile(original, target)
             remaining -= size
         local[name] = relative
     return local
@@ -94,9 +128,24 @@ def prepare_site(source, output, revision):
     corrections = collections.Counter()
     package_paths = {}
     priority = set()
+    identities = collections.defaultdict(list)
+    unusual_architectures = {}
     package_path_fixes = {}
 
     packages = git(source, 'show', f'{revision}:Packages').decode('utf-8', 'surrogateescape')
+    corrections['bare CR separators'] = packages.count('\r') - packages.count('\r\n')
+    packages = packages.replace('\r\n', '\n').replace('\r', '\n')
+
+    def fix_url_field(match):
+        path = match[1]
+        if path not in tracked:
+            return match[0]
+        field = 'Icon' if path.startswith('sectionIcons/') else 'Depiction'
+        corrections[field + ' headers repaired'] += 1
+        return f'{field}: {SOURCE_URL}{path}'
+
+    packages = re.sub(r'(?m)^(?:Icon)?https: //jtisvn\.github\.io/((?:sectionIcons|depictions)/\S+)$',
+                      fix_url_field, packages)
     preserved = set()
     for link in re.findall(r'(?m)^(?:SileoDepiction|Depiction|Icon): (https?://[^\r\n]+)', packages):
         url = link.replace(LEGACY_DESCRIPTION, CORRECT_DESCRIPTION)
@@ -131,15 +180,19 @@ def prepare_site(source, output, revision):
     corrections['DLEasy depiction URLs repaired'] = packages.count(LEGACY_DESCRIPTION)
     packages = packages.replace(LEGACY_DESCRIPTION, CORRECT_DESCRIPTION)
     for stanza in re.split(r'\r?\n\r?\n', packages.strip()):
-        fields = re.findall(r'(?m)^(Package|Filename|Size|SHA256): ([^\r\n]+)', stanza)
-        if len(fields) != 4 or len(dict(fields)) != 4:
-            raise ValueError(f'Expected one Package, Filename, Size and SHA256 for {stanza.splitlines()[0]}')
+        fields = re.findall(r'(?m)^(Package|Version|Architecture|Filename|Size|SHA256|SHA512): ([^\r\n]+)', stanza)
         info = dict(fields)
+        required = {'Package', 'Version', 'Architecture', 'Filename', 'Size', 'SHA256'}
+        if not required.issubset(info) or len(fields) != len(info):
+            raise ValueError(f'Missing or repeated index field: {stanza.splitlines()[0]}')
         name = package_name(info['Filename'])
         if name in package_paths:
             raise ValueError(f'Duplicate DEB path: {name}')
-        package_paths[name] = (int(info['Size']), info['SHA256'])
-        if info['Package'] in PAGES_PRIORITY_IDS:
+        package_paths[name] = (int(info['Size']), info['SHA256'], info.get('SHA512'))
+        identities[(info['Package'], info['Architecture'], info['Version'])].append(name)
+        if info['Architecture'] not in {'iphoneos-arm', 'iphoneos-arm64', 'iphoneos-arm64e', 'all'}:
+            unusual_architectures[name] = info['Architecture']
+        if info['Package'] in PAGES_PRIORITY_IDS or info['Package'].startswith('com.spark.snowboard.'):
             priority.add(name)
     disk_debs = {path for path in tracked if path.startswith('debs/') and path.endswith('.deb')}
     if not package_paths or set(package_paths) != disk_debs:
@@ -184,6 +237,17 @@ def prepare_site(source, output, revision):
         return 'Filename: ' + (local[path] if path in local else relocate(path))
 
     packages = re.sub(r'(?m)^Filename: ([^\r\n]+)', move_package, packages)
+    # Check what Sileo will actually request, after all rewriting and URL escaping.
+    routes = re.findall(r'(?m)^Filename: (.+)$', packages)
+    if len(routes) != len(package_paths):
+        raise ValueError('Package count changed during URL rewriting.')
+    for name, route in zip(package_paths, routes):
+        if name in local:
+            target = output / route
+            if route != local[name] or not target.is_file() or target.stat().st_size != package_paths[name][0]:
+                raise ValueError(f'Broken local download: {name}')
+        elif name in priority or route != relocate(name) or unquote(route[len(offsite):]) != name:
+            raise ValueError(f'Broken off-site download: {name}')
     index = packages.encode('utf-8', 'surrogateescape')
     indexes = {'Packages': index, 'Packages.bz2': bz2.compress(index, compresslevel=9)}
     for name, content in indexes.items():
@@ -204,6 +268,10 @@ def prepare_site(source, output, revision):
         'raw_download_prefix': offsite,
         'packages_on_pages': len(local),
         'packages_on_raw': len(package_paths) - len(local),
+        'pinned_packages_on_pages': len(priority),
+        'packages_outside_pages': sorted(package_paths.keys() - local.keys()),
+        'duplicate_identities': [paths for paths in identities.values() if len(paths) > 1],
+        'unusual_architectures': unusual_architectures,
         'pages_bytes': site_bytes,
         'package_count': len(package_paths),
         'linked_media_files': len(new_asset_links),
