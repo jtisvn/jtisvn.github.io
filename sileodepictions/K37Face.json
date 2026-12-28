@@ -1,0 +1,511 @@
+{
+"minVersion": "0.3",
+"headerImage": "https://jtisvn.github.io/coverimage/jtisvnrepo.png",
+"tintColor": "#5E53C6",
+"tabs": [
+{
+"tabname": "Giới thiệu",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Tham gia nhóm K37•JTISVN",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### K37Face\n\nTùy chỉnh nâng cao cho ứng dụng Facebook với hơn 100 tính năng hữu ích và giao diện hiện đại.\n\n**Cách mở menu:** Nhấn giữ thanh tab hoặc logo Facebook.\n\n> **Lưu ý:** Tích xanh ảo, số người theo dõi và các tùy chỉnh trang cá nhân chỉ hiển thị cục bộ trên thiết bị của bạn. Bản chỉnh sửa dựa trên mã nguồn Facebook Plus của jshason (S. SHAJON) và LEM của anhblue1102.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/1.png",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/2.png",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/3.png",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/4.png",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/5.png",
+"accessibilityText": "Screenshot 5"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/6.png",
+"accessibilityText": "Screenshot 6"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/7.png",
+"accessibilityText": "Screenshot 7"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/8.png",
+"accessibilityText": "Screenshot 8"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/9.png",
+"accessibilityText": "Screenshot 9"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/10.png",
+"accessibilityText": "Screenshot 10"
+}
+],
+"itemCornerRadius": 8,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Tính năng nổi bật:**\n\n- **Tải xuống & Phương tiện:** Tải video Facebook, Reels, Story, nhấn giữ tải nhanh, chọn chất lượng, quản lý tiến trình, phát nền, tự động chuyển, nhớ tốc độ, PiP, tắt HDR, đăng ảnh/video/Story HD, giữ âm thanh app khác và phát tiếp Reels khi mở Trung tâm điều khiển.\n- **Reels, Story & Bảng tin:** Chế độ toàn màn hình, ẩn lớp phủ/tìm kiếm/thanh tua/Theo dõi/tab Reels, xem Story ẩn danh, chặn quảng cáo & Marketplace, lọc từ khóa, ẩn bài đã xem, giữ vị trí bảng tin, ẩn gợi ý bạn bè/nhóm/Trang/Threads/AI và xem đủ bình luận.\n- **Quyền riêng tư, Xác nhận & Trang cá nhân:** Không lưu lịch sử xem video, tắt cuộc gọi đến, xác nhận thao tác, tích xanh ảo, người theo dõi/đang theo dõi ảo, khung avatar, danh hiệu, phông chữ/màu/hiệu ứng lấp lánh cho tên & logo.\n- **Giao diện, Liquid Glass & Tiện ích:** 6 chủ đề, chế độ tối OLED, nhập phông TTF/OTF, đổi ngôn ngữ riêng cho Facebook/K37Face, hiệu ứng Liquid Glass, chặn nhắc cập nhật iOS/Facebook, kiểm tra quyền & xuất nhật ký/báo cáo chẩn đoán.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Thông tin chi tiết",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Tác giả",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Kitsudo",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Thể loại",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Bản phát hành",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Công khai",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Phiên bản",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.20.0",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tính năng",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "100+",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Tương thích iOS",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "15.0+",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"class": "DepictionButtonView",
+"text": "Join K37•JTISVN Group",
+"action": "https://t.me/jtisvietnamrepo",
+"openExternal": true
+},
+{
+"class": "DepictionSpacerView",
+"spacing": 10
+},
+{
+"markdown": "### K37Face\n\nAdvanced customization for the Facebook app with 100+ useful features and a modern interface.\n\n**How to open the menu:** Long-press the tab bar or the Facebook logo.\n\n> **Note:** The fake verified badge, follower counts and profile customizations are only shown locally on your device. This is a modified build based on the Facebook Plus source by jshason (S. SHAJON) and LEM by anhblue1102.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionScreenshotsView",
+"screenshots": [
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/1.png",
+"accessibilityText": "Screenshot 1"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/2.png",
+"accessibilityText": "Screenshot 2"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/3.png",
+"accessibilityText": "Screenshot 3"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/4.png",
+"accessibilityText": "Screenshot 4"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/5.png",
+"accessibilityText": "Screenshot 5"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/6.png",
+"accessibilityText": "Screenshot 6"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/7.png",
+"accessibilityText": "Screenshot 7"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/8.png",
+"accessibilityText": "Screenshot 8"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/9.png",
+"accessibilityText": "Screenshot 9"
+},
+{
+"url": "https://jtisvn.github.io/infodeb/K37Face/Screenshots/10.png",
+"accessibilityText": "Screenshot 10"
+}
+],
+"itemCornerRadius": 8,
+"itemSize": "{185,400}"
+},
+{
+"markdown": "- **Key Features:**\n\n- **Downloads & Media:** Download Facebook videos, Reels and Stories, long-press quick download, choose quality, manage progress, background playback, auto-advance, remember playback speed, PiP, disable HDR, post HD photos/videos/Stories, keep other apps' audio, and continue Reels playback when opening Control Center.\n- **Reels, Stories & Feed:** Full-screen mode, hide overlay/search/seek bar/Follow button/Reels tab, anonymous Story viewing, ad & Marketplace blocking, keyword filters, hide viewed posts, keep feed position, hide friend/group/Page/Threads/AI suggestions, and view all comments.\n- **Privacy, Confirmations & Profile:** Don't save video watch history, turn off incoming calls, confirm actions, fake verified badge, fake followers/following counts, avatar frames, titles, and fonts/colors/sparkle effects for names & logos.\n- **Appearance, Liquid Glass & Utilities:** 6 themes, OLED dark mode, TTF/OTF font import, separate language for Facebook/K37Face, Liquid Glass effect, block iOS/Facebook update prompts, permission checks, and export logs/diagnostic reports.",
+"useSpacing": false,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 20,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Information",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": true,
+"useMargins": true,
+"margins": "{10,0,8,0}"
+},
+{
+"class": "DepictionStackView",
+"orientation": "landscape",
+"views": [
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Developer",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Kitsudo",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Category",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Tweaks",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Release",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "Public",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+}
+]
+},
+{
+"class": "DepictionStackView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "Version",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "1.20.0",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Features",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "100+",
+"fontWeight": "semibold",
+"fontSize": 16,
+"usePadding": false
+},
+{
+"class": "DepictionLabelView",
+"text": "Compatibility",
+"textColor": "#777",
+"margins": "{16,0,8,0}"
+},
+{
+"class": "DepictionLabelView",
+"text": "iOS 15.0+",
+"fontWeight": "semibold",
+"fontSize": 17,
+"usePadding": false
+}
+]
+}
+]
+},
+{
+"spacing": 25,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Nhật ký thay đổi",
+"views": [
+{
+"class": "DepictionTabView",
+"tabs": [
+{
+"class": "DepictionStackView",
+"tabname": "Tiếng Việt",
+"views": [
+{
+"markdown": "### Phiên bản 1.20.0\n- Phát hành công khai — Tùy chỉnh nâng cao cho ứng dụng Facebook.\n- Tùy chọn chủ đề cho toàn màn hình Facebook.\n- Giả mạo số người theo dõi, tích xanh ảo và các tùy chọn nâng cao.\n- Thay đổi phông chữ kèm tùy chọn hiệu ứng chữ.\n- Tùy chỉnh tên logo và kiểu hiển thị hiệu ứng lấp lánh nhiều màu.\n- Thêm bộ lọc bảng tin, tùy chọn video/âm thanh, báo cáo quyền thông báo, nhật ký cục bộ và chọn ngôn ngữ riêng cho menu lẫn Facebook.\n- Thêm tùy chọn chặn thông báo cập nhật ứng dụng và phiên bản iOS.\n- Sửa thông báo đổi biểu tượng lặp lại gây phiền.\n- Sửa lỗi quyền thông báo không hiển thị trên một số thiết bị.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+},
+{
+"class": "DepictionStackView",
+"tabname": "English",
+"views": [
+{
+"markdown": "### Version 1.20.0\n- Public release — Advanced customization for the Facebook app.\n- Theme options for the full Facebook screen.\n- Fake follower counts, fake verified badge and more advanced options.\n- Font changes with text effect options.\n- Customize the logo name and the multicolor sparkle display style.\n- Added feed filters, video/audio options, notification permission report, local logs, and separate language selection for the menu and Facebook.\n- Added options to block app update and iOS version update prompts.\n- Fixed the annoying repeated icon-change notification.\n- Fixed notification permission not showing on some devices.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"spacing": 15,
+"class": "DepictionSpacerView"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+]
+}
+]
+}
+],
+"class": "DepictionStackView"
+},
+{
+"tabname": "Liên Kết Hỗ Trợ",
+"views": [
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Liên hệ tôi ở Telegram",
+"action": "https://t.me/Kitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Kênh thông báo",
+"action": "https://t.me/jtisvn"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Theo dõi tôi trên X (Twitter)",
+"action": "https://x.com/hiukitsudo?s=11"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Nhóm Facebook",
+"action": "https://www.facebook.com/share/g/16wCy2KW8K/?mibextid=K35XfP"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Paypal",
+"action": "https://paypal.me/HiuKitsudo"
+},
+{
+"class": "DepictionTableButtonView",
+"openExternal": true,
+"title": "Ủng hộ tôi một ly cà phê",
+"action": "https://jtisvn.github.io/homepage/donate/donate.html"
+},
+{
+"class": "DepictionLabelView",
+"text": "Copyright © 2025 - 2030 by JTISVN",
+"textColor": "#999999",
+"fontSize": "10.0",
+"alignment": 1
+}
+],
+"class": "DepictionStackView"
+}
+],
+"class": "DepictionTabView"
+}
