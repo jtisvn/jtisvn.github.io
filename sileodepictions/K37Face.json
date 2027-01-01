@@ -131,13 +131,13 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "Bản phát hành",
+"text": "Ngày cập nhật",
 "textColor": "#777",
 "margins": "{16,0,8,0}"
 },
 {
 "class": "DepictionLabelView",
-"text": "Công khai",
+"text": "01/01/2027",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -155,7 +155,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.20.0",
+"text": "1.20.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -325,13 +325,13 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "Release",
+"text": "Updated",
 "textColor": "#777",
 "margins": "{16,0,8,0}"
 },
 {
 "class": "DepictionLabelView",
-"text": "Public",
+"text": "January 01, 2027",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -349,7 +349,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.20.0",
+"text": "1.20.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -413,6 +413,11 @@
 "tabname": "Tiếng Việt",
 "views": [
 {
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 1.20.1\n- Mới: Thêm 35 chủ đề (màu tùy chỉnh, hiệu ứng rơi), hình nền Facebook tùy chỉnh (chỉnh độ mờ/độ trong suốt), mở bài mới nhất, ẩn thanh Messenger dưới bài viết và ép chất lượng video cao nhất\n- Mới: Hỗ trợ tiếng Đức, Nhật, Nga, Thổ Nhĩ Kỳ và quản lý quyền Ảnh\n- Sửa lỗi: Tự chuyển Reels và cải thiện chặn HDR cho ảnh/video",
+"useSpacing": true
+},
+{
 "markdown": "### Phiên bản 1.20.0\n- Phát hành công khai — Tùy chỉnh nâng cao cho ứng dụng Facebook.\n- Tùy chọn chủ đề cho toàn màn hình Facebook.\n- Giả mạo số người theo dõi, tích xanh ảo và các tùy chọn nâng cao.\n- Thay đổi phông chữ kèm tùy chọn hiệu ứng chữ.\n- Tùy chỉnh tên logo và kiểu hiển thị hiệu ứng lấp lánh nhiều màu.\n- Thêm bộ lọc bảng tin, tùy chọn video/âm thanh, báo cáo quyền thông báo, nhật ký cục bộ và chọn ngôn ngữ riêng cho menu lẫn Facebook.\n- Thêm tùy chọn chặn thông báo cập nhật ứng dụng và phiên bản iOS.\n- Sửa thông báo đổi biểu tượng lặp lại gây phiền.\n- Sửa lỗi quyền thông báo không hiển thị trên một số thiết bị.",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
@@ -434,6 +439,11 @@
 "class": "DepictionStackView",
 "tabname": "English",
 "views": [
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Version 1.20.1\n- New: 35 themes (custom colors, falling effects), custom Facebook wallpapers (adjustable blur/opacity), launch on latest posts, hide Messenger bar under posts, and force highest video quality\n- New: German, Japanese, Russian, and Turkish support, plus Photos permission management\n- Fixes: Reels auto-advance issues and improved HDR blocking for photos/videos",
+"useSpacing": true
+},
 {
 "markdown": "### Version 1.20.0\n- Public release — Advanced customization for the Facebook app.\n- Theme options for the full Facebook screen.\n- Fake follower counts, fake verified badge and more advanced options.\n- Font changes with text effect options.\n- Customize the logo name and the multicolor sparkle display style.\n- Added feed filters, video/audio options, notification permission report, local logs, and separate language selection for the menu and Facebook.\n- Added options to block app update and iOS version update prompts.\n- Fixed the annoying repeated icon-change notification.\n- Fixed notification permission not showing on some devices.",
 "useSpacing": true,

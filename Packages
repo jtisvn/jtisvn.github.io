@@ -275,6 +275,48 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/K37Face.json
 Depiction: http://jtisvn.github.io/depiction/K37Face.html
 Icon: https://jtisvn.github.io/sectionIcons/K37Face.png
 
+Package: com.kitsudo.fk3vn
+Architecture: iphoneos-arm64e
+Version: 1.20.1
+Section: Tweaks
+Maintainer: Kitsudo <https://t.me/Kitsudo>
+Installed-Size: 8444
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/K37Face-1.20.1-RootHide.deb
+Size: 4166892
+MD5sum: 20a96183f8187d5d30fea40f306d4c4f
+SHA1: 2ee130882efaad876b2481c418cbd97573a36422
+SHA256: eb0094b13f1bb181e8960d5f62df2712568d2bf0dcaf3ae716ee0833fc37fbff
+SHA512: 9bb8b071523e3ea9b8b4cd0f1e5c9b121950d3af22be4e952288438ee4254a1b154e7674aad58ea7961033568a79983b3846be4e455f7c2ba9e7619df22b16e6
+Homepage: https://github.com/HiuKitsudo/K37Face
+Description: Advanced customization for Facebook with a wide range of useful features. Press and hold the tab bar or Facebook logo to open the menu. Supports the latest version of Facebook.
+Name: K37Face (Roothide)
+Author: Kitsudo
+SileoDepiction: https://jtisvn.github.io/sileodepictions/K37Face.json
+Depiction: http://jtisvn.github.io/depiction/K37Face.html
+Icon: https://jtisvn.github.io/sectionIcons/K37Face.png
+
+Package: com.kitsudo.fk3vn
+Architecture: iphoneos-arm64
+Version: 1.20.1
+Section: Tweaks
+Maintainer: Kitsudo <https://t.me/Kitsudo>
+Installed-Size: 8444
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/K37Face-1.20.1-Rootless.deb
+Size: 4167360
+MD5sum: 9ca841f5d273e14d6cb979c693b57d32
+SHA1: d4a47d6bed02048f7b3612d72d3381f2cb1ee562
+SHA256: 5f779b3c152fea9f9b161278344ee9aece303eddb15f23c60cfeafd6035eb52c
+SHA512: a96a8aefc0681d2a87036972e5c7c4fe048f90a6d234972c657c71462ec47484c454e330d11d4a86400257c8eac4313bee88597bc2856cf527f9580812d1b9b8
+Homepage: https://github.com/HiuKitsudo/K37Face
+Description: Advanced customization for Facebook with a wide range of useful features. Press and hold the tab bar or Facebook logo to open the menu. Supports the latest version of Facebook.
+Name: K37Face (Rootless)
+Author: Kitsudo
+SileoDepiction: https://jtisvn.github.io/sileodepictions/K37Face.json
+Depiction: http://jtisvn.github.io/depiction/K37Face.html
+Icon: https://jtisvn.github.io/sectionIcons/K37Face.png
+
 Package: oldabi
 Architecture: iphoneos-arm64e
 Version: 2.0
@@ -20458,20 +20500,44 @@ Icon: https://jtisvn.github.io/sectionIcons/iOS27Anima.png
 
 Package: com.jtisvn.anxietea
 Architecture: iphoneos-arm64
-Version: 1.2.0
+Version: 1.2.1
 Section: Tweaks
 Maintainer: AADiOS
+Provides: com.aadios.anxietea
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: dev.tattle
-Replaces: dev.tattle
-Filename: ./debs/com.jtisvn.anxietea_1.2.0_iphoneos-arm64.deb
-Size: 1271552
-MD5sum: 66bcc82fcd42e5171269d7afcb28b857
-SHA1: e9b609e51add5f7f2bfcb77c53fc90ed0fb5bf3d
-SHA256: 677d7507515cd7e8901591831cd970334c1d628979bfef47cea6f687c25d89a0
-SHA512: bf8d03046a790e522d983a4d36416bee69bbf1407029386c3ce853162dfb482036bd9e252b567e6f7723a1cb0aeb7d8e0bfc37aab273055bcc1908016bc67b06
-Description: Network monitor and firewall for your iPhone.
+Conflicts: dev.tattle, com.aadios.anxietea
+Replaces: dev.tattle, com.aadios.anxietea
+Filename: ./debs/com.jtisvn.anxietea_1.2.1_iphoneos-arm64.deb
+Size: 1438628
+MD5sum: 43483746d899d4d7bc8bd3a310d6c21f
+SHA1: da3324a5338e9bf7467f3fcd0454a2949b4206ae
+SHA256: dc6081a1d108fab20043c0fecb7630cc7a6c45c98ef0cf0366c5e5d70af0ca10
+SHA512: 1d643fe229a106a2193c2c3e296c0132eaa2556028e52319f548a393948f71921928d81d1c98947038f213773f4cc0f3bb6e50d70a80b0297c63eb571c244747
+Description: Network monitor and firewall for your iPhone
 Name: AnxieTea (Rootless)
+Author: AADiOS
+SileoDepiction: https://jtisvn.github.io/sileodepictions/AnxieTea.json
+Depiction: http://jtisvn.github.io/depiction/AnxieTea.html
+Icon: https://jtisvn.github.io/sectionIcons/AnxieTea.png
+
+Package: com.jtisvn.anxietea
+Architecture: iphoneos-arm64e
+Version: 1.2.1
+Section: Tweaks
+Maintainer: AADiOS
+Provides: com.aadios.anxietea
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: dev.tattle, com.aadios.anxietea
+Replaces: dev.tattle, com.aadios.anxietea
+Filename: ./debs/com.jtisvn.anxietea_1.2.1_iphoneos-arm64e.deb
+Size: 1423284
+MD5sum: 4c137476a4be1d28a8a45fa2cb85fc6a
+SHA1: f3647214688fbf6ca4baf59de33f8877e5fc8646
+SHA256: e1f15381bf9b881079790ac4b0edf765da0ead5a5ce0116f0dc6ecdc1a748ff2
+SHA512: e9172b76feeb376dcdabf498cdd255d63673aa7cb6d73caa738022461c1342d0836c3ed14231427b6de97eecee84a8dc722afecaf2f8415a1088fd97ef084c83
+Description: Network monitor and firewall for your iPhone
+Name: AnxieTea (Roothide)
 Author: AADiOS
 SileoDepiction: https://jtisvn.github.io/sileodepictions/AnxieTea.json
 Depiction: http://jtisvn.github.io/depiction/AnxieTea.html

@@ -157,7 +157,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "05/12/2026",
+"text": "30/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -175,7 +175,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.2.0",
+"text": "1.2.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -371,7 +371,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "December 05, 2026",
+"text": "December 30, 2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -389,7 +389,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.2.0",
+"text": "1.2.1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -454,7 +454,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 1.2.0\n- Mới - Programs: các công cụ và daemon của jailbreak (như curl hoặc dịch vụ nền của tweak) tuân theo Chế độ (Mode) như ứng dụng với Ask, Deny, rules và New Server Alerts, mỗi mục có trang riêng dưới mục Apps[cite: 8].\n- Mới: thêm tùy chọn Programs Follow the Mode trên trang Mode để cho phép kết nối tự do[cite: 8].\n- Cải tiến: Programs luôn kết nối được mạng nội bộ (SSH, thiết bị cục bộ) và lượt tải của trình quản lý gói không bị chặn hay kẹt cập nhật[cite: 8].\n- Cải tiến Focus: bài đăng có quảng cáo video vẫn ẩn sau khi đóng thay vì bật lại khi hết quảng cáo[cite: 8].",
+"markdown": "### Phiên bản 1.2.1\n- Mới: Thêm tiếng Trung giản thể/phồn thể, Nhật, Hàn, Tây Ban Nha, Pháp, Đức, Ý, Bồ Đào Nha (Brazil), Nga và Việt (tự động theo ngôn ngữ iPhone)\n- Sửa lỗi: Focus ẩn mục gây đóng ứng dụng (Mẹo, eBay), dịch vụ nền dừng trên iPhone cài nhiều app và lỗi thử lại DNS liên tục\n- Sửa lỗi: Hiển thị đúng lý do chặn thay vì \"Blocked by iOS\", hết lỗi chặn nhầm máy chủ lần đầu và cập nhật lại danh sách nhãn Malware.",
 "useSpacing": true
 },
 {
@@ -476,7 +476,7 @@
 "views": [
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Version 1.2.0\n- New - Programs: the jailbreak's tools and daemons, such as curl or a tweak's background service, follow the Mode like apps: Ask, Deny, rules and New Server Alerts, each with its own page under Apps[cite: 8].\n- New: Programs Follow the Mode, on the Mode page, to let them connect freely instead[cite: 8].\n- Improved: Programs always reach your own network (SSH, local devices) and package manager downloads go through, so nothing locks you out or stalls updates[cite: 8].\n- Improved Focus: posts with a video ad stay hidden once closed, instead of opening again when the ad ends[cite: 8].",
+"markdown": "### Version 1.2.1\n- New: Added Simplified/Traditional Chinese, Japanese, Korean, Spanish, French, German, Italian, Brazilian Portuguese, Russian, and Vietnamese (follows iPhone language)\n- Fixes: Focus hiding closing apps (Tips, eBay), background service stopping on app-heavy iPhones, and DNS retry loops\n- Fixes: Real block reasons instead of \"Blocked by iOS\", first-use false server blocks, and stalled Malware label updates.",
 "useSpacing": true
 },
 {
